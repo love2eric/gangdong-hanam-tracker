@@ -535,8 +535,10 @@
       const out = [];
       for (const r of [c.trade, c.jeonse]) {
         if (!r || r.area_m2 == null) continue;
-        const a = Number(r.area_m2);
-        if (!Number.isFinite(a)) continue;
+        const raw = Number(r.area_m2);
+        if (!Number.isFinite(raw)) continue;
+        // 표시 정밀도(소수 2자리) 기준으로 중복 제거 → "84.99㎡ · 84.99㎡" 같은 중복 방지
+        const a = Number(raw.toFixed(2));
         if (!out.some((v) => Math.abs(v - a) < 0.005)) out.push(a);
       }
       return out;
