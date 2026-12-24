@@ -3,10 +3,15 @@ import os
 import re
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta
+from urllib.parse import unquote
+from zoneinfo import ZoneInfo
+
 import requests
 
-TRADE_KEY = os.environ.get("MOLIT_TRADE_API_KEY", "").strip()
-RENT_KEY = os.environ.get("MOLIT_RENT_API_KEY", "").strip()
+KST = ZoneInfo("Asia/Seoul")
+
+TRADE_KEY = unquote(os.environ.get("MOLIT_TRADE_API_KEY", "").strip())
+RENT_KEY = unquote(os.environ.get("MOLIT_RENT_API_KEY", "").strip())
 
 BASE_REGIONS = {
     "서울 강동구": "11740",
@@ -15,6 +20,7 @@ BASE_REGIONS = {
 
 TRADE_URL = "https://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev"
 RENT_URL = "https://apis.data.go.kr/1613000/RTMSDataSvcAptRent/getRTMSDataSvcAptRent"
+NUM_OF_ROWS = 1000
 
 
 def parse_int(text):
@@ -34,33 +40,65 @@ def parse_float(text):
 
 
 def target_months():
-    now = datetime.now()
+    now = datetime.now(KST)
     prev = now.replace(day=1) - timedelta(days=1)
     return sorted({prev.strftime("%Y%m"), now.strftime("%Y%m")})
 
 
+def mask_key(text, key):
+    if not text:
+        return ""
+    if key:
+        text = text.replace(key, "***")
+    return re.sub(r"(serviceKey=)[^&\s]+", r"\1***", text)
+
+
 def fetch_items(url, service_key, lawd_cd, deal_ymd):
-    params = {
-        "serviceKey": service_key,
-        "LAWD_CD": lawd_cd,
-        "DEAL_YMD": deal_ymd,
-        "numOfRows": 1000,
-        "pageNo": 1,
-    }
-    res = requests.get(url, params=params, timeout=30)
-    res.raise_for_status()
-    root = ET.fromstring(res.text)
-
-    # API 에러 코드 확인
-    result_code = root.findtext(".//resultCode")
-    if result_code and result_code not in ("00", "000"):
-        result_msg = root.findtext(".//resultMsg") or "Unknown error"
-        raise RuntimeError(f"MOLIT API Error ({result_code}): {result_msg}")
-
     rows = []
-    for item in root.findall(".//item"):
-        row = {child.tag: (child.text or "").strip() for child in item}
-        rows.append(row)
+    page_no = 1
+
+    while True:
+        params = {
+            "serviceKey": service_key,
+            "LAWD_CD": lawd_cd,
+            "DEAL_YMD": deal_ymd,
+            "numOfRows": NUM_OF_ROWS,
+            "pageNo": page_no,
+        }
+        res = requests.get(
+            url,
+            params=params,
+            headers={"User-Agent": "Mozilla/5.0 (compatible; gangdong-hanam-tracker/1.0)"},
+            timeout=30,
+        )
+        if not res.ok:
+            snippet = mask_key(res.text[:500].strip(), service_key)
+            raise RuntimeError(
+                f"MOLIT HTTP {res.status_code} ({url.rsplit('/', 1)[-1]}, LAWD_CD={lawd_cd}, DEAL_YMD={deal_ymd}): "
+                f"{snippet or res.reason}"
+            )
+
+        root = ET.fromstring(res.text)
+
+        # API 에러 코드 확인
+        result_code = root.findtext(".//resultCode")
+        if result_code and result_code not in ("00", "000"):
+            result_msg = root.findtext(".//resultMsg") or "Unknown error"
+            raise RuntimeError(
+                f"MOLIT API Error ({result_code}, LAWD_CD={lawd_cd}, DEAL_YMD={deal_ymd}): {result_msg}"
+            )
+
+        batch = [
+            {child.tag: (child.text or "").strip() for child in item}
+            for item in root.findall(".//item")
+        ]
+        rows.extend(batch)
+
+        total_count = parse_int(root.findtext(".//totalCount"))
+        if not batch or total_count is None or len(rows) >= total_count:
+            break
+        page_no += 1
+
     return rows
 
 
@@ -85,8 +123,10 @@ def main():
 
     for ym in target_months():
         for region_name, lawd_cd in regions.items():
-            # 1. 매매 실거래
+            # 1. 매매 실거래 (해제 거래 제외)
             for item in fetch_items(TRADE_URL, TRADE_KEY, lawd_cd, ym):
+                if (item.get("cdealType") or "").strip().upper() == "O":
+                    continue
                 area = parse_float(item.get("excluUseAr"))
                 price = parse_int(item.get("dealAmount"))
                 if area is None or price is None or not (59.0 <= area <= 113.0):
@@ -142,7 +182,7 @@ def main():
 
     records = sorted(existing_map.values(), key=lambda x: x["deal_date"], reverse=True)
     output = {
-        "updated_at": datetime.now().isoformat(timespec="seconds"),
+        "updated_at": datetime.now(KST).strftime("%Y-%m-%d %H:%M KST"),
         "records": records,
     }
     with open(history_path, "w", encoding="utf-8") as f:
