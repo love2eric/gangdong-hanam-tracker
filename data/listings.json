@@ -13,7 +13,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/155817",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10021122"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10021122",
+    "kaptCode": "A10021122",
+    "saleHouseholds": 10986,
+    "rentalHouseholds": 1046,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "gd-A10025263",
@@ -29,7 +33,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/113907",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10025263"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10025263",
+    "kaptCode": "A10025263",
+    "saleHouseholds": 4792,
+    "rentalHouseholds": 140,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "gd-A10025010",
@@ -45,7 +53,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/119341",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10025010"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10025010",
+    "kaptCode": "A10025010",
+    "saleHouseholds": 3958,
+    "rentalHouseholds": 108,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "gd-A10027207",
@@ -61,7 +73,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/108187",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10027207"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10027207",
+    "kaptCode": "A10027207",
+    "saleHouseholds": 3437,
+    "rentalHouseholds": 221,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "gd-A13485302",
@@ -80,7 +96,11 @@
     "aptvsUrl": "https://aptvs.co.kr/apt/A13485302",
     "molitNames": [
       "롯데캐슬퍼스트"
-    ]
+    ],
+    "kaptCode": "A13485302",
+    "saleHouseholds": 3226,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A13405201",
@@ -99,7 +119,11 @@
     "aptvsUrl": "https://aptvs.co.kr/apt/A13405201",
     "molitNames": [
       "선사현대아파트"
-    ]
+    ],
+    "kaptCode": "A13405201",
+    "saleHouseholds": 2938,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10027691",
@@ -115,7 +139,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://search.naver.com/search.naver?query=%EA%B2%BD%EA%B8%B0%20%ED%95%98%EB%82%A8%EC%8B%9C%20%EB%A7%9D%EC%9B%94%EB%8F%99%20%EB%AF%B8%EC%82%AC%EA%B0%95%EB%B3%8013%EB%8B%A8%EC%A7%80%20%EB%B6%80%EB%8F%99%EC%82%B0",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10027691"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10027691",
+    "kaptCode": "A10027691",
+    "saleHouseholds": 0,
+    "rentalHouseholds": 2742,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 임대)"
   },
   {
     "id": "gd-A13407104",
@@ -134,7 +162,11 @@
     "aptvsUrl": "https://aptvs.co.kr/apt/A13407104",
     "molitNames": [
       "삼익그린2차"
-    ]
+    ],
+    "kaptCode": "A13407104",
+    "saleHouseholds": 2400,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A13472701",
@@ -150,7 +182,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/102235",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A13472701"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A13472701",
+    "kaptCode": "A13472701",
+    "saleHouseholds": 469,
+    "rentalHouseholds": 1814,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "hn-A10027476",
@@ -166,7 +202,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://search.naver.com/search.naver?query=%EA%B2%BD%EA%B8%B0%20%ED%95%98%EB%82%A8%EC%8B%9C%20%EB%A7%9D%EC%9B%94%EB%8F%99%20%ED%95%98%EB%82%A8%EB%AF%B8%EC%82%AC%EA%B0%95%EB%B3%80%EB%8F%84%EC%8B%9C17%EB%8B%A8%EC%A7%80%20%EB%B6%80%EB%8F%99%EC%82%B0",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10027476"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10027476",
+    "kaptCode": "A10027476",
+    "saleHouseholds": 0,
+    "rentalHouseholds": 2180,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 임대)"
   },
   {
     "id": "hn-A46571004",
@@ -185,7 +225,11 @@
     "aptvsUrl": "https://aptvs.co.kr/apt/A46571004",
     "molitNames": [
       "부영"
-    ]
+    ],
+    "kaptCode": "A46571004",
+    "saleHouseholds": 2055,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A10025415",
@@ -201,7 +245,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/113432",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10025415"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10025415",
+    "kaptCode": "A10025415",
+    "saleHouseholds": 1744,
+    "rentalHouseholds": 156,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "gd-A10025112",
@@ -217,7 +265,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/117309",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10025112"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10025112",
+    "kaptCode": "A10025112",
+    "saleHouseholds": 1859,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A10024473",
@@ -233,7 +285,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/121977",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10024473"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10024473",
+    "kaptCode": "A10024473",
+    "saleHouseholds": 1824,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A10025104",
@@ -249,7 +305,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/118210",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10025104"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10025104",
+    "kaptCode": "A10025104",
+    "saleHouseholds": 1649,
+    "rentalHouseholds": 96,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "hn-A46571103",
@@ -265,7 +325,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/2155",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A46571103"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A46571103",
+    "kaptCode": "A46571103",
+    "saleHouseholds": 1704,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10027686",
@@ -281,7 +345,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/107023",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10027686"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10027686",
+    "kaptCode": "A10027686",
+    "saleHouseholds": 1673,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10026105",
@@ -297,7 +365,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://search.naver.com/search.naver?query=%EA%B2%BD%EA%B8%B0%20%ED%95%98%EB%82%A8%EC%8B%9C%20%EB%A7%9D%EC%9B%94%EB%8F%99%20%EB%AF%B8%EC%82%AC%EA%B0%95%EB%B3%8014%EB%8B%A8%EC%A7%80%20%EB%B6%80%EB%8F%99%EC%82%B0",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10026105"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10026105",
+    "kaptCode": "A10026105",
+    "saleHouseholds": 0,
+    "rentalHouseholds": 1632,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 임대)"
   },
   {
     "id": "gd-A13405003",
@@ -313,7 +385,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/19578",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A13405003"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A13405003",
+    "kaptCode": "A13405003",
+    "saleHouseholds": 1622,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10028139",
@@ -329,7 +405,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/105286",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10028139"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10028139",
+    "kaptCode": "A10028139",
+    "saleHouseholds": 1541,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10025941",
@@ -345,7 +425,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://search.naver.com/search.naver?query=%EA%B2%BD%EA%B8%B0%20%ED%95%98%EB%82%A8%EC%8B%9C%20%EB%A7%9D%EC%9B%94%EB%8F%99%20%EB%AF%B8%EC%82%AC%EA%B0%95%EB%B3%80%EB%8F%84%EC%8B%9C%20C3%EB%8B%A8%EC%A7%80%20%EB%B6%80%EB%8F%99%EC%82%B0",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10025941"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10025941",
+    "kaptCode": "A10025941",
+    "saleHouseholds": 0,
+    "rentalHouseholds": 1492,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 임대)"
   },
   {
     "id": "hn-A10027379",
@@ -361,7 +445,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/107024",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10027379"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10027379",
+    "kaptCode": "A10027379",
+    "saleHouseholds": 1455,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10026784",
@@ -377,7 +465,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/165797",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10026784"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10026784",
+    "kaptCode": "A10026784",
+    "saleHouseholds": 489,
+    "rentalHouseholds": 912,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "hn-A10027180",
@@ -393,7 +485,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/109097",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10027180"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10027180",
+    "kaptCode": "A10027180",
+    "saleHouseholds": 1389,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A46572201",
@@ -412,7 +508,11 @@
     "aptvsUrl": "https://aptvs.co.kr/apt/A46572201",
     "molitNames": [
       "대명강변타운"
-    ]
+    ],
+    "kaptCode": "A46572201",
+    "saleHouseholds": 1369,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A46512002",
@@ -431,7 +531,11 @@
     "aptvsUrl": "https://aptvs.co.kr/apt/A46512002",
     "molitNames": [
       "은행한신"
-    ]
+    ],
+    "kaptCode": "A46512002",
+    "saleHouseholds": 1360,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A13482706",
@@ -447,7 +551,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/1314",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A13482706"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A13482706",
+    "kaptCode": "A13482706",
+    "saleHouseholds": 1320,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A10022525",
@@ -463,7 +571,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/154118",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10022525"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10022525",
+    "kaptCode": "A10022525",
+    "saleHouseholds": 1185,
+    "rentalHouseholds": 114,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "gd-A10024422",
@@ -479,7 +591,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%8F%99%EA%B5%AC%20%EA%B0%95%EC%9D%BC%EB%8F%99%20%EA%B0%95%EB%8F%99%EB%A6%AC%EB%B2%84%EC%8A%A4%ED%8A%B86%EB%8B%A8%EC%A7%80%20%EB%B6%80%EB%8F%99%EC%82%B0",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10024422"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10024422",
+    "kaptCode": "A10024422",
+    "saleHouseholds": 0,
+    "rentalHouseholds": 1244,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 임대)"
   },
   {
     "id": "gd-A10024468",
@@ -495,7 +611,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/127671",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10024468"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10024468",
+    "kaptCode": "A10024468",
+    "saleHouseholds": 642,
+    "rentalHouseholds": 597,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "hn-A10027116",
@@ -511,7 +631,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/109215",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10027116"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10027116",
+    "kaptCode": "A10027116",
+    "saleHouseholds": 1222,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A13403101",
@@ -527,7 +651,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/993",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A13403101"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A13403101",
+    "kaptCode": "A13403101",
+    "saleHouseholds": 1220,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10027514",
@@ -543,7 +671,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/107663",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10027514"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10027514",
+    "kaptCode": "A10027514",
+    "saleHouseholds": 1188,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10027782",
@@ -559,7 +691,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/106200",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10027782"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10027782",
+    "kaptCode": "A10027782",
+    "saleHouseholds": 1164,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10027344",
@@ -575,7 +711,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/108423",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10027344"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10027344",
+    "kaptCode": "A10027344",
+    "saleHouseholds": 1145,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A13408003",
@@ -591,7 +731,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/25874",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A13408003"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A13408003",
+    "kaptCode": "A13408003",
+    "saleHouseholds": 1014,
+    "rentalHouseholds": 128,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "hn-A10026619",
@@ -607,7 +751,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/132188",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10026619"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10026619",
+    "kaptCode": "A10026619",
+    "saleHouseholds": 1104,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A13470101",
@@ -623,7 +771,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/1283",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A13470101"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A13470101",
+    "kaptCode": "A13470101",
+    "saleHouseholds": 1092,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10024644",
@@ -639,7 +791,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://search.naver.com/search.naver?query=%EA%B2%BD%EA%B8%B0%20%ED%95%98%EB%82%A8%EC%8B%9C%20%EA%B0%90%EC%9D%BC%EB%8F%99%20%ED%95%98%EB%82%A8%EA%B0%90%EC%9D%BC%EC%8A%A4%EC%9C%97%EC%8B%9C%ED%8B%B08%EB%8B%A8%EC%A7%80%20%EB%B6%80%EB%8F%99%EC%82%B0",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10024644"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10024644",
+    "kaptCode": "A10024644",
+    "saleHouseholds": 0,
+    "rentalHouseholds": 1088,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 임대)"
   },
   {
     "id": "hn-A10024247",
@@ -655,7 +811,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/125354",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10024247"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10024247",
+    "kaptCode": "A10024247",
+    "saleHouseholds": 1078,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10027359",
@@ -671,7 +831,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/108479",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10027359"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10027359",
+    "kaptCode": "A10027359",
+    "saleHouseholds": 1066,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A10024421",
@@ -687,7 +851,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%8F%99%EA%B5%AC%20%EA%B0%95%EC%9D%BC%EB%8F%99%20%EA%B0%95%EB%8F%99%20%EB%A6%AC%EB%B2%84%EC%8A%A4%ED%8A%B8%207%EB%8B%A8%EC%A7%80%20%EB%B6%80%EB%8F%99%EC%82%B0",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10024421"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10024421",
+    "kaptCode": "A10024421",
+    "saleHouseholds": 0,
+    "rentalHouseholds": 1025,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 임대)"
   },
   {
     "id": "gd-A10022202",
@@ -706,7 +874,11 @@
     "aptvsUrl": "https://aptvs.co.kr/apt/A10022202",
     "molitNames": [
       "강동밀레니얼중흥S-클래스"
-    ]
+    ],
+    "kaptCode": "A10022202",
+    "saleHouseholds": 882,
+    "rentalHouseholds": 117,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "gd-A10026852",
@@ -722,7 +894,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/107537",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10026852"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10026852",
+    "kaptCode": "A10026852",
+    "saleHouseholds": 999,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10024119",
@@ -738,7 +914,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/124165",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10024119"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10024119",
+    "kaptCode": "A10024119",
+    "saleHouseholds": 999,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10026523",
@@ -754,7 +934,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/171078",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10026523"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10026523",
+    "kaptCode": "A10026523",
+    "saleHouseholds": 107,
+    "rentalHouseholds": 889,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "gd-A13410008",
@@ -770,7 +954,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/27474",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A13410008"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A13410008",
+    "kaptCode": "A13410008",
+    "saleHouseholds": 372,
+    "rentalHouseholds": 615,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "hn-A10022630",
@@ -786,7 +974,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/144365",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10022630"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10022630",
+    "kaptCode": "A10022630",
+    "saleHouseholds": 930,
+    "rentalHouseholds": 50,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "hn-A10028200",
@@ -802,7 +994,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/104310",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10028200"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10028200",
+    "kaptCode": "A10028200",
+    "saleHouseholds": 976,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10027715",
@@ -818,7 +1014,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/107662",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10027715"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10027715",
+    "kaptCode": "A10027715",
+    "saleHouseholds": 972,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10027741",
@@ -834,7 +1034,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/107022",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10027741"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10027741",
+    "kaptCode": "A10027741",
+    "saleHouseholds": 970,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A10024440",
@@ -850,7 +1054,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/134510",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10024440"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10024440",
+    "kaptCode": "A10024440",
+    "saleHouseholds": 526,
+    "rentalHouseholds": 420,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "gd-A10024412",
@@ -866,7 +1074,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/134513",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10024412"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10024412",
+    "kaptCode": "A10024412",
+    "saleHouseholds": 411,
+    "rentalHouseholds": 532,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "hn-A10025339",
@@ -882,7 +1094,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/115551",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10025339"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10025339",
+    "kaptCode": "A10025339",
+    "saleHouseholds": 934,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10024569",
@@ -898,7 +1114,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/125022",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10024569"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10024569",
+    "kaptCode": "A10024569",
+    "saleHouseholds": 932,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10024211",
@@ -914,7 +1134,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/125045",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10024211"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10024211",
+    "kaptCode": "A10024211",
+    "saleHouseholds": 925,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A10022996",
@@ -930,7 +1154,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%8F%99%EA%B5%AC%20%EC%84%B1%EB%82%B4%EB%8F%99%20%EC%B2%9C%ED%98%B8%EC%97%AD%20%ED%9A%A8%EC%84%B1%ED%95%B4%EB%A7%81%ED%84%B4%ED%83%80%EC%9B%8C%20%EB%B6%80%EB%8F%99%EC%82%B0",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10022996"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10022996",
+    "kaptCode": "A10022996",
+    "saleHouseholds": 0,
+    "rentalHouseholds": 900,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 임대)"
   },
   {
     "id": "hn-A10024388",
@@ -946,7 +1174,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/122024",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10024388"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10024388",
+    "kaptCode": "A10024388",
+    "saleHouseholds": 881,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A46570905",
@@ -962,7 +1194,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/2153",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A46570905"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A46570905",
+    "kaptCode": "A46570905",
+    "saleHouseholds": 880,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10027385",
@@ -978,7 +1214,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/108472",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10027385"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10027385",
+    "kaptCode": "A10027385",
+    "saleHouseholds": 875,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10023953",
@@ -994,7 +1234,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/125768",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10023953"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10023953",
+    "kaptCode": "A10023953",
+    "saleHouseholds": 875,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A46571605",
@@ -1010,7 +1254,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/19152",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A46571605"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A46571605",
+    "kaptCode": "A46571605",
+    "saleHouseholds": 875,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10025947",
@@ -1026,7 +1274,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/181137",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10025947"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10025947",
+    "kaptCode": "A10025947",
+    "saleHouseholds": 5,
+    "rentalHouseholds": 866,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "hn-A10024045",
@@ -1042,7 +1294,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/125937",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10024045"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10024045",
+    "kaptCode": "A10024045",
+    "saleHouseholds": 866,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10023226",
@@ -1058,7 +1314,12 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://search.naver.com/search.naver?query=%EA%B2%BD%EA%B8%B0%20%ED%95%98%EB%82%A8%EC%8B%9C%20%EA%B0%90%EC%9D%B4%EB%8F%99%20%ED%95%98%EB%82%A8%EA%B0%90%EC%9D%BC%EC%A0%9C%EC%9D%BC%ED%92%8D%EA%B2%BD%EC%B1%84%20%EB%B6%80%EB%8F%99%EC%82%B0",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10023226"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10023226",
+    "householdsNote": "K-apt 1154와 불일치, 모집공고 866",
+    "kaptCode": "A10023226",
+    "saleHouseholds": 0,
+    "rentalHouseholds": 866,
+    "householdsSource": "공공지원 민간임대 입주자모집공고(2023.01, 총 866세대 5개동)·시티뉴스·KB부동산 — K-apt 1154는 실제와 불일치"
   },
   {
     "id": "hn-A10025930",
@@ -1074,7 +1335,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/117769",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10025930"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10025930",
+    "kaptCode": "A10025930",
+    "saleHouseholds": 854,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A46570804",
@@ -1090,7 +1355,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://search.naver.com/search.naver?query=%EA%B2%BD%EA%B8%B0%20%ED%95%98%EB%82%A8%EC%8B%9C%20%EC%8B%A0%EC%9E%A5%EB%8F%99%20%ED%95%B4%EC%98%A4%EB%A6%84%ED%95%9C%EA%B5%AD%20%EB%B6%80%EB%8F%99%EC%82%B0",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A46570804"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A46570804",
+    "kaptCode": "A46570804",
+    "saleHouseholds": 848,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10025469",
@@ -1106,7 +1375,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/117437",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10025469"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10025469",
+    "kaptCode": "A10025469",
+    "saleHouseholds": 846,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A13410007",
@@ -1122,7 +1395,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/27481",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A13410007"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A13410007",
+    "kaptCode": "A13410007",
+    "saleHouseholds": 104,
+    "rentalHouseholds": 737,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "hn-A10027537",
@@ -1138,7 +1415,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/107025",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10027537"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10027537",
+    "kaptCode": "A10027537",
+    "saleHouseholds": 821,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A13481305",
@@ -1157,7 +1438,11 @@
     "aptvsUrl": "https://aptvs.co.kr/apt/A13481305",
     "molitNames": [
       "길동우성"
-    ]
+    ],
+    "kaptCode": "A13481305",
+    "saleHouseholds": 811,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A10022851",
@@ -1173,7 +1458,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/138204",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10022851"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10022851",
+    "kaptCode": "A10022851",
+    "saleHouseholds": 809,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10027552",
@@ -1189,7 +1478,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/107686",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10027552"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10027552",
+    "kaptCode": "A10027552",
+    "saleHouseholds": 808,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A13480403",
@@ -1208,7 +1501,11 @@
     "aptvsUrl": "https://aptvs.co.kr/apt/A13480403",
     "molitNames": [
       "아남1"
-    ]
+    ],
+    "kaptCode": "A13480403",
+    "saleHouseholds": 807,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A13470503",
@@ -1224,7 +1521,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/27212",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A13470503"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A13470503",
+    "kaptCode": "A13470503",
+    "saleHouseholds": 800,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10024382",
@@ -1240,7 +1541,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/122025",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10024382"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10024382",
+    "kaptCode": "A10024382",
+    "saleHouseholds": 790,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A10022715",
@@ -1256,7 +1561,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/140148",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10022715"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10022715",
+    "kaptCode": "A10022715",
+    "saleHouseholds": 780,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A46580001",
@@ -1272,7 +1581,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://search.naver.com/search.naver?query=%EA%B2%BD%EA%B8%B0%20%ED%95%98%EB%82%A8%EC%8B%9C%20%EB%8D%95%ED%92%8D%EB%8F%99%20%ED%95%98%EB%82%A8%ED%92%8D%EC%82%B0%EC%B0%B8%EC%95%84%EB%A6%84%20%EB%B6%80%EB%8F%99%EC%82%B0",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A46580001"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A46580001",
+    "kaptCode": "A46580001",
+    "saleHouseholds": 0,
+    "rentalHouseholds": 777,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 임대)"
   },
   {
     "id": "gd-A13483002",
@@ -1288,7 +1601,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/903",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A13483002"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A13483002",
+    "kaptCode": "A13483002",
+    "saleHouseholds": 772,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A13407002",
@@ -1307,7 +1624,11 @@
     "aptvsUrl": "https://aptvs.co.kr/apt/A13407002",
     "molitNames": [
       "삼익가든"
-    ]
+    ],
+    "kaptCode": "A13407002",
+    "saleHouseholds": 768,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10028157",
@@ -1323,7 +1644,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/106199",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10028157"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10028157",
+    "kaptCode": "A10028157",
+    "saleHouseholds": 763,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10026837",
@@ -1339,7 +1664,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/110547",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10026837"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10026837",
+    "kaptCode": "A10026837",
+    "saleHouseholds": 754,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10025043",
@@ -1358,7 +1687,12 @@
     "aptvsUrl": "https://aptvs.co.kr/apt/A10025043",
     "molitNames": [
       "감일스윗시티10단지"
-    ]
+    ],
+    "householdsNote": "K-apt는 분양 753으로 기재돼 있으나 LH 공고상 전량 공공임대(10년 517+분납 236)",
+    "kaptCode": "A10025043",
+    "saleHouseholds": 0,
+    "rentalHouseholds": 753,
+    "householdsSource": "LH 하남감일 B5블록 모집공고(10년 공공임대 517세대+분납임대 236세대=753세대)·LH청약플러스"
   },
   {
     "id": "gd-A13410006",
@@ -1374,7 +1708,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/27476",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A13410006"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A13410006",
+    "kaptCode": "A13410006",
+    "saleHouseholds": 278,
+    "rentalHouseholds": 470,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "hn-A46501306",
@@ -1390,7 +1728,12 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://search.naver.com/search.naver?query=%EA%B2%BD%EA%B8%B0%20%ED%95%98%EB%82%A8%EC%8B%9C%20%EB%8D%95%ED%92%8D%EB%8F%99%20%ED%9C%B4%EB%A8%BC%EC%8B%9C%EC%95%84%EA%BD%83%EB%AB%BC%EB%A7%88%EC%9D%841%EB%8B%A8%EC%A7%80%20%EB%B6%80%EB%8F%99%EC%82%B0",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A46501306"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A46501306",
+    "householdsNote": "K-apt 세대수 638과 불일치, 하남시·KB 기준 748",
+    "kaptCode": "A46501306",
+    "saleHouseholds": 0,
+    "rentalHouseholds": 748,
+    "householdsSource": "하남시 공동주택 현황(2018.9) 748세대(임대)·KB부동산 748(임대748)·공시가격 748 — K-apt 638은 2단지와 동일값 오기"
   },
   {
     "id": "hn-A46571307",
@@ -1406,7 +1749,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/3724",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A46571307"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A46571307",
+    "kaptCode": "A46571307",
+    "saleHouseholds": 747,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10025739",
@@ -1425,7 +1772,11 @@
     "aptvsUrl": "https://aptvs.co.kr/apt/A10025739",
     "molitNames": [
       "신안인스빌"
-    ]
+    ],
+    "kaptCode": "A10025739",
+    "saleHouseholds": 734,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A13410010",
@@ -1441,7 +1792,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/27479",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A13410010"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A13410010",
+    "kaptCode": "A13410010",
+    "saleHouseholds": 276,
+    "rentalHouseholds": 455,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "hn-A10025667",
@@ -1457,7 +1812,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/115505",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10025667"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10025667",
+    "kaptCode": "A10025667",
+    "saleHouseholds": 726,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A13410009",
@@ -1473,7 +1832,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/27477",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A13410009"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A13410009",
+    "kaptCode": "A13410009",
+    "saleHouseholds": 290,
+    "rentalHouseholds": 432,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "hn-A10028143",
@@ -1492,14 +1855,18 @@
     "aptvsUrl": "https://aptvs.co.kr/apt/A10028143",
     "molitNames": [
       "리버나인RIVERNINE"
-    ]
+    ],
+    "kaptCode": "A10028143",
+    "saleHouseholds": 712,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A10020628",
     "region": "서울 강동구",
     "dong": "고덕동",
     "complex": "고덕 온빛채",
-    "households": 702,
+    "households": 697,
     "approvalYear": 2025,
     "isRental": true,
     "areaM2": null,
@@ -1508,7 +1875,12 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%8F%99%EA%B5%AC%20%EA%B3%A0%EB%8D%95%EB%8F%99%20%EA%B3%A0%EB%8D%95%20%EC%98%A8%EB%B9%9B%EC%B1%84%20%EB%B6%80%EB%8F%99%EC%82%B0",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10020628"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10020628",
+    "householdsNote": "SH공사·K-apt 697 (aptvs 702)",
+    "kaptCode": "A10020628",
+    "saleHouseholds": 0,
+    "rentalHouseholds": 697,
+    "householdsSource": "SH공사 준공 보도자료(행복주택 437+국민임대 260=697세대)·K-apt 697 — aptvs 702와 불일치"
   },
   {
     "id": "hn-A10024378",
@@ -1524,7 +1896,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/147845",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10024378"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10024378",
+    "kaptCode": "A10024378",
+    "saleHouseholds": 699,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A46572006",
@@ -1543,7 +1919,11 @@
     "aptvsUrl": "https://aptvs.co.kr/apt/A46572006",
     "molitNames": [
       "벽산블루밍"
-    ]
+    ],
+    "kaptCode": "A46572006",
+    "saleHouseholds": 696,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A13410005",
@@ -1559,7 +1939,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/27482",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A13410005"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A13410005",
+    "kaptCode": "A13410005",
+    "saleHouseholds": 224,
+    "rentalHouseholds": 470,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "hn-A10027070",
@@ -1575,7 +1959,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/108651",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10027070"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10027070",
+    "kaptCode": "A10027070",
+    "saleHouseholds": 694,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10025966",
@@ -1594,7 +1982,11 @@
     "aptvsUrl": "https://aptvs.co.kr/apt/A10025966",
     "molitNames": [
       "미사강변아란티움"
-    ]
+    ],
+    "kaptCode": "A10025966",
+    "saleHouseholds": 2,
+    "rentalHouseholds": 686,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "gd-A10026403",
@@ -1610,7 +2002,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/110765",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10026403"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10026403",
+    "kaptCode": "A10026403",
+    "saleHouseholds": 660,
+    "rentalHouseholds": 27,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "hn-A46501007",
@@ -1626,7 +2022,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/25270",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A46501007"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A46501007",
+    "kaptCode": "A46501007",
+    "saleHouseholds": 686,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10024292",
@@ -1642,7 +2042,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/136150",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10024292"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10024292",
+    "kaptCode": "A10024292",
+    "saleHouseholds": 210,
+    "rentalHouseholds": 474,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "gd-A10023855",
@@ -1658,7 +2062,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%8F%99%EA%B5%AC%20%EC%83%81%EC%9D%BC%EB%8F%99%20%EA%B0%95%EB%8F%99%EB%A6%AC%EC%97%94%ED%8C%8C%ED%81%AC13%EB%8B%A8%EC%A7%80%20%EB%B6%80%EB%8F%99%EC%82%B0",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10023855"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10023855",
+    "kaptCode": "A10023855",
+    "saleHouseholds": 0,
+    "rentalHouseholds": 675,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 임대)"
   },
   {
     "id": "hn-A10027546",
@@ -1674,7 +2082,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/107958",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10027546"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10027546",
+    "kaptCode": "A10027546",
+    "saleHouseholds": 673,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10027368",
@@ -1690,7 +2102,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/108350",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10027368"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10027368",
+    "kaptCode": "A10027368",
+    "saleHouseholds": 672,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10024895",
@@ -1706,7 +2122,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://search.naver.com/search.naver?query=%EA%B2%BD%EA%B8%B0%20%ED%95%98%EB%82%A8%EC%8B%9C%20%EA%B0%90%EC%9D%BC%EB%8F%99%20%ED%95%98%EB%82%A8%EA%B0%90%EC%9D%BC%EC%8A%A4%EC%9C%97%EC%8B%9C%ED%8B%B0%ED%96%89%EB%B3%B5%EC%A3%BC%ED%83%9D6%EB%8B%A8%EC%A7%80%20%EB%B6%80%EB%8F%99%EC%82%B0",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10024895"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10024895",
+    "kaptCode": "A10024895",
+    "saleHouseholds": 0,
+    "rentalHouseholds": 672,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 임대)"
   },
   {
     "id": "gd-A10020336",
@@ -1722,7 +2142,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/173857",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10020336"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10020336",
+    "kaptCode": "A10020336",
+    "saleHouseholds": 499,
+    "rentalHouseholds": 171,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "hn-A10024992",
@@ -1738,7 +2162,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/198837",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10024992"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10024992",
+    "kaptCode": "A10024992",
+    "saleHouseholds": 48,
+    "rentalHouseholds": 621,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "hn-A10027978",
@@ -1754,7 +2182,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/143074",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10027978"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10027978",
+    "kaptCode": "A10027978",
+    "saleHouseholds": 664,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A10024562",
@@ -1770,7 +2202,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/117842",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10024562"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10024562",
+    "kaptCode": "A10024562",
+    "saleHouseholds": 514,
+    "rentalHouseholds": 142,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "hn-A10026501",
@@ -1786,7 +2222,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/113117",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10026501"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10026501",
+    "kaptCode": "A10026501",
+    "saleHouseholds": 655,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10026131",
@@ -1802,7 +2242,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/112142",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10026131"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10026131",
+    "kaptCode": "A10026131",
+    "saleHouseholds": 652,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A13402002",
@@ -1818,7 +2262,12 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/1004",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A13402002"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A13402002",
+    "householdsNote": "K-apt는 분양 385만 등록(임대 264 누락)",
+    "kaptCode": "A13402002",
+    "saleHouseholds": 385,
+    "rentalHouseholds": 264,
+    "householdsSource": "KB부동산 649세대(임대264)·SH공사 50년임대 264세대·aptvs 649(임대264 포함)+K-apt 분양 385"
   },
   {
     "id": "gd-A13402305",
@@ -1837,7 +2286,12 @@
     "aptvsUrl": "https://aptvs.co.kr/apt/A13402305",
     "molitNames": [
       "천호동삼성아파트"
-    ]
+    ],
+    "householdsNote": "K-apt는 분양 396만 등록(임대 247 누락)",
+    "kaptCode": "A13402305",
+    "saleHouseholds": 396,
+    "rentalHouseholds": 247,
+    "householdsSource": "KB부동산 643세대(임대247)·aptvs 643(임대247 포함)+K-apt 분양 396"
   },
   {
     "id": "hn-A46570703",
@@ -1853,7 +2307,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/2149",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A46570703"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A46570703",
+    "kaptCode": "A46570703",
+    "saleHouseholds": 641,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A46501305",
@@ -1869,7 +2327,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://search.naver.com/search.naver?query=%EA%B2%BD%EA%B8%B0%20%ED%95%98%EB%82%A8%EC%8B%9C%20%EB%8D%95%ED%92%8D%EB%8F%99%20%ED%9C%B4%EB%A8%BC%EC%8B%9C%EC%95%84%EA%BD%83%EB%AB%BC%EB%A7%88%EC%9D%842%EB%8B%A8%EC%A7%80%20%EB%B6%80%EB%8F%99%EC%82%B0",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A46501305"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A46501305",
+    "kaptCode": "A46501305",
+    "saleHouseholds": 0,
+    "rentalHouseholds": 638,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 임대)"
   },
   {
     "id": "gd-A13410011",
@@ -1885,7 +2347,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/102234",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A13410011"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A13410011",
+    "kaptCode": "A13410011",
+    "saleHouseholds": 193,
+    "rentalHouseholds": 443,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "hn-A10027846",
@@ -1901,7 +2367,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/143079",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10027846"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10027846",
+    "kaptCode": "A10027846",
+    "saleHouseholds": 570,
+    "rentalHouseholds": 50,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "hn-A10024472",
@@ -1917,7 +2387,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://search.naver.com/search.naver?query=%EA%B2%BD%EA%B8%B0%20%ED%95%98%EB%82%A8%EC%8B%9C%20%EA%B0%90%EC%9D%BC%EB%8F%99%20%ED%95%98%EB%82%A8%EA%B0%90%EC%9D%BC%ED%8F%AC%EC%97%A0%ED%8F%AC%EB%A0%88%20%EB%B6%80%EB%8F%99%EC%82%B0",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10024472"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10024472",
+    "kaptCode": "A10024472",
+    "saleHouseholds": 0,
+    "rentalHouseholds": 617,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 임대)"
   },
   {
     "id": "hn-A46571704",
@@ -1933,7 +2407,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/10204",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A46571704"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A46571704",
+    "kaptCode": "A46571704",
+    "saleHouseholds": 616,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10028065",
@@ -1949,7 +2427,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/106201",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10028065"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10028065",
+    "kaptCode": "A10028065",
+    "saleHouseholds": 615,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gangdong-riennpark1-84",
@@ -1965,7 +2447,11 @@
     "firstSeenDate": "2026-12-18",
     "naverUrl": "https://new.land.naver.com/complexes/102233",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A13410012"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A13410012",
+    "kaptCode": "A13410012",
+    "saleHouseholds": 146,
+    "rentalHouseholds": 459,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "gd-A10024420",
@@ -1981,7 +2467,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%20%EA%B0%95%EB%8F%99%EA%B5%AC%20%EC%83%81%EC%9D%BC%EB%8F%99%20%EA%B0%95%EB%8F%99%EB%A6%AC%EC%97%94%ED%8C%8C%ED%81%AC11%EB%8B%A8%EC%A7%80%20%EB%B6%80%EB%8F%99%EC%82%B0",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10024420"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10024420",
+    "kaptCode": "A10024420",
+    "saleHouseholds": 0,
+    "rentalHouseholds": 600,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 임대)"
   },
   {
     "id": "gd-A13488104",
@@ -1997,7 +2487,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/8755",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A13488104"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A13488104",
+    "kaptCode": "A13488104",
+    "saleHouseholds": 596,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10024104",
@@ -2013,7 +2507,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/125346",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10024104"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10024104",
+    "kaptCode": "A10024104",
+    "saleHouseholds": 595,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A46503003",
@@ -2029,7 +2527,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/26461",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A46503003"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A46503003",
+    "kaptCode": "A46503003",
+    "saleHouseholds": 594,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A10022756",
@@ -2045,7 +2547,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/144181",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10022756"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10022756",
+    "kaptCode": "A10022756",
+    "saleHouseholds": 593,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10024941",
@@ -2061,7 +2567,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/119358",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10024941"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10024941",
+    "kaptCode": "A10024941",
+    "saleHouseholds": 589,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10027308",
@@ -2077,7 +2587,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://search.naver.com/search.naver?query=%EA%B2%BD%EA%B8%B0%20%ED%95%98%EB%82%A8%EC%8B%9C%20%ED%92%8D%EC%82%B0%EB%8F%99%20%EB%AF%B8%EC%82%AC%EA%B0%95%EB%B3%80%EB%8F%84%EC%8B%9C26%EB%8B%A8%EC%A7%80%20%EB%B6%80%EB%8F%99%EC%82%B0",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10027308"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10027308",
+    "kaptCode": "A10027308",
+    "saleHouseholds": 0,
+    "rentalHouseholds": 588,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 임대)"
   },
   {
     "id": "hn-A46570205",
@@ -2093,7 +2607,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/2147",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A46570205"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A46570205",
+    "kaptCode": "A46570205",
+    "saleHouseholds": 585,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10024051",
@@ -2109,7 +2627,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/125345",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10024051"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10024051",
+    "kaptCode": "A10024051",
+    "saleHouseholds": 578,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A10021705",
@@ -2125,7 +2647,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/167997",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10021705"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10021705",
+    "kaptCode": "A10021705",
+    "saleHouseholds": 572,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A13482505",
@@ -2141,7 +2667,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/1313",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A13482505"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A13482505",
+    "kaptCode": "A13482505",
+    "saleHouseholds": 572,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A13407204",
@@ -2160,7 +2690,11 @@
     "aptvsUrl": "https://aptvs.co.kr/apt/A13407204",
     "molitNames": [
       "신동아"
-    ]
+    ],
+    "kaptCode": "A13407204",
+    "saleHouseholds": 570,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A13485301",
@@ -2179,7 +2713,11 @@
     "aptvsUrl": "https://aptvs.co.kr/apt/A13485301",
     "molitNames": [
       "현대홈타운"
-    ]
+    ],
+    "kaptCode": "A13485301",
+    "saleHouseholds": 568,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10024304",
@@ -2195,7 +2733,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/124942",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10024304"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10024304",
+    "kaptCode": "A10024304",
+    "saleHouseholds": 558,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A46570304",
@@ -2211,7 +2753,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/2148",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A46570304"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A46570304",
+    "kaptCode": "A46570304",
+    "saleHouseholds": 555,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hanam-riverview-zai-84",
@@ -2227,7 +2773,11 @@
     "firstSeenDate": "2026-12-22",
     "naverUrl": "https://new.land.naver.com/complexes/110010",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10026806"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10026806",
+    "kaptCode": "A10026806",
+    "saleHouseholds": 555,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A13410004",
@@ -2243,7 +2793,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/27478",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A13410004"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A13410004",
+    "kaptCode": "A13410004",
+    "saleHouseholds": 230,
+    "rentalHouseholds": 323,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "hn-A10026040",
@@ -2259,7 +2813,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/111865",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10026040"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10026040",
+    "kaptCode": "A10026040",
+    "saleHouseholds": 550,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A13482603",
@@ -2278,7 +2836,11 @@
     "aptvsUrl": "https://aptvs.co.kr/apt/A13482603",
     "molitNames": [
       "한양"
-    ]
+    ],
+    "kaptCode": "A13482603",
+    "saleHouseholds": 540,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A10020258",
@@ -2294,7 +2856,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/175257",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10020258"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10020258",
+    "kaptCode": "A10020258",
+    "saleHouseholds": 490,
+    "rentalHouseholds": 45,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "gd-A13486504",
@@ -2313,7 +2879,11 @@
     "aptvsUrl": "https://aptvs.co.kr/apt/A13486504",
     "molitNames": [
       "동아하이빌아파트"
-    ]
+    ],
+    "kaptCode": "A13486504",
+    "saleHouseholds": 526,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A46571502",
@@ -2329,7 +2899,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/9663",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A46571502"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A46571502",
+    "kaptCode": "A46571502",
+    "saleHouseholds": 525,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "gd-A13478601",
@@ -2345,7 +2919,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/1316",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A13478601"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A13478601",
+    "kaptCode": "A13478601",
+    "saleHouseholds": 524,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10023676",
@@ -2361,7 +2939,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/131899",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10023676"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10023676",
+    "kaptCode": "A10023676",
+    "saleHouseholds": 512,
+    "rentalHouseholds": 0,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)"
   },
   {
     "id": "hn-A10023672",
@@ -2377,7 +2959,11 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/128859",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10023672"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10023672",
+    "kaptCode": "A10023672",
+    "saleHouseholds": 340,
+    "rentalHouseholds": 170,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   },
   {
     "id": "hn-A10024124",
@@ -2393,6 +2979,10 @@
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/125343",
     "asilUrl": "https://asil.kr/asil/index.jsp",
-    "aptvsUrl": "https://aptvs.co.kr/apt/A10024124"
+    "aptvsUrl": "https://aptvs.co.kr/apt/A10024124",
+    "kaptCode": "A10024124",
+    "saleHouseholds": 340,
+    "rentalHouseholds": 168,
+    "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)"
   }
 ]
