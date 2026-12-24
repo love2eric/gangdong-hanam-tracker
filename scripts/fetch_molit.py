@@ -1,6 +1,7 @@
 import json
 import os
 import re
+import time
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta
 from urllib.parse import unquote
@@ -65,12 +66,25 @@ def fetch_items(url, service_key, lawd_cd, deal_ymd):
             "numOfRows": NUM_OF_ROWS,
             "pageNo": page_no,
         }
-        res = requests.get(
-            url,
-            params=params,
-            headers={"User-Agent": "Mozilla/5.0 (compatible; gangdong-hanam-tracker/1.0)"},
-            timeout=30,
-        )
+        res = None
+        last_err = None
+        for attempt in range(1, 5):
+            try:
+                res = requests.get(
+                    url,
+                    params=params,
+                    headers={"User-Agent": "Mozilla/5.0 (compatible; gangdong-hanam-tracker/1.0)"},
+                    timeout=30,
+                )
+                break
+            except requests.RequestException as err:
+                last_err = err
+                if attempt < 4:
+                    time.sleep(2 * attempt)
+        if res is None:
+            raise RuntimeError(
+                f"MOLIT request failed after retries ({url.rsplit('/', 1)[-1]}, LAWD_CD={lawd_cd}, DEAL_YMD={deal_ymd}): {last_err}"
+            )
         if not res.ok:
             snippet = mask_key(res.text[:500].strip(), service_key)
             raise RuntimeError(
