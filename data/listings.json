@@ -1,0 +1,32 @@
+[
+  {
+    "id": "hanam-riverview-zai-84",
+    "region": "경기 하남시",
+    "complex": "미사강변리버뷰자이",
+    "households": 555,
+    "approvalYear": 2017,
+    "areaM2": 84.9,
+    "rooms": 3,
+    "bathrooms": 2,
+    "askingSaleManwon": 146000,
+    "askingJeonseManwon": 62000,
+    "firstSeenDate": "2026-12-22",
+    "naverUrl": "https://fin.land.naver.com/map?layer=NobwRAlgJmBcYAsD2BbApmANGAzmghgE4DGCACkfijnCAL50C6QA",
+    "asilUrl": "https://asil.kr/asil/index.jsp"
+  },
+  {
+    "id": "gangdong-riennpark1-84",
+    "region": "서울 강동구",
+    "complex": "고덕리엔파크1단지",
+    "households": 1032,
+    "approvalYear": 2011,
+    "areaM2": 84.98,
+    "rooms": 3,
+    "bathrooms": 2,
+    "askingSaleManwon": 147000,
+    "askingJeonseManwon": 35000,
+    "firstSeenDate": "2026-12-18",
+    "naverUrl": "https://fin.land.naver.com/map?layer=NobwRAlgJmBcYAsD2BbApmANGAzmghgE4DGCACkfijnCAL50C6QA",
+    "asilUrl": "https://asil.kr/asil/index.jsp"
+  }
+]
