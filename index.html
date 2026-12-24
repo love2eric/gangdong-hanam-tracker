@@ -3,27 +3,51 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>이사 전용 부동산 트래커 (강동·하남)</title>
+  <title>이사 전용 부동산 트래커 (강동·하남 500세대 이상)</title>
   <style>
     * { box-sizing: border-box; }
     body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif; margin: 20px; color: #111827; background: #f9fafb; }
     h1 { margin: 0 0 6px; font-size: 22px; }
     #meta { margin: 0 0 14px; font-size: 13px; color: #4b5563; line-height: 1.5; }
-    .controls { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; align-items: center; }
+
+    .summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 14px; }
+    .card { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 12px 14px; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+    .card .label { font-size: 12px; color: #6b7280; font-weight: 600; margin-bottom: 4px; }
+    .card .value { font-size: 22px; font-weight: 800; font-variant-numeric: tabular-nums; line-height: 1.2; }
+    .card .value small { font-size: 12px; font-weight: 600; color: #6b7280; margin-left: 2px; }
+    .card .sub { font-size: 11px; color: #6b7280; margin-top: 4px; line-height: 1.45; }
+    .card.accent { border-color: #bfdbfe; background: #eff6ff; }
+    .card.sale { border-color: #bbf7d0; background: #f0fdf4; }
+    .card.rental { border-color: #fde68a; background: #fffbeb; }
+
+    .controls { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 8px; align-items: center; }
     select, input { padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 8px; background: #fff; font-size: 14px; }
+    #search { flex: 1 1 200px; min-width: 160px; }
+    #filterSummary { margin: 0 0 12px; font-size: 13px; color: #374151; font-weight: 600; }
+
     .table-wrap { overflow-x: auto; border-radius: 12px; box-shadow: 0 1px 3px rgba(0,0,0,.06); background: #fff; }
     table { width: 100%; border-collapse: collapse; background: #fff; }
-    th, td { padding: 12px 10px; border-bottom: 1px solid #e5e7eb; text-align: left; font-size: 14px; }
+    th, td { padding: 11px 9px; border-bottom: 1px solid #e5e7eb; text-align: left; font-size: 13.5px; vertical-align: middle; }
     th { background: #f3f4f6; font-weight: 600; white-space: nowrap; }
     tbody tr:last-child td { border-bottom: none; }
-    .badge-new { background: #dcfce7; color: #166534; padding: 2px 6px; border-radius: 6px; font-size: 11px; font-weight: 700; margin-left: 4px; vertical-align: middle; }
     .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
     .empty { padding: 28px 16px; text-align: center; color: #6b7280; font-size: 14px; }
     a { color: #2563eb; text-decoration: none; }
     a:hover { text-decoration: underline; }
+    .muted { color: #9ca3af; }
+    .sub { color: #6b7280; font-size: 12px; }
+    .badge { display: inline-block; padding: 2px 7px; border-radius: 6px; font-size: 11px; font-weight: 700; vertical-align: middle; white-space: nowrap; }
+    .badge-sale { background: #dcfce7; color: #166534; }
+    .badge-rental { background: #fef3c7; color: #92400e; }
+    .cell-title strong { font-size: 14px; }
+    .aptvs-link { color: #7c3aed; }
+    .note { margin-top: 12px; font-size: 12px; color: #6b7280; line-height: 1.6; }
 
     @media (max-width: 820px) {
       body { margin: 14px; }
+      .summary { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+      .card { padding: 10px 12px; }
+      .card .value { font-size: 19px; }
       .table-wrap { background: transparent; box-shadow: none; overflow: visible; }
       table, thead, tbody, tr, td { display: block; width: 100%; }
       thead { display: none; }
@@ -43,6 +67,7 @@
         padding: 6px 0;
         border-bottom: 1px solid #f3f4f6;
         text-align: right;
+        font-size: 13.5px;
       }
       td:last-child { border-bottom: none; padding-bottom: 2px; }
       td::before {
@@ -62,33 +87,51 @@
         margin-bottom: 4px;
       }
       td.cell-title::before { display: none; }
+      td.cell-title strong { font-size: 16px; }
+      td.cell-title .badge { margin-left: 6px; }
     }
   </style>
 </head>
 <body>
-  <h1>이사 전용 부동산 트래커</h1>
-  <p id="meta">기준: 500세대 이상 · 전용 59~113㎡ · 방 3+ · 욕실 2+ · 매매 최저가 상단</p>
+  <h1>이사 전용 부동산 트래커 · 강동·하남 500세대 이상 전수</h1>
+  <p id="meta">기준일 2026-12-24 · 서울 강동구 + 경기 하남시 500세대 이상 아파트 전수 · 실거래 동기화 확인 중…</p>
+
+  <section class="summary" id="summary"></section>
 
   <div class="controls">
-    <select id="regionFilter"><option value="ALL">전체 지역</option></select>
-    <input id="minYear" type="number" placeholder="최소 승인연도 (예: 2010)" style="width: 210px;" />
+    <select id="regionFilter">
+      <option value="ALL">전체 지역</option>
+      <option value="서울 강동구">서울 강동구</option>
+      <option value="경기 하남시">경기 하남시</option>
+    </select>
+    <select id="rentalFilter">
+      <option value="ALL">임대 포함</option>
+      <option value="SALE">분양만</option>
+      <option value="RENTAL">임대만</option>
+    </select>
+    <input id="search" type="search" placeholder="단지명 · 동 검색" />
     <select id="sortBy">
-      <option value="sale_asc">매매 최저가순</option>
-      <option value="gap_asc">갭 적은순</option>
-      <option value="newest">신규 등록순</option>
+      <option value="households_desc">세대수순</option>
+      <option value="trade_desc">최근 매매가순</option>
+      <option value="jeonse_desc">최근 전세가순</option>
+      <option value="name_asc">단지명순</option>
+      <option value="year_desc">준공연도순</option>
     </select>
   </div>
+  <p id="filterSummary"></p>
 
   <div class="table-wrap">
     <table>
       <thead>
         <tr>
-          <th>단지 / 상태</th>
+          <th>단지</th>
           <th>지역</th>
-          <th>스펙</th>
+          <th>구분</th>
+          <th class="num">세대수</th>
+          <th class="num">준공</th>
+          <th class="num">대표면적</th>
           <th class="num">매매 호가</th>
           <th class="num">전세 호가</th>
-          <th class="num">갭(Gap)</th>
           <th class="num">최근 매매 실거래</th>
           <th class="num">최근 전세 실거래</th>
           <th>바로가기</th>
@@ -98,78 +141,175 @@
     </table>
   </div>
 
+  <p class="note">
+    ※ 분양/임대 구분과 세대수는 aptvs(기준일 2026-12-24) 단지 단위 표기를 따랐으며, 혼합단지(공공분양+임대 등)의 내부 세대 분할은 원천에 없어 반영하지 않았습니다.
+    따라서 분양·임대 세대수 합계는 <strong>isRental 기준 단지 합계</strong>입니다.<br />
+    ※ 매매·전세 호가는 네이버 부동산 자동 조회가 서버에서 차단되어, 기존에 확인된 2곳만 값이 있고 나머지는 지어내지 않고 <strong>“링크 확인”</strong>으로 표시했습니다.<br />
+    ※ 실거래(매매·전세)는 국토교통부 자료(trades_history.json, 최근 2개월)에서 지역·동·단지명을 정규화해 매칭했고, 각 단지의 가장 최근 거래를 표시합니다.
+  </p>
+
   <script>
     const fmtUk = (manwon) => manwon == null ? "-" : `${(manwon / 10000).toFixed(2)}억`;
-    const normName = (s) => (s || "").replace(/\s+/g, "").toLowerCase();
-    const isNew = (dateStr) => {
-      if (!dateStr) return false;
-      const parsed = new Date(`${dateStr}T00:00:00+09:00`).getTime();
-      if (Number.isNaN(parsed)) return false;
-      const diffDays = (Date.now() - parsed) / 86400000;
-      return diffDays >= 0 && diffDays <= 3;
-    };
+    const fmtNum = (n) => n == null ? "-" : Number(n).toLocaleString("ko-KR");
+    const fmtArea = (a) => a == null ? "-" : `${Number(Number(a).toFixed(2))}㎡`;
+    const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+    // 단지명 정규화: 공백·기호 제거 + 표기 차이 통일 (e편한세상/이편한세상, IPARK/아이파크, 에스-클래스/S클래스, 아파트 접미사 등)
+    const normName = (s) => String(s || "")
+      .toLowerCase()
+      .replace(/[\s·.,\/\[\]_\-()]/g, "")
+      .replace(/이편한세상/g, "e편한세상")
+      .replace(/아이파크/g, "ipark")
+      .replace(/에스클래스/g, "s클래스")
+      .replace(/엔에이치에프/g, "nhf")
+      .replace(/아파트/g, "");
+
+    const sortDongThenName = (a, b) => (a.dong || "").localeCompare(b.dong || "", "ko") || (a.complex || "").localeCompare(b.complex || "", "ko");
 
     let listings = [];
     let tradeRecords = [];
+    let tradeUpdatedAt = "";
 
-    function latestTrade(region, complex, areaM2, type) {
-      const target = normName(complex);
-      const matches = tradeRecords
-        .filter(r => {
-          if (r.type !== type) return false;
-          if (region && r.region && r.region !== region) return false;
-          if (Math.abs(Number(r.area_m2) - Number(areaM2)) > 2.5) return false;
-          const apt = normName(r.apt);
-          return apt === target || apt.endsWith(target) || target.endsWith(apt);
-        })
-        .sort((a, b) => (b.deal_date || "").localeCompare(a.deal_date || ""));
-      return matches[0] || null;
+    function buildRecordIndex(records) {
+      const idx = new Map(); // "region|dong|normApt" -> records[]
+      for (const r of records) {
+        if (!r.region || !r.dong || !r.apt) continue;
+        const k = `${r.region}|${r.dong}|${normName(r.apt)}`;
+        if (!idx.has(k)) idx.set(k, []);
+        idx.get(k).push(r);
+      }
+      return idx;
+    }
+
+    function matchRecordsFor(x, idx) {
+      const keys = new Set([normName(x.complex)]);
+      for (const alias of (x.molitNames || [])) keys.add(normName(alias));
+      const out = [];
+      for (const k of keys) {
+        const recs = idx.get(`${x.region}|${x.dong}|${k}`);
+        if (recs) for (const r of recs) out.push(r);
+      }
+      return out;
+    }
+
+    function latestOfType(recs, type) {
+      const list = recs.filter((r) => r.type === type);
+      if (!list.length) return null;
+      list.sort((a, b) => String(b.deal_date || "").localeCompare(String(a.deal_date || "")) || (Number(b.price_manwon) || 0) - (Number(a.price_manwon) || 0));
+      return list[0];
+    }
+
+    function computeMatches() {
+      const idx = buildRecordIndex(tradeRecords);
+      for (const x of listings) {
+        const recs = matchRecordsFor(x, idx);
+        x._trade = latestOfType(recs, "trade");
+        x._jeonse = latestOfType(recs, "jeonse");
+      }
+    }
+
+    function renderSummary() {
+      const n = listings.length;
+      const sum = (arr) => arr.reduce((s, x) => s + (Number(x.households) || 0), 0);
+      const sale = listings.filter((x) => !x.isRental);
+      const rental = listings.filter((x) => x.isRental);
+      const gd = listings.filter((x) => x.region === "서울 강동구");
+      const hn = listings.filter((x) => x.region === "경기 하남시");
+      const gdSale = gd.filter((x) => !x.isRental), gdRental = gd.filter((x) => x.isRental);
+      const hnSale = hn.filter((x) => !x.isRental), hnRental = hn.filter((x) => x.isRental);
+      const tradeMatched = listings.filter((x) => x._trade).length;
+      const jeonseMatched = listings.filter((x) => x._jeonse).length;
+
+      const card = (cls, label, value, unit, sub) => `
+        <div class="card ${cls}">
+          <div class="label">${label}</div>
+          <div class="value">${value}${unit ? `<small>${unit}</small>` : ""}</div>
+          ${sub ? `<div class="sub">${sub}</div>` : ""}
+        </div>`;
+
+      document.getElementById("summary").innerHTML = [
+        card("accent", "총 단지 수 (500세대↑)", fmtNum(n), "곳", `서울 강동구 ${gd.length}곳 · 경기 하남시 ${hn.length}곳`),
+        card("sale", "분양 단지", fmtNum(sale.length), "곳", `분양 세대 ${fmtNum(sum(sale))}세대`),
+        card("rental", "임대 단지", fmtNum(rental.length), "곳", `임대 세대 ${fmtNum(sum(rental))}세대`),
+        card("", "총 세대수", fmtNum(sum(listings)), "세대", `분양 ${fmtNum(sum(sale))} · 임대 ${fmtNum(sum(rental))}세대`),
+        card("", "서울 강동구", `${gd.length}곳`, "", `총 ${fmtNum(sum(gd))}세대<br />분양 ${gdSale.length}곳 ${fmtNum(sum(gdSale))}세대 · 임대 ${gdRental.length}곳 ${fmtNum(sum(gdRental))}세대`),
+        card("", "경기 하남시", `${hn.length}곳`, "", `총 ${fmtNum(sum(hn))}세대<br />분양 ${hnSale.length}곳 ${fmtNum(sum(hnSale))}세대 · 임대 ${hnRental.length}곳 ${fmtNum(sum(hnRental))}세대`),
+        card("", "최근 매매 실거래 매칭", fmtNum(tradeMatched), "곳", `${n}곳 중 ${tradeMatched}곳 (${(tradeMatched / n * 100).toFixed(0)}%)`),
+        card("", "최근 전세 실거래 매칭", fmtNum(jeonseMatched), "곳", `${n}곳 중 ${jeonseMatched}곳 (${(jeonseMatched / n * 100).toFixed(0)}%)`),
+      ].join("");
+    }
+
+    function fxCell(r) {
+      if (!r) return '<span class="muted">거래 없음</span>';
+      return `${fmtUk(r.price_manwon)}<br /><span class="sub">${fmtArea(r.area_m2)} · ${String(r.deal_date || "").slice(5)}</span>`;
+    }
+
+    function askCell(v, url) {
+      if (v != null) return fmtUk(v);
+      return `<a class="muted" href="${esc(url)}" target="_blank" rel="noreferrer">링크 확인</a>`;
     }
 
     function render() {
       const region = document.getElementById("regionFilter").value;
-      const minYear = Number(document.getElementById("minYear").value || 0);
+      const rentalMode = document.getElementById("rentalFilter").value;
+      const q = normName(document.getElementById("search").value);
       const sortBy = document.getElementById("sortBy").value;
 
-      const filtered = listings
-        .filter(x => x.households >= 500 && x.areaM2 >= 59 && x.areaM2 <= 113 && x.rooms >= 3 && x.bathrooms >= 2)
-        .filter(x => region === "ALL" || x.region === region)
-        .filter(x => !minYear || x.approvalYear >= minYear)
-        .map(x => ({
-          ...x,
-          gap: x.askingSaleManwon != null && x.askingJeonseManwon != null
-            ? x.askingSaleManwon - x.askingJeonseManwon
-            : null,
-        }));
+      const filtered = listings.filter((x) => {
+        if (region !== "ALL" && x.region !== region) return false;
+        if (rentalMode === "SALE" && x.isRental) return false;
+        if (rentalMode === "RENTAL" && !x.isRental) return false;
+        if (q) {
+          const hay = normName(`${x.complex} ${x.dong} ${x.region}`);
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
 
       filtered.sort((a, b) => {
-        if (sortBy === "gap_asc") return (a.gap ?? Infinity) - (b.gap ?? Infinity);
-        if (sortBy === "newest") return (b.firstSeenDate || "").localeCompare(a.firstSeenDate || "");
-        return (a.askingSaleManwon ?? Infinity) - (b.askingSaleManwon ?? Infinity);
+        if (sortBy === "trade_desc") {
+          const av = a._trade ? a._trade.price_manwon : -Infinity;
+          const bv = b._trade ? b._trade.price_manwon : -Infinity;
+          return (bv - av) || sortDongThenName(a, b);
+        }
+        if (sortBy === "jeonse_desc") {
+          const av = a._jeonse ? a._jeonse.price_manwon : -Infinity;
+          const bv = b._jeonse ? b._jeonse.price_manwon : -Infinity;
+          return (bv - av) || sortDongThenName(a, b);
+        }
+        if (sortBy === "name_asc") return (a.complex || "").localeCompare(b.complex || "", "ko");
+        if (sortBy === "year_desc") return ((b.approvalYear || 0) - (a.approvalYear || 0)) || ((b.households || 0) - (a.households || 0));
+        return ((b.households || 0) - (a.households || 0)) || sortDongThenName(a, b);
       });
+
+      const fHh = filtered.reduce((s, x) => s + (Number(x.households) || 0), 0);
+      const fSale = filtered.filter((x) => !x.isRental);
+      const fRental = filtered.filter((x) => x.isRental);
+      document.getElementById("filterSummary").textContent =
+        `현재 화면: ${filtered.length}곳 · ${fmtNum(fHh)}세대 (분양 ${fSale.length}곳 ${fmtNum(fSale.reduce((s, x) => s + x.households, 0))}세대 · 임대 ${fRental.length}곳 ${fmtNum(fRental.reduce((s, x) => s + x.households, 0))}세대)`;
 
       const tbody = document.getElementById("rows");
       if (!filtered.length) {
-        tbody.innerHTML = '<tr><td colspan="9" class="empty">조건에 맞는 단지가 없습니다.</td></tr>';
+        tbody.innerHTML = '<tr><td colspan="11" class="empty">조건에 맞는 단지가 없습니다.</td></tr>';
         return;
       }
 
-      tbody.innerHTML = filtered.map(x => {
-        const trade = latestTrade(x.region, x.complex, x.areaM2, "trade");
-        const jeonse = latestTrade(x.region, x.complex, x.areaM2, "jeonse");
+      tbody.innerHTML = filtered.map((x) => {
+        const areaCell = x.areaM2 != null ? fmtArea(x.areaM2) : (x._trade || x._jeonse) ? `<span class="sub">최근 ${fmtArea((x._trade || x._jeonse).area_m2)}</span>` : "-";
         return `
           <tr>
-            <td class="cell-title"><strong>${x.complex}</strong>${isNew(x.firstSeenDate) ? '<span class="badge-new">NEW</span>' : ""}</td>
-            <td data-label="지역">${x.region}</td>
-            <td data-label="스펙">${x.households}세대 · ${x.approvalYear}년 · ${x.areaM2}㎡ · ${x.rooms}R/${x.bathrooms}B</td>
-            <td class="num" data-label="매매 호가">${fmtUk(x.askingSaleManwon)}</td>
-            <td class="num" data-label="전세 호가">${fmtUk(x.askingJeonseManwon)}</td>
-            <td class="num" data-label="갭(Gap)">${fmtUk(x.gap)}</td>
-            <td class="num" data-label="최근 매매 실거래">${trade ? `${fmtUk(trade.price_manwon)} (${trade.deal_date.slice(5)})` : "-"}</td>
-            <td class="num" data-label="최근 전세 실거래">${jeonse ? `${fmtUk(jeonse.price_manwon)} (${jeonse.deal_date.slice(5)})` : "-"}</td>
-            <td data-label="바로가기"><a href="${x.naverUrl}" target="_blank" rel="noreferrer">네이버</a> · <a href="${x.asilUrl}" target="_blank" rel="noreferrer">아실</a></td>
-          </tr>
-        `;
+            <td class="cell-title"><strong>${esc(x.complex)}</strong> <span class="badge ${x.isRental ? "badge-rental" : "badge-sale"}">${x.isRental ? "임대" : "분양"}</span></td>
+            <td data-label="지역">${esc(x.region)} · ${esc(x.dong)}</td>
+            <td data-label="구분"><span class="badge ${x.isRental ? "badge-rental" : "badge-sale"}">${x.isRental ? "임대" : "분양"}</span></td>
+            <td class="num" data-label="세대수"><strong>${fmtNum(x.households)}세대</strong></td>
+            <td class="num" data-label="준공">${x.approvalYear ? `${x.approvalYear}년` : "-"}</td>
+            <td class="num" data-label="대표면적">${areaCell}</td>
+            <td class="num" data-label="매매 호가">${askCell(x.askingSaleManwon, x.naverUrl)}</td>
+            <td class="num" data-label="전세 호가">${askCell(x.askingJeonseManwon, x.naverUrl)}</td>
+            <td class="num" data-label="최근 매매 실거래">${fxCell(x._trade)}</td>
+            <td class="num" data-label="최근 전세 실거래">${fxCell(x._jeonse)}</td>
+            <td data-label="바로가기"><a href="${esc(x.naverUrl)}" target="_blank" rel="noreferrer">네이버</a>${x.aptvsUrl ? ` · <a class="aptvs-link" href="${esc(x.aptvsUrl)}" target="_blank" rel="noreferrer">APT:VS</a>` : ""} · <a href="${esc(x.asilUrl)}" target="_blank" rel="noreferrer">아실</a></td>
+          </tr>`;
       }).join("");
     }
 
@@ -181,28 +321,22 @@
       ]);
 
       listings = lRes.ok ? await lRes.json() : [];
+      listings.sort((a, b) => ((b.households || 0) - (a.households || 0)) || sortDongThenName(a, b));
       if (tRes && tRes.ok) {
         const tJson = await tRes.json();
         tradeRecords = tJson.records || [];
-        if (tJson.updated_at) {
-          meta.textContent += ` · 실거래 동기화: ${tJson.updated_at}`;
-        }
-      } else {
-        meta.textContent += " · 실거래 데이터: 아직 동기화 전";
+        tradeUpdatedAt = tJson.updated_at || "";
       }
+      computeMatches();
 
-      const select = document.getElementById("regionFilter");
-      const regions = [...new Set(listings.map(x => x.region))];
-      for (const r of regions) {
-        const opt = document.createElement("option");
-        opt.value = r;
-        opt.textContent = r;
-        select.appendChild(opt);
-      }
+      const n = listings.length;
+      const gdN = listings.filter((x) => x.region === "서울 강동구").length;
+      const hnN = listings.filter((x) => x.region === "경기 하남시").length;
+      meta.textContent = `기준일 2026-12-24 · 서울 강동구 · 경기 하남시 500세대 이상 아파트 ${n}곳 전수 (강동 ${gdN} · 하남 ${hnN}) · 실거래 동기화: ${tradeUpdatedAt || "미확인"} · 실거래 ${fmtNum(tradeRecords.length)}건`;
 
-      ["regionFilter", "minYear", "sortBy"].forEach(id =>
-        document.getElementById(id).addEventListener("input", render)
-      );
+      renderSummary();
+      ["regionFilter", "rentalFilter", "sortBy"].forEach((id) => document.getElementById(id).addEventListener("change", render));
+      document.getElementById("search").addEventListener("input", render);
       render();
     }
 
