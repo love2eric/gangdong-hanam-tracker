@@ -8,8 +8,8 @@
     "approvalYear": 2024,
     "isRental": false,
     "areaM2": 84.99,
-    "askingSaleManwon": null,
-    "askingJeonseManwon": null,
+    "askingSaleManwon": 140000,
+    "askingJeonseManwon": 55000,
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/155817",
     "asilUrl": "https://asil.kr/app/apt_info.jsp?os=pc&apt=1500073914",
@@ -19,7 +19,9 @@
     "rentalHouseholds": 1046,
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)",
     "asilAptSeq": "1500073914",
-    "naverComplexId": "155817"
+    "naverComplexId": "155817",
+    "askingSource": "아실(Asil) 단지 매물 목록 최저 호가 · 조회 2026-12-24",
+    "askingAsOf": "2026-12-24"
   },
   {
     "id": "gd-A10025263",
@@ -30,8 +32,8 @@
     "approvalYear": 2019,
     "isRental": false,
     "areaM2": 59.78,
-    "askingSaleManwon": null,
-    "askingJeonseManwon": null,
+    "askingSaleManwon": 185000,
+    "askingJeonseManwon": 80000,
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/113907",
     "asilUrl": "https://asil.kr/app/apt_info.jsp?os=pc&apt=1500058938",
@@ -41,7 +43,9 @@
     "rentalHouseholds": 140,
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)",
     "asilAptSeq": "1500058938",
-    "naverComplexId": "113907"
+    "naverComplexId": "113907",
+    "askingSource": "아실(Asil) 단지 매물 목록 최저 호가 · 조회 2026-12-24",
+    "askingAsOf": "2026-12-24"
   },
   {
     "id": "gd-A10025010",
@@ -52,8 +56,8 @@
     "approvalYear": 2020,
     "isRental": false,
     "areaM2": 59.98,
-    "askingSaleManwon": null,
-    "askingJeonseManwon": null,
+    "askingSaleManwon": 175000,
+    "askingJeonseManwon": 85000,
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/119341",
     "asilUrl": "https://asil.kr/app/apt_info.jsp?os=pc&apt=1500060287",
@@ -63,7 +67,9 @@
     "rentalHouseholds": 108,
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)",
     "asilAptSeq": "1500060287",
-    "naverComplexId": "119341"
+    "naverComplexId": "119341",
+    "askingSource": "아실(Asil) 단지 매물 목록 최저 호가 · 조회 2026-12-24",
+    "askingAsOf": "2026-12-24"
   },
   {
     "id": "gd-A10027207",
@@ -74,8 +80,8 @@
     "approvalYear": 2016,
     "isRental": false,
     "areaM2": 59.35,
-    "askingSaleManwon": null,
-    "askingJeonseManwon": null,
+    "askingSaleManwon": 185000,
+    "askingJeonseManwon": 85000,
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/108187",
     "asilUrl": "https://asil.kr/app/apt_info.jsp?os=pc&apt=20348253",
@@ -85,7 +91,9 @@
     "rentalHouseholds": 221,
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)",
     "asilAptSeq": "20348253",
-    "naverComplexId": "108187"
+    "naverComplexId": "108187",
+    "askingSource": "아실(Asil) 단지 매물 목록 최저 호가 · 조회 2026-12-24",
+    "askingAsOf": "2026-12-24"
   },
   {
     "id": "gd-A13485302",
@@ -96,8 +104,8 @@
     "approvalYear": 2008,
     "isRental": false,
     "areaM2": 84.98,
-    "askingSaleManwon": null,
-    "askingJeonseManwon": null,
+    "askingSaleManwon": 165000,
+    "askingJeonseManwon": 72000,
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/22570",
     "asilUrl": "https://asil.kr/app/apt_info.jsp?os=pc&apt=20100761",
@@ -110,7 +118,9 @@
     "rentalHouseholds": 0,
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)",
     "asilAptSeq": "20100761",
-    "naverComplexId": "22570"
+    "naverComplexId": "22570",
+    "askingSource": "아실(Asil) 단지 매물 목록 최저 호가 · 조회 2026-12-24",
+    "askingAsOf": "2026-12-24"
   },
   {
     "id": "gd-A13405201",
@@ -121,8 +131,8 @@
     "approvalYear": 2000,
     "isRental": false,
     "areaM2": 59.64,
-    "askingSaleManwon": null,
-    "askingJeonseManwon": null,
+    "askingSaleManwon": 143000,
+    "askingJeonseManwon": 54000,
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/3118",
     "asilUrl": "https://asil.kr/app/apt_info.jsp?os=pc&apt=1623",
@@ -135,7 +145,9 @@
     "rentalHouseholds": 0,
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)",
     "asilAptSeq": "1623",
-    "naverComplexId": "3118"
+    "naverComplexId": "3118",
+    "askingSource": "아실(Asil) 단지 매물 목록 최저 호가 · 조회 2026-12-24",
+    "askingAsOf": "2026-12-24"
   },
   {
     "id": "hn-A10027691",
@@ -157,7 +169,9 @@
     "rentalHouseholds": 2742,
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 임대)",
     "asilAptSeq": "20329054",
-    "naverLinkType": "search"
+    "naverLinkType": "search",
+    "askingSource": "아실(Asil) 단지 매물 목록 최저 호가 · 조회 2026-12-24",
+    "askingAsOf": "2026-12-24"
   },
   {
     "id": "gd-A13407104",
@@ -168,8 +182,8 @@
     "approvalYear": 1983,
     "isRental": false,
     "areaM2": 66.87,
-    "askingSaleManwon": null,
-    "askingJeonseManwon": null,
+    "askingSaleManwon": 140000,
+    "askingJeonseManwon": 40000,
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/1308",
     "asilUrl": "https://asil.kr/app/apt_info.jsp?os=pc&apt=1538",
@@ -182,7 +196,9 @@
     "rentalHouseholds": 0,
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)",
     "asilAptSeq": "1538",
-    "naverComplexId": "1308"
+    "naverComplexId": "1308",
+    "askingSource": "아실(Asil) 단지 매물 목록 최저 호가 · 조회 2026-12-24",
+    "askingAsOf": "2026-12-24"
   },
   {
     "id": "gd-A13472701",
@@ -193,8 +209,8 @@
     "approvalYear": 2011,
     "isRental": false,
     "areaM2": 84.83,
-    "askingSaleManwon": null,
-    "askingJeonseManwon": null,
+    "askingSaleManwon": 142000,
+    "askingJeonseManwon": 80000,
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/102235",
     "asilUrl": "https://asil.kr/app/apt_info.jsp?os=pc&apt=20135126",
@@ -204,7 +220,9 @@
     "rentalHouseholds": 1814,
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)",
     "asilAptSeq": "20135126",
-    "naverComplexId": "102235"
+    "naverComplexId": "102235",
+    "askingSource": "아실(Asil) 단지 매물 목록 최저 호가 · 조회 2026-12-24",
+    "askingAsOf": "2026-12-24"
   },
   {
     "id": "hn-A10027476",
@@ -226,7 +244,9 @@
     "rentalHouseholds": 2180,
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 임대)",
     "asilAptSeq": "20339974",
-    "naverLinkType": "search"
+    "naverLinkType": "search",
+    "askingSource": "아실(Asil) 단지 매물 목록 최저 호가 · 조회 2026-12-24",
+    "askingAsOf": "2026-12-24"
   },
   {
     "id": "hn-A46571004",
@@ -237,8 +257,8 @@
     "approvalYear": 1994,
     "isRental": false,
     "areaM2": 59.97,
-    "askingSaleManwon": null,
-    "askingJeonseManwon": null,
+    "askingSaleManwon": 72000,
+    "askingJeonseManwon": 55000,
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/2154",
     "asilUrl": "https://asil.kr/app/apt_info.jsp?os=pc&apt=9419",
@@ -251,7 +271,9 @@
     "rentalHouseholds": 0,
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)",
     "asilAptSeq": "9419",
-    "naverComplexId": "2154"
+    "naverComplexId": "2154",
+    "askingSource": "아실(Asil) 단지 매물 목록 최저 호가 · 조회 2026-12-24",
+    "askingAsOf": "2026-12-24"
   },
   {
     "id": "gd-A10025415",
@@ -262,8 +284,8 @@
     "approvalYear": 2019,
     "isRental": false,
     "areaM2": 59.11,
-    "askingSaleManwon": null,
-    "askingJeonseManwon": null,
+    "askingSaleManwon": 155000,
+    "askingJeonseManwon": 52000,
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/113432",
     "asilUrl": "https://asil.kr/app/apt_info.jsp?os=pc&apt=1500058574",
@@ -273,7 +295,9 @@
     "rentalHouseholds": 156,
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)",
     "asilAptSeq": "1500058574",
-    "naverComplexId": "113432"
+    "naverComplexId": "113432",
+    "askingSource": "아실(Asil) 단지 매물 목록 최저 호가 · 조회 2026-12-24",
+    "askingAsOf": "2026-12-24"
   },
   {
     "id": "gd-A10025112",
@@ -284,8 +308,8 @@
     "approvalYear": 2019,
     "isRental": false,
     "areaM2": 84.92,
-    "askingSaleManwon": null,
-    "askingJeonseManwon": null,
+    "askingSaleManwon": 168000,
+    "askingJeonseManwon": 80000,
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/117309",
     "asilUrl": "https://asil.kr/app/apt_info.jsp?os=pc&apt=1500059822",
@@ -295,7 +319,9 @@
     "rentalHouseholds": 0,
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)",
     "asilAptSeq": "1500059822",
-    "naverComplexId": "117309"
+    "naverComplexId": "117309",
+    "askingSource": "아실(Asil) 단지 매물 목록 최저 호가 · 조회 2026-12-24",
+    "askingAsOf": "2026-12-24"
   },
   {
     "id": "gd-A10024473",
@@ -306,8 +332,8 @@
     "approvalYear": 2021,
     "isRental": false,
     "areaM2": 84.44,
-    "askingSaleManwon": null,
-    "askingJeonseManwon": null,
+    "askingSaleManwon": 145000,
+    "askingJeonseManwon": 77000,
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/121977",
     "asilUrl": "https://asil.kr/app/apt_info.jsp?os=pc&apt=1500060907",
@@ -317,7 +343,9 @@
     "rentalHouseholds": 0,
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)",
     "asilAptSeq": "1500060907",
-    "naverComplexId": "121977"
+    "naverComplexId": "121977",
+    "askingSource": "아실(Asil) 단지 매물 목록 최저 호가 · 조회 2026-12-24",
+    "askingAsOf": "2026-12-24"
   },
   {
     "id": "gd-A10025104",
@@ -328,8 +356,8 @@
     "approvalYear": 2019,
     "isRental": false,
     "areaM2": 59.97,
-    "askingSaleManwon": null,
-    "askingJeonseManwon": null,
+    "askingSaleManwon": 180000,
+    "askingJeonseManwon": 75000,
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/118210",
     "asilUrl": "https://asil.kr/app/apt_info.jsp?os=pc&apt=1500059984",
@@ -339,7 +367,9 @@
     "rentalHouseholds": 96,
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)",
     "asilAptSeq": "1500059984",
-    "naverComplexId": "118210"
+    "naverComplexId": "118210",
+    "askingSource": "아실(Asil) 단지 매물 목록 최저 호가 · 조회 2026-12-24",
+    "askingAsOf": "2026-12-24"
   },
   {
     "id": "hn-A46571103",
@@ -350,8 +380,8 @@
     "approvalYear": 1994,
     "isRental": false,
     "areaM2": 84.89,
-    "askingSaleManwon": null,
-    "askingJeonseManwon": null,
+    "askingSaleManwon": 90000,
+    "askingJeonseManwon": 55000,
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/2155",
     "asilUrl": "https://asil.kr/app/apt_info.jsp?os=pc&apt=9418",
@@ -361,7 +391,9 @@
     "rentalHouseholds": 0,
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)",
     "asilAptSeq": "9418",
-    "naverComplexId": "2155"
+    "naverComplexId": "2155",
+    "askingSource": "아실(Asil) 단지 매물 목록 최저 호가 · 조회 2026-12-24",
+    "askingAsOf": "2026-12-24"
   },
   {
     "id": "hn-A10027686",
@@ -372,8 +404,8 @@
     "approvalYear": 2016,
     "isRental": false,
     "areaM2": 84.98,
-    "askingSaleManwon": null,
-    "askingJeonseManwon": null,
+    "askingSaleManwon": 157000,
+    "askingJeonseManwon": 79000,
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/107023",
     "asilUrl": "https://asil.kr/app/apt_info.jsp?os=pc&apt=20331647",
@@ -383,7 +415,9 @@
     "rentalHouseholds": 0,
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)",
     "asilAptSeq": "20331647",
-    "naverComplexId": "107023"
+    "naverComplexId": "107023",
+    "askingSource": "아실(Asil) 단지 매물 목록 최저 호가 · 조회 2026-12-24",
+    "askingAsOf": "2026-12-24"
   },
   {
     "id": "hn-A10026105",
@@ -405,7 +439,9 @@
     "rentalHouseholds": 1632,
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 임대)",
     "asilAptSeq": "20374198",
-    "naverLinkType": "search"
+    "naverLinkType": "search",
+    "askingSource": "아실(Asil) 단지 매물 목록 최저 호가 · 조회 2026-12-24",
+    "askingAsOf": "2026-12-24"
   },
   {
     "id": "gd-A13405003",
@@ -416,8 +452,8 @@
     "approvalYear": 2007,
     "isRental": false,
     "areaM2": 59.98,
-    "askingSaleManwon": null,
-    "askingJeonseManwon": null,
+    "askingSaleManwon": 155000,
+    "askingJeonseManwon": 76000,
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/19578",
     "asilUrl": "https://asil.kr/app/apt_info.jsp?os=pc&apt=20071454",
@@ -427,7 +463,9 @@
     "rentalHouseholds": 0,
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)",
     "asilAptSeq": "20071454",
-    "naverComplexId": "19578"
+    "naverComplexId": "19578",
+    "askingSource": "아실(Asil) 단지 매물 목록 최저 호가 · 조회 2026-12-24",
+    "askingAsOf": "2026-12-24"
   },
   {
     "id": "hn-A10028139",
@@ -438,8 +476,8 @@
     "approvalYear": 2014,
     "isRental": false,
     "areaM2": 59.96,
-    "askingSaleManwon": null,
-    "askingJeonseManwon": null,
+    "askingSaleManwon": 120000,
+    "askingJeonseManwon": 68000,
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/105286",
     "asilUrl": "https://asil.kr/app/apt_info.jsp?os=pc&apt=20305302",
@@ -449,7 +487,9 @@
     "rentalHouseholds": 0,
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)",
     "asilAptSeq": "20305302",
-    "naverComplexId": "105286"
+    "naverComplexId": "105286",
+    "askingSource": "아실(Asil) 단지 매물 목록 최저 호가 · 조회 2026-12-24",
+    "askingAsOf": "2026-12-24"
   },
   {
     "id": "hn-A10025941",
@@ -471,7 +511,9 @@
     "rentalHouseholds": 1492,
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 임대)",
     "asilAptSeq": "20381226",
-    "naverLinkType": "search"
+    "naverLinkType": "search",
+    "askingSource": "아실(Asil) 단지 매물 목록 최저 호가 · 조회 2026-12-24",
+    "askingAsOf": "2026-12-24"
   },
   {
     "id": "hn-A10027379",
@@ -482,8 +524,8 @@
     "approvalYear": 2016,
     "isRental": false,
     "areaM2": 84.67,
-    "askingSaleManwon": null,
-    "askingJeonseManwon": null,
+    "askingSaleManwon": 120000,
+    "askingJeonseManwon": 72000,
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/107024",
     "asilUrl": "https://asil.kr/app/apt_info.jsp?os=pc&apt=20340610",
@@ -493,7 +535,9 @@
     "rentalHouseholds": 0,
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)",
     "asilAptSeq": "20340610",
-    "naverComplexId": "107024"
+    "naverComplexId": "107024",
+    "askingSource": "아실(Asil) 단지 매물 목록 최저 호가 · 조회 2026-12-24",
+    "askingAsOf": "2026-12-24"
   },
   {
     "id": "hn-A10026784",
@@ -504,7 +548,7 @@
     "approvalYear": 2017,
     "isRental": false,
     "areaM2": 59.83,
-    "askingSaleManwon": null,
+    "askingSaleManwon": 103000,
     "askingJeonseManwon": null,
     "firstSeenDate": "2026-12-24",
     "naverUrl": "https://new.land.naver.com/complexes/165797",
@@ -515,7 +559,9 @@
     "rentalHouseholds": 912,
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)",
     "asilAptSeq": "20357063",
-    "naverComplexId": "165797"
+    "naverComplexId": "165797",
+    "askingSource": "아실(Asil) 단지 매물 목록 최저 호가 · 조회 2026-12-24",
+    "askingAsOf": "2026-12-24"
   },
   {
     "id": "hn-A10027180",
