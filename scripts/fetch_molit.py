@@ -19,6 +19,23 @@ BASE_REGIONS = {
     "경기 하남시": "41450",
 }
 
+# 추가 추적 단위 (data/my_apartments.json 의 '내 아파트'·'보유 아파트')
+# 기본 지역(강동·하남)의 59~113㎡ 범위 밖이거나 다른 광역시(울산 북구)여도 아래 단지·면적 구간은 계속 수집한다.
+# 기존 146곳 목록/trades 기록과는 무관하게 '내 아파트'·'보유 아파트' 탭에서만 조회한다.
+TRACKED_UNITS = [
+    {"region": "서울 강동구", "lawd_cd": "11740", "apt": "강동리엔파크14단지", "area_min": 47.0, "area_max": 52.0},
+    {"region": "울산 북구", "lawd_cd": "31200", "apt": "드림인시티에일린의뜰1차", "area_min": 82.0, "area_max": 87.0},
+]
+
+
+def in_scope(region_name, apt, area):
+    """기본 지역은 59~113㎡, 추가 추적 단위는 지정 면적 구간을 수집한다."""
+    apt_clean = (apt or "").strip()
+    for unit in TRACKED_UNITS:
+        if apt_clean == unit["apt"] and unit["area_min"] <= area <= unit["area_max"]:
+            return True
+    return region_name in BASE_REGIONS and 59.0 <= area <= 113.0
+
 TRADE_URL = "https://apis.data.go.kr/1613000/RTMSDataSvcAptTrade/getRTMSDataSvcAptTrade"
 RENT_URL = "https://apis.data.go.kr/1613000/RTMSDataSvcAptRent/getRTMSDataSvcAptRent"
 NUM_OF_ROWS = 1000
@@ -128,6 +145,8 @@ def main():
         raise RuntimeError("MOLIT_TRADE_API_KEY 또는 MOLIT_RENT_API_KEY 시크릿이 비어 있습니다.")
 
     regions = dict(BASE_REGIONS)
+    for unit in TRACKED_UNITS:
+        regions.setdefault(unit["region"], unit["lawd_cd"])
     extra_raw = os.environ.get("EXTRA_REGIONS_JSON", "").strip()
     if extra_raw:
         regions.update(json.loads(extra_raw))
@@ -150,9 +169,9 @@ def main():
                     continue
                 area = parse_float(item.get("excluUseAr"))
                 price = parse_int(item.get("dealAmount"))
-                if area is None or price is None or not (59.0 <= area <= 113.0):
-                    continue
                 apt = item.get("aptNm", "")
+                if area is None or price is None or not in_scope(region_name, apt, area):
+                    continue
                 dong = item.get("umdNm", "")
                 day = item.get("dealDay", "1").zfill(2)
                 floor = item.get("floor", "")
@@ -179,9 +198,9 @@ def main():
                     continue
                 area = parse_float(item.get("excluUseAr"))
                 deposit = parse_int(item.get("deposit"))
-                if area is None or deposit is None or not (59.0 <= area <= 113.0):
-                    continue
                 apt = item.get("aptNm", "")
+                if area is None or deposit is None or not in_scope(region_name, apt, area):
+                    continue
                 dong = item.get("umdNm", "")
                 day = item.get("dealDay", "1").zfill(2)
                 floor = item.get("floor", "")
