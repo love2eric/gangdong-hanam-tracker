@@ -669,7 +669,10 @@
         "source": "asil",
         "asOf": "2026-12-24"
       }
-    }
+    },
+    "molitNames": [
+      "고덕센트럴IPARK"
+    ]
   },
   {
     "id": "hn-A46571103",
@@ -3135,7 +3138,10 @@
     "rentalHouseholds": 617,
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 임대)",
     "asilAptSeq": "20416360",
-    "naverLinkType": "search"
+    "naverLinkType": "search",
+    "molitNames": [
+      "감일포엠포레"
+    ]
   },
   {
     "id": "hn-A46571704",
@@ -3299,7 +3305,10 @@
     "rentalHouseholds": 0,
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)",
     "asilAptSeq": "255953",
-    "naverComplexId": "26461"
+    "naverComplexId": "26461",
+    "molitNames": [
+      "에코타운(C블럭)"
+    ]
   },
   {
     "id": "gd-A10022756",
@@ -3695,7 +3704,10 @@
     "rentalHouseholds": 0,
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)",
     "asilAptSeq": "256274",
-    "naverComplexId": "9663"
+    "naverComplexId": "9663",
+    "molitNames": [
+      "에코타운(A블럭)"
+    ]
   },
   {
     "id": "gd-A13478601",
