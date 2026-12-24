@@ -25,6 +25,8 @@
     #search { flex: 1 1 200px; min-width: 160px; }
     .fav-filter { padding: 8px 12px; border: 1px solid #d1d5db; border-radius: 8px; background: #fff; font-size: 14px; font-weight: 600; color: #374151; cursor: pointer; }
     .fav-filter.active { background: #fee2e2; border-color: #fca5a5; color: #b91c1c; }
+    .sort-dir { padding: 8px 12px; border: 1px solid #d1d5db; border-radius: 8px; background: #fff; font-size: 14px; font-weight: 600; color: #374151; cursor: pointer; white-space: nowrap; }
+    .sort-dir.asc { background: #eff6ff; border-color: #bfdbfe; color: #1d4ed8; }
     .fav-btn {
       width: 36px; height: 36px; min-width: 36px; min-height: 36px;
       border: 1px solid #e5e7eb; border-radius: 999px; background: #fff;
@@ -123,12 +125,13 @@
     <input id="search" type="search" placeholder="단지명 · 동 검색" />
     <button id="favFilter" type="button" class="fav-filter" aria-pressed="false">♥ 관심단지 (0)</button>
     <select id="sortBy">
-      <option value="households_desc">세대수순</option>
-      <option value="trade_desc">최근 매매가순</option>
-      <option value="jeonse_desc">최근 전세가순</option>
-      <option value="name_asc">단지명순</option>
-      <option value="year_desc">준공연도순</option>
+      <option value="households">세대수순</option>
+      <option value="trade">최근 매매가순</option>
+      <option value="jeonse">최근 전세가순</option>
+      <option value="name">단지명순</option>
+      <option value="year">준공연도순</option>
     </select>
+    <button id="sortDir" type="button" class="sort-dir" aria-pressed="false" title="정렬 방향 전환">↓ 내림차순</button>
   </div>
   <p id="filterSummary"></p>
 
@@ -177,6 +180,15 @@
       .replace(/아파트/g, "");
 
     const sortDongThenName = (a, b) => (a.dong || "").localeCompare(b.dong || "", "ko") || (a.complex || "").localeCompare(b.complex || "", "ko");
+    let sortDir = "desc";
+    function updateSortDirUi() {
+      const btn = document.getElementById("sortDir");
+      if (!btn) return;
+      const isAsc = sortDir === "asc";
+      btn.classList.toggle("asc", isAsc);
+      btn.setAttribute("aria-pressed", String(isAsc));
+      btn.textContent = isAsc ? "↑ 오름차순" : "↓ 내림차순";
+    }
 
     let listings = [];
     let tradeRecords = [];
@@ -308,19 +320,28 @@
       });
 
       filtered.sort((a, b) => {
-        if (sortBy === "trade_desc") {
-          const av = a._trade ? a._trade.price_manwon : -Infinity;
-          const bv = b._trade ? b._trade.price_manwon : -Infinity;
-          return (bv - av) || sortDongThenName(a, b);
+        const dir = sortDir === "asc" ? 1 : -1;
+        const cmpNumNullLast = (av, bv) => {
+          const aNull = av == null || Number.isNaN(av);
+          const bNull = bv == null || Number.isNaN(bv);
+          if (aNull && bNull) return 0;
+          if (aNull) return 1;
+          if (bNull) return -1;
+          return (av - bv) * dir;
+        };
+        if (sortBy === "trade") {
+          return cmpNumNullLast(a._trade ? a._trade.price_manwon : null, b._trade ? b._trade.price_manwon : null) || sortDongThenName(a, b);
         }
-        if (sortBy === "jeonse_desc") {
-          const av = a._jeonse ? a._jeonse.price_manwon : -Infinity;
-          const bv = b._jeonse ? b._jeonse.price_manwon : -Infinity;
-          return (bv - av) || sortDongThenName(a, b);
+        if (sortBy === "jeonse") {
+          return cmpNumNullLast(a._jeonse ? a._jeonse.price_manwon : null, b._jeonse ? b._jeonse.price_manwon : null) || sortDongThenName(a, b);
         }
-        if (sortBy === "name_asc") return (a.complex || "").localeCompare(b.complex || "", "ko");
-        if (sortBy === "year_desc") return ((b.approvalYear || 0) - (a.approvalYear || 0)) || ((b.households || 0) - (a.households || 0));
-        return ((b.households || 0) - (a.households || 0)) || sortDongThenName(a, b);
+        if (sortBy === "name") {
+          return (a.complex || "").localeCompare(b.complex || "", "ko") * dir;
+        }
+        if (sortBy === "year") {
+          return cmpNumNullLast(a.approvalYear || null, b.approvalYear || null) || ((b.households || 0) - (a.households || 0));
+        }
+        return cmpNumNullLast(a.households || null, b.households || null) || sortDongThenName(a, b);
       });
 
       const fHh = filtered.reduce((s, x) => s + (Number(x.households) || 0), 0);
@@ -380,7 +401,18 @@
 
       renderSummary();
       updateFavUi();
-      ["regionFilter", "rentalFilter", "sortBy"].forEach((id) => document.getElementById(id).addEventListener("change", render));
+      updateSortDirUi();
+      ["regionFilter", "rentalFilter"].forEach((id) => document.getElementById(id).addEventListener("change", render));
+      document.getElementById("sortBy").addEventListener("change", (e) => {
+        sortDir = e.target.value === "name" ? "asc" : "desc";
+        updateSortDirUi();
+        render();
+      });
+      document.getElementById("sortDir").addEventListener("click", () => {
+        sortDir = sortDir === "asc" ? "desc" : "asc";
+        updateSortDirUi();
+        render();
+      });
       document.getElementById("search").addEventListener("input", render);
       document.getElementById("favFilter").addEventListener("click", () => { favOnly = !favOnly; updateFavUi(); render(); });
       document.getElementById("rows").addEventListener("click", (e) => {
