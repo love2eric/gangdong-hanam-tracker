@@ -139,7 +139,7 @@
           <th>단지</th>
           <th>지역</th>
           <th>구분</th>
-          <th class="num">세대수</th>
+          <th class="num">세대수(분양/임대)</th>
           <th class="num">준공</th>
           <th class="num">대표면적</th>
           <th class="num">매매 호가</th>
@@ -271,7 +271,7 @@
         card("accent", "총 단지 수 (500세대↑)", fmtNum(n), "곳", `서울 강동구 ${gd.length}곳 · 경기 하남시 ${hn.length}곳`),
         card("sale", "분양 단지", fmtNum(sale.length), "곳", `분양 세대 ${fmtNum(sum(sale))}세대`),
         card("rental", "임대 단지", fmtNum(rental.length), "곳", `임대 세대 ${fmtNum(sum(rental))}세대`),
-        card("", "총 세대수", fmtNum(sum(listings)), "세대", `분양 ${fmtNum(sum(sale))} · 임대 ${fmtNum(sum(rental))}세대`),
+        card("", "총 세대수(분양/임대)", fmtNum(sum(listings)), "세대", `(${fmtNum(sum(sale))}/${fmtNum(sum(rental))})`),
         card("", "서울 강동구", `${gd.length}곳`, "", `총 ${fmtNum(sum(gd))}세대<br />분양 ${gdSale.length}곳 ${fmtNum(sum(gdSale))}세대 · 임대 ${gdRental.length}곳 ${fmtNum(sum(gdRental))}세대`),
         card("", "경기 하남시", `${hn.length}곳`, "", `총 ${fmtNum(sum(hn))}세대<br />분양 ${hnSale.length}곳 ${fmtNum(sum(hnSale))}세대 · 임대 ${hnRental.length}곳 ${fmtNum(sum(hnRental))}세대`),
         card("", "최근 매매 실거래 매칭", fmtNum(tradeMatched), "곳", `${n}곳 중 ${tradeMatched}곳 (${(tradeMatched / n * 100).toFixed(0)}%)`),
@@ -327,7 +327,7 @@
       const fSale = filtered.filter((x) => !x.isRental);
       const fRental = filtered.filter((x) => x.isRental);
       document.getElementById("filterSummary").textContent =
-        `현재 화면: ${filtered.length}곳 · ${fmtNum(fHh)}세대 (분양 ${fSale.length}곳 ${fmtNum(fSale.reduce((s, x) => s + x.households, 0))}세대 · 임대 ${fRental.length}곳 ${fmtNum(fRental.reduce((s, x) => s + x.households, 0))}세대)`;
+        `현재 화면: ${filtered.length}곳 · ${fmtNum(fHh)}세대(${fmtNum(fSale.reduce((s, x) => s + x.households, 0))}/${fmtNum(fRental.reduce((s, x) => s + x.households, 0))}) · 분양 ${fSale.length}곳 / 임대 ${fRental.length}곳`;
 
       const tbody = document.getElementById("rows");
       if (!filtered.length) {
@@ -344,7 +344,7 @@
             <td class="cell-title"><strong>${esc(x.complex)}</strong> <span class="badge ${x.isRental ? "badge-rental" : "badge-sale"}">${x.isRental ? "임대" : "분양"}</span> <button type="button" class="fav-btn ${isFav ? "on" : ""}" data-fav="${esc(x.id)}" aria-pressed="${isFav ? "true" : "false"}" aria-label="관심단지 토글" title="관심단지">${isFav ? "♥" : "♡"}</button></td>
             <td data-label="지역">${esc(x.region)} · ${esc(x.dong)}</td>
             <td data-label="구분"><span class="badge ${x.isRental ? "badge-rental" : "badge-sale"}">${x.isRental ? "임대" : "분양"}</span></td>
-            <td class="num" data-label="세대수"><strong>${fmtNum(x.households)}세대</strong></td>
+            <td class="num" data-label="세대수(분양/임대)"><strong>${fmtNum(x.households)}세대</strong>(${x.isRental ? "임대" : "분양"})</td>
             <td class="num" data-label="준공">${x.approvalYear ? `${x.approvalYear}년` : "-"}</td>
             <td class="num" data-label="대표면적">${areaCell}</td>
             <td class="num" data-label="매매 호가">${askCell(x.askingSaleManwon, x.naverUrl)}</td>
