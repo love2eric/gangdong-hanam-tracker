@@ -246,7 +246,7 @@
         <button type="button" class="seg-btn type-seg" data-type="84" role="radio" aria-checked="false">84타입 <span class="seg-sub">80~90㎡</span></button>
         <button type="button" class="seg-btn type-seg" data-type="59" role="radio" aria-checked="false">59타입 <span class="seg-sub">55~65㎡</span></button>
       </div>
-      <span class="type-bar-hint">최근 매매·전세 실거래, 전세가율, 매매·전세 호가, 정렬을 선택한 타입 구간 기준으로 표시합니다. (탭 간 공유 · 브라우저에 기억)</span>
+      <span class="type-bar-hint">최근 매매·전세 실거래, 1년 매매 건수, 전세가율, 매매·전세 호가, 정렬을 선택한 타입 구간 기준으로 표시합니다. (탭 간 공유 · 브라우저에 기억)</span>
     </div>
 
     <section class="summary" id="summary"></section>
@@ -270,6 +270,7 @@
         <option value="trade">최근 매매가순</option>
         <option value="jeonse">최근 전세가순</option>
         <option value="ratio">전세가율순</option>
+        <option value="tradeCount">1년 매매 건수순</option>
         <option value="askSale">매매 호가순</option>
         <option value="askJeonse">전세 호가순</option>
         <option value="typeArea">타입 면적순</option>
@@ -297,6 +298,7 @@
             <th class="num sortable" data-sort="trade" title="클릭: 최근 매매 실거래순 정렬 (다시 클릭: 오름/내림)">최근 매매 실거래<span class="sort-ind">⇅</span></th>
             <th class="num sortable" data-sort="jeonse" title="클릭: 최근 전세 실거래순 정렬 (다시 클릭: 오름/내림)">최근 전세 실거래<span class="sort-ind">⇅</span></th>
             <th class="num sortable" data-sort="ratio" title="클릭: 전세가율순 정렬 (다시 클릭: 오름/내림)">전세가율<span class="sort-ind">⇅</span></th>
+            <th class="num sortable" data-sort="tradeCount" title="클릭: 최근 1년 매매 거래 건수순 정렬 (다시 클릭: 오름/내림)">1년 매매<span class="sort-ind">⇅</span></th>
             <th>바로가기</th>
           </tr>
         </thead>
@@ -310,7 +312,8 @@
       ※ 바로가기 링크: 네이버 126곳은 네이버 부동산 단지 직링크, 20곳(공공임대 등)은 네이버 부동산에 단지 페이지가 없어 네이버 부동산 검색 화면으로 연결됩니다. 아실은 145곳 단지 직링크이며, 힐스테이트리슈빌강일 1곳은 아실에 단지가 등록되어 있지 않아 아실 메인으로 연결됩니다.<br />
       ※ 매매·전세 호가는 <strong>아실 타입별 매물 목록 최저가(59타입: 55~65㎡, 84타입: 80~90㎡, 2026-12-24 기준)</strong>입니다. 위에서 고른 타입 구간의 전용면적에 맞는 매물만 골라 가장 낮은 매매·전세 호가를 표시하며, 보조줄에 해당 타입과 매물 건수를 적었습니다. 2026-12-24 조회에서 주요 33곳을 확인해 반영했고, 해당 타입 매물이 없거나 아실 조회가 불가한 단지는 지어내지 않고 <strong>“링크 확인”</strong>으로 두었습니다.<br />
       ※ 실거래(매매·전세)는 국토교통부 자료(trades_history.json, 최근 12개월)에서 지역·동·단지명을 정규화해 매칭했고, 위에서 고른 <strong>타입 구간(84타입 80~90㎡ / 59타입 55~65㎡)</strong> 안의 가장 최근 거래만 표시합니다. 구간 밖 면적의 거래는 섞이지 않으며, 해당 타입 거래가 없는 단지는 지어내지 않고 <strong>-</strong>로 둡니다.<br />
-      ※ <strong>전세가율</strong>은 같은 타입 구간의 최근 전세 실거래 ÷ 최근 매매 실거래로 계산합니다(둘 중 하나라도 없으면 -).
+      ※ <strong>전세가율</strong>은 같은 타입 구간의 최근 전세 실거래 ÷ 최근 매매 실거래로 계산합니다(둘 중 하나라도 없으면 -).<br />
+      ※ <strong>1년 매매</strong>는 최근 1년(<span class="trade-window-label">2025-12-25 ~ 2026-12-24</span>, 오늘 기준 직전 365일·양끝 포함) 동안 위에서 고른 타입 구간의 순수 매매 거래 건수입니다(전세 제외, 같은 거래 중복 제거). 타입 구간의 거래 기록이 전혀 없는 단지는 <strong>-</strong>, 기록은 있으나 최근 1년 매매가 없으면 <strong>0건</strong>으로 표시하고, 정렬에서 <strong>-</strong>는 오름·내림차순 모두 맨 아래로 둡니다.
       <br />※ 이 페이지 맨 위 탭에서 <strong>아파트별 비교하기</strong>, <strong>내 아파트(강동리엔파크 14단지 · 49타입)</strong>, <strong>보유 아파트(드림인시티에일린의뜰 1차 · 84타입)</strong>를 따로 볼 수 있습니다.
     </p>
   </section>
@@ -323,7 +326,7 @@
         <button type="button" class="seg-btn type-seg" data-type="84" role="radio" aria-checked="false">84타입 <span class="seg-sub">80~90㎡</span></button>
         <button type="button" class="seg-btn type-seg" data-type="59" role="radio" aria-checked="false">59타입 <span class="seg-sub">55~65㎡</span></button>
       </div>
-      <span class="type-bar-hint">‘전체 단지’ 탭과 같은 타입 기준을 씁니다. 선택 타입 구간의 거래와 호가만으로 비교합니다.</span>
+      <span class="type-bar-hint">‘전체 단지’ 탭과 같은 타입 기준을 씁니다. 선택 타입 구간의 거래·1년 매매 건수와 호가만으로 비교합니다.</span>
     </div>
     <div class="compare-picker">
       <input id="compareSearch" type="search" placeholder="단지명 · 동 검색해서 추가 (예: 올림픽파크포레온)" />
@@ -337,6 +340,7 @@
     <div id="compareArea"></div>
     <p class="note">
       ※ <strong>전세가율</strong>은 선택한 타입 구간(84타입 80~90㎡ / 59타입 55~65㎡)의 최근 전세 실거래 ÷ 최근 매매 실거래로 계산합니다. 같은 타입 거래끼리 비교하며, 둘 중 하나라도 없으면 <strong>-</strong>입니다.<br />
+      ※ <strong>1년 매매</strong>는 최근 1년(<span class="trade-window-label">2025-12-25 ~ 2026-12-24</span>, 오늘 기준 직전 365일·양끝 포함) 동안 선택한 타입 구간의 순수 매매 거래 건수입니다(전세 제외, 같은 거래 중복 제거). 타입 구간 거래 기록이 없으면 <strong>-</strong>, 기록은 있으나 최근 1년 매매가 없으면 <strong>0건</strong>입니다.<br />
       ※ <strong>최근 매매·전세 실거래</strong>는 국토교통부 자료(trades_history.json, 최근 12개월)에서 선택한 타입 구간 안의 가장 최근 거래만 표시합니다. 선택 타입 거래가 없는 단지는 <strong>-</strong>로 둡니다.<br />
       ※ <strong>매매·전세 호가</strong>는 아실 타입별 매물 목록 최저가(59타입: 55~65㎡, 84타입: 80~90㎡, 2026-12-24 기준)이며, 위에서 고른 타입 구간의 매물만 표시합니다. 해당 타입 매물이 없거나 확인하지 못한 단지는 값을 지어내지 않고 <strong>“링크 확인”</strong>으로 두었습니다.<br />
       ※ 세대수(분양/임대)·구분은 K-apt 공동주택 단지 기본정보(2026-12-18), 실거래는 국토교통부 자료(trades_history.json, 최근 12개월) 기준입니다.
@@ -486,8 +490,51 @@
       return out;
     }
 
+    // trades_history.json의 매매·전세 거래 type은 두 표기로 섞여 있다: 일별 수집분은 "trade"/"jeonse",
+    // 과거 일괄분은 "매매"/"전세". 둘 다 같은 매매·전세로 취급한다.
+    const isTradeType = (t) => t === "trade" || t === "매매";
+    const isJeonseType = (t) => t === "jeonse" || t === "전세";
+
+    // 최근 1년 매매 거래 횟수 집계 창: 오늘(KST) 기준 직전 365일, 양끝 포함 (2026-12-24 기준 2025-12-25 ~ 2026-12-24)
+    const TRADE_COUNT_WINDOW_DAYS = 365;
+    function kstDateStr(d) {
+      const parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(d);
+      const get = (t) => (parts.find((p) => p.type === t) || {}).value;
+      return `${get("year")}-${get("month")}-${get("day")}`;
+    }
+    function shiftDateStr(ymd, deltaDays) {
+      const [y, m, d] = ymd.split("-").map(Number);
+      return new Date(Date.UTC(y, m - 1, d + deltaDays)).toISOString().slice(0, 10);
+    }
+    let tradeCountWindowCache = null;
+    function tradeCountWindow() {
+      if (tradeCountWindowCache) return tradeCountWindowCache;
+      const end = kstDateStr(new Date());
+      tradeCountWindowCache = { start: shiftDateStr(end, -(TRADE_COUNT_WINDOW_DAYS - 1)), end };
+      return tradeCountWindowCache;
+    }
+    // 거래 식별자(단지 매칭 후 같은 거래가 두 번 들어와도 한 번만 세기 위함). key의 type 접두사는 떼고 비교한다.
+    function tradeRecordSig(r) {
+      if (r && r.key) return String(r.key).split("|").slice(1).join("|");
+      return [r.lawd_cd, r.apt, r.dong, r.area_m2, r.floor, r.deal_date, r.price_manwon].join("|");
+    }
+    function countTradesInWindow(recs, win) {
+      const seen = new Set();
+      let n = 0;
+      for (const r of recs) {
+        if (!isTradeType(r.type)) continue;
+        const d = String(r.deal_date || "");
+        if (!d || d < win.start || d > win.end) continue;
+        const sig = tradeRecordSig(r);
+        if (seen.has(sig)) continue;
+        seen.add(sig);
+        n += 1;
+      }
+      return n;
+    }
+
     function latestOfType(recs, type) {
-      const list = recs.filter((r) => r.type === type);
+      const list = recs.filter((r) => type === "trade" ? isTradeType(r.type) : type === "jeonse" ? isJeonseType(r.type) : r.type === type);
       if (!list.length) return null;
       list.sort((a, b) => String(b.deal_date || "").localeCompare(String(a.deal_date || "")) || (Number(b.price_manwon) || 0) - (Number(a.price_manwon) || 0));
       return list[0];
@@ -495,6 +542,7 @@
 
     function computeMatches() {
       const idx = buildRecordIndex(tradeRecords);
+      const win = tradeCountWindow();
       for (const x of listings) {
         const recs = matchRecordsFor(x, idx);
         x._byType = {};
@@ -508,6 +556,8 @@
           x._byType[k] = {
             trade: latestOfType(inRange, "trade"),
             jeonse: latestOfType(inRange, "jeonse"),
+            // 타입 구간 거래 기록이 전혀 없으면 null("-"), 기록은 있으나 최근 1년 매매가 없으면 0("0건")
+            tradeCount1y: inRange.length ? countTradesInWindow(inRange, win) : null,
           };
         }
       }
@@ -516,7 +566,15 @@
     // ───────────────────────── 타입 기준 (84타입 / 59타입) ─────────────────────────
     function curType() { return TYPES[activeType] || TYPES[DEFAULT_TYPE]; }
     function typeMatches(x) {
-      return (x._byType && x._byType[activeType]) || { trade: null, jeonse: null };
+      return (x._byType && x._byType[activeType]) || { trade: null, jeonse: null, tradeCount1y: null };
+    }
+    function tradeCountCell(x) {
+      const c = typeMatches(x);
+      const T = curType();
+      if (c.tradeCount1y == null) return '<span class="muted">-</span>';
+      const win = tradeCountWindow();
+      const title = `${win.start} ~ ${win.end} · ${T.label}(${T.rangeLabel}) 순수 매매 거래 ${fmtNum(c.tradeCount1y)}건`;
+      return `<strong title="${esc(title)}">${fmtNum(c.tradeCount1y)}건</strong>`;
     }
     function ratioOf(x) {
       const c = typeMatches(x);
@@ -691,6 +749,7 @@
           case "trade": return c.trade ? Number(c.trade.price_manwon) : null;
           case "jeonse": return c.jeonse ? Number(c.jeonse.price_manwon) : null;
           case "ratio": return ratioOf(x);
+          case "tradeCount": return c.tradeCount1y;
           case "year": return x.approvalYear || null;
           default: return x.households || null;
         }
@@ -723,7 +782,7 @@
       const tbody = document.getElementById("rows");
       if (!filtered.length) {
         const msg = (favOnly && favorites.size === 0) ? "하트를 눌러 관심단지를 추가해 보세요" : "조건에 맞는 단지가 없습니다.";
-        tbody.innerHTML = `<tr><td colspan="12" class="empty">${msg}</td></tr>`;
+        tbody.innerHTML = `<tr><td colspan="13" class="empty">${msg}</td></tr>`;
         return;
       }
 
@@ -743,6 +802,7 @@
             <td class="num" data-label="최근 매매 실거래">${fxCell(c.trade)}</td>
             <td class="num" data-label="최근 전세 실거래">${fxCell(c.jeonse)}</td>
             <td class="num" data-label="전세가율">${ratioCell(x)}</td>
+            <td class="num" data-label="1년 매매">${tradeCountCell(x)}</td>
             <td data-label="바로가기"><a href="${esc(x.naverUrl)}" target="_blank" rel="noreferrer">네이버</a>${x.aptvsUrl ? ` · <a class="aptvs-link" href="${esc(x.aptvsUrl)}" target="_blank" rel="noreferrer">APT:VS</a>` : ""} · <a href="${esc(x.asilUrl)}" target="_blank" rel="noreferrer">아실</a></td>
           </tr>`;
       }).join("");
@@ -838,6 +898,7 @@
         { label: "최근 매매 실거래", get: (x) => fxCell(typeMatches(x).trade) },
         { label: "최근 전세 실거래", get: (x) => fxCell(typeMatches(x).jeonse) },
         { label: "전세가율", get: (x) => compareRatio(x) },
+        { label: "1년 매매", get: (x) => tradeCountCell(x) },
         { label: "바로가기", get: (x) => compareLinksHtml(x) },
       ];
     }
@@ -1131,6 +1192,8 @@
       loadFavorites();
       loadType();
       updateTypeUi();
+      const tcWin = tradeCountWindow();
+      document.querySelectorAll(".trade-window-label").forEach((el) => { el.textContent = `${tcWin.start} ~ ${tcWin.end}`; });
 
       const n = listings.length;
       const gdN = listings.filter((x) => x.region === "서울 강동구").length;
