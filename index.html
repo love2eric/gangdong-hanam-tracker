@@ -263,6 +263,16 @@
         <option value="MIXED">혼합 단지</option>
         <option value="RENTAL">임대 전용</option>
       </select>
+      <select id="tradeCountFilter" aria-label="1년 매매 건수 필터">
+        <option value="ALL">1년 매매 전체</option>
+        <option value="1">1년 매매 1건 이상</option>
+        <option value="10">1년 매매 10건 이상</option>
+        <option value="20">1년 매매 20건 이상</option>
+        <option value="30">1년 매매 30건 이상</option>
+        <option value="50">1년 매매 50건 이상</option>
+        <option value="ZERO">1년 매매 0건</option>
+        <option value="NONE">타입 거래 없음(-)</option>
+      </select>
       <input id="search" type="search" placeholder="단지명 · 동 검색" />
       <button id="favFilter" type="button" class="fav-filter" aria-pressed="false">♥ 관심단지 (0)</button>
       <select id="sortBy">
@@ -719,6 +729,7 @@
     function render() {
       const region = document.getElementById("regionFilter").value;
       const rentalMode = document.getElementById("rentalFilter").value;
+      const tradeCountMode = document.getElementById("tradeCountFilter").value;
       const q = normName(document.getElementById("search").value);
 
       const filtered = listings.filter((x) => {
@@ -728,6 +739,15 @@
         if (rentalMode === "SALE" && t !== "분양") return false;
         if (rentalMode === "MIXED" && t !== "혼합") return false;
         if (rentalMode === "RENTAL" && t !== "임대") return false;
+        if (tradeCountMode !== "ALL") {
+          const tc = typeMatches(x).tradeCount1y;
+          if (tradeCountMode === "ZERO") { if (tc !== 0) return false; }
+          else if (tradeCountMode === "NONE") { if (tc != null) return false; }
+          else {
+            const minCnt = Number(tradeCountMode);
+            if (tc == null || tc < minCnt) return false;
+          }
+        }
         if (q) {
           const hay = normName(`${x.complex} ${x.dong} ${x.region}`);
           if (!hay.includes(q)) return false;
@@ -1208,7 +1228,7 @@
       updateSortDirUi();
       document.getElementById("sortBy").value = sortBy;
       updateSortHeaders();
-      ["regionFilter", "rentalFilter"].forEach((id) => document.getElementById(id).addEventListener("change", render));
+      ["regionFilter", "rentalFilter", "tradeCountFilter"].forEach((id) => document.getElementById(id).addEventListener("change", render));
       document.getElementById("sortBy").addEventListener("change", (e) => {
         sortBy = e.target.value;
         sortDir = SORT_ASC_DEFAULT.has(sortBy) ? "asc" : "desc";
