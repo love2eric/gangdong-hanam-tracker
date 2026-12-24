@@ -87,6 +87,20 @@
     .pill { padding: 6px 12px; border-radius: 999px; border: 1px solid #d1d5db; background: #fff; font-size: 12.5px; font-weight: 700; color: #374151; cursor: pointer; }
     .pill.active { background: #1d4ed8; border-color: #1d4ed8; color: #fff; }
 
+    /* ── 타입 기준 전환 바 (84타입 / 59타입) ── */
+    .type-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin: 0 0 12px; padding: 10px 12px; background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+    .type-bar-label { font-size: 12px; font-weight: 800; color: #374151; white-space: nowrap; }
+    .seg { display: inline-flex; }
+    .seg-btn { padding: 8px 14px; border: 1px solid #d1d5db; background: #fff; font-size: 14px; font-weight: 800; color: #374151; cursor: pointer; line-height: 1.3; white-space: nowrap; touch-action: manipulation; }
+    .seg-btn:first-child { border-radius: 10px 0 0 10px; }
+    .seg-btn:last-child { border-radius: 0 10px 10px 0; }
+    .seg-btn + .seg-btn { border-left: none; }
+    .seg-btn:hover { background: #f3f4f6; }
+    .seg-btn .seg-sub { font-size: 11px; font-weight: 600; color: #6b7280; margin-left: 3px; }
+    .seg-btn.active { background: #1d4ed8; border-color: #1d4ed8; color: #fff; }
+    .seg-btn.active .seg-sub { color: #dbeafe; }
+    .type-bar-hint { font-size: 12px; color: #6b7280; line-height: 1.45; }
+
     /* ── 비교하기 탭 ── */
     .compare-picker { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
     .compare-picker input { flex: 1 1 200px; min-width: 140px; }
@@ -183,6 +197,10 @@
       td.cell-title .badge { margin-left: 6px; }
       .fav-btn { width: 42px; height: 42px; min-width: 42px; min-height: 42px; font-size: 20px; margin-left: 4px; }
       .fav-filter { width: 100%; }
+      .type-bar { padding: 9px 10px; gap: 6px 8px; }
+      .type-bar-hint { flex: 1 1 100%; }
+      .seg { flex: 1 1 100%; }
+      .seg-btn { flex: 1 1 0; padding: 9px 8px; font-size: 13.5px; }
       .compare-desktop { display: none; }
       .compare-mobile { display: block; }
       .unit-hero { padding: 12px 14px; }
@@ -212,16 +230,25 @@
     </button>
     <button type="button" class="tab-btn" role="tab" id="tab-living" data-tab="living" aria-selected="false" aria-controls="panel-living">
       <span class="tab-main">내 아파트</span>
-      <span class="tab-sub" id="tabLivingSub">강동리엔파크 14단지 · 49㎡</span>
+      <span class="tab-sub" id="tabLivingSub">강동리엔파크 14단지 · 49타입</span>
     </button>
     <button type="button" class="tab-btn" role="tab" id="tab-owned" data-tab="owned" aria-selected="false" aria-controls="panel-owned">
       <span class="tab-main">보유 아파트</span>
-      <span class="tab-sub" id="tabOwnedSub">드림인시티에일린의뜰 1차 · 84㎡</span>
+      <span class="tab-sub" id="tabOwnedSub">드림인시티에일린의뜰 1차 · 84타입</span>
     </button>
   </nav>
 
   <!-- ── 탭 1: 전체 단지 ── -->
   <section id="panel-all" class="panel" role="tabpanel" aria-labelledby="tab-all">
+    <div class="type-bar" data-type-bar>
+      <span class="type-bar-label">실거래 타입 기준</span>
+      <div class="seg" role="radiogroup" aria-label="전용면적 타입 선택">
+        <button type="button" class="seg-btn type-seg" data-type="84" role="radio" aria-checked="false">84타입 <span class="seg-sub">80~90㎡</span></button>
+        <button type="button" class="seg-btn type-seg" data-type="59" role="radio" aria-checked="false">59타입 <span class="seg-sub">55~65㎡</span></button>
+      </div>
+      <span class="type-bar-hint">최근 매매·전세 실거래, 전세가율, 정렬을 선택한 타입 구간의 거래만으로 계산합니다. (탭 간 공유 · 브라우저에 기억)</span>
+    </div>
+
     <section class="summary" id="summary"></section>
 
     <div class="controls">
@@ -242,9 +269,10 @@
         <option value="households">세대수순</option>
         <option value="trade">최근 매매가순</option>
         <option value="jeonse">최근 전세가순</option>
+        <option value="ratio">전세가율순</option>
         <option value="askSale">매매 호가순</option>
         <option value="askJeonse">전세 호가순</option>
-        <option value="area">대표면적순</option>
+        <option value="typeArea">타입 면적순</option>
         <option value="name">단지명순</option>
         <option value="region">지역순</option>
         <option value="type">구분순 (분양·혼합·임대)</option>
@@ -263,11 +291,12 @@
             <th class="sortable" data-sort="type" title="클릭: 구분순 정렬 (다시 클릭: 오름/내림)">구분<span class="sort-ind">⇅</span></th>
             <th class="num sortable" data-sort="households" title="클릭: 세대수순 정렬 (다시 클릭: 오름/내림)">세대수(분양/임대)<span class="sort-ind">⇅</span></th>
             <th class="num sortable" data-sort="year" title="클릭: 준공연도순 정렬 (다시 클릭: 오름/내림)">준공<span class="sort-ind">⇅</span></th>
-            <th class="num sortable" data-sort="area" title="클릭: 대표면적순 정렬 (다시 클릭: 오름/내림)">대표면적<span class="sort-ind">⇅</span></th>
+            <th class="num sortable" data-sort="typeArea" title="클릭: 선택 타입의 실거래 면적순 정렬 (다시 클릭: 오름/내림)">타입<span class="sort-ind">⇅</span></th>
             <th class="num sortable" data-sort="askSale" title="클릭: 매매 호가순 정렬 (다시 클릭: 오름/내림)">매매 호가<span class="sort-ind">⇅</span></th>
             <th class="num sortable" data-sort="askJeonse" title="클릭: 전세 호가순 정렬 (다시 클릭: 오름/내림)">전세 호가<span class="sort-ind">⇅</span></th>
             <th class="num sortable" data-sort="trade" title="클릭: 최근 매매 실거래순 정렬 (다시 클릭: 오름/내림)">최근 매매 실거래<span class="sort-ind">⇅</span></th>
             <th class="num sortable" data-sort="jeonse" title="클릭: 최근 전세 실거래순 정렬 (다시 클릭: 오름/내림)">최근 전세 실거래<span class="sort-ind">⇅</span></th>
+            <th class="num sortable" data-sort="ratio" title="클릭: 전세가율순 정렬 (다시 클릭: 오름/내림)">전세가율<span class="sort-ind">⇅</span></th>
             <th>바로가기</th>
           </tr>
         </thead>
@@ -279,27 +308,37 @@
       ※ <strong>세대수(분양/임대)</strong>의 괄호 숫자는 국토교통부 <strong>K-apt 공동주택 단지 기본정보(2026-12-18 추출)</strong>의 분양세대수·임대세대수 원천값입니다(공공임대·민간임대 합산). 혼합단지(공공분양+임대, 10년 임대 후 분양전환 등)도 원천에서 확인된 숫자를 그대로 표시했고, 원천 미확인 단지는 <strong>(-/-)</strong>로 둡니다(현재 0곳).<br />
       ※ K-apt 값이 실제와 어긋난 5개 단지(휴먼시아꽃뫼마을1단지·하남감일제일풍경채·감일스윗시티10단지·천호태영·천호삼성)와 고덕 온빛채 세대수는 모집공고·지자체 공동주택현황·KB부동산·SH공사 자료로 바로잡았습니다. 단지별 출처는 data/households_source.json에 기록했습니다.<br />
       ※ 바로가기 링크: 네이버 126곳은 네이버 부동산 단지 직링크, 20곳(공공임대 등)은 네이버 부동산에 단지 페이지가 없어 네이버 부동산 검색 화면으로 연결됩니다. 아실은 145곳 단지 직링크이며, 힐스테이트리슈빌강일 1곳은 아실에 단지가 등록되어 있지 않아 아실 메인으로 연결됩니다.<br />
-      ※ 매매·전세 호가는 <strong>아실(Asil) 단지 매물 목록의 최저 호가</strong> 기준입니다. 2026-12-24 조회에서 23곳을 확인해 반영했고(매매 19곳·전세 18곳, 나머지는 해당 유형 매물 없음), 아실 조회가 불가한 나머지 단지는 지어내지 않고 <strong>“링크 확인”</strong>으로 두었습니다.<br />
-      ※ 실거래(매매·전세)는 국토교통부 자료(trades_history.json, 최근 12개월)에서 지역·동·단지명을 정규화해 매칭했고, 각 단지의 가장 최근 거래를 표시합니다.
-      <br />※ 이 페이지 맨 위 탭에서 <strong>아파트별 비교하기</strong>, <strong>내 아파트(강동리엔파크 14단지 · 49㎡)</strong>, <strong>보유 아파트(드림인시티에일린의뜰 1차 · 84㎡)</strong>를 따로 볼 수 있습니다.
+      ※ 매매·전세 호가는 <strong>아실(Asil) 단지 매물 목록의 최저 호가</strong> 기준입니다. 2026-12-24 조회에서 23곳을 확인해 반영했고(매매 19곳·전세 18곳, 나머지는 해당 유형 매물 없음), 아실 조회가 불가한 나머지 단지는 지어내지 않고 <strong>“링크 확인”</strong>으로 두었습니다. 호가는 단지 전체 최저 호가로 타입 구분 없이 표시합니다.<br />
+      ※ 실거래(매매·전세)는 국토교통부 자료(trades_history.json, 최근 12개월)에서 지역·동·단지명을 정규화해 매칭했고, 위에서 고른 <strong>타입 구간(84타입 80~90㎡ / 59타입 55~65㎡)</strong> 안의 가장 최근 거래만 표시합니다. 구간 밖 면적의 거래는 섞이지 않으며, 해당 타입 거래가 없는 단지는 지어내지 않고 <strong>-</strong>로 둡니다.<br />
+      ※ <strong>전세가율</strong>은 같은 타입 구간의 최근 전세 실거래 ÷ 최근 매매 실거래로 계산합니다(둘 중 하나라도 없으면 -).
+      <br />※ 이 페이지 맨 위 탭에서 <strong>아파트별 비교하기</strong>, <strong>내 아파트(강동리엔파크 14단지 · 49타입)</strong>, <strong>보유 아파트(드림인시티에일린의뜰 1차 · 84타입)</strong>를 따로 볼 수 있습니다.
     </p>
   </section>
 
   <!-- ── 탭 2: 아파트별 비교하기 ── -->
   <section id="panel-compare" class="panel" role="tabpanel" aria-labelledby="tab-compare" hidden>
+    <div class="type-bar" data-type-bar>
+      <span class="type-bar-label">실거래 타입 기준</span>
+      <div class="seg" role="radiogroup" aria-label="전용면적 타입 선택">
+        <button type="button" class="seg-btn type-seg" data-type="84" role="radio" aria-checked="false">84타입 <span class="seg-sub">80~90㎡</span></button>
+        <button type="button" class="seg-btn type-seg" data-type="59" role="radio" aria-checked="false">59타입 <span class="seg-sub">55~65㎡</span></button>
+      </div>
+      <span class="type-bar-hint">‘전체 단지’ 탭과 같은 타입 기준을 씁니다. 선택 타입 구간의 거래만으로 비교합니다.</span>
+    </div>
     <div class="compare-picker">
       <input id="compareSearch" type="search" placeholder="단지명 · 동 검색해서 추가 (예: 올림픽파크포레온)" />
       <select id="compareSelect" aria-label="검색 결과에서 비교할 단지 선택"><option value="">단지 선택</option></select>
       <button id="compareFromFav" type="button" class="btn">♥ 관심단지 불러오기</button>
       <button id="compareReset" type="button" class="btn">기본 세트</button>
     </div>
-    <p class="compare-hint">2~4개 단지를 골라 항목별로 나란히 비교합니다. 선택은 이 브라우저에 기억되고(localStorage), 칩의 ×로 언제든 뺄 수 있습니다.</p>
+    <p class="compare-hint">2~4개 단지를 골라 항목별로 나란히 비교합니다. 선택은 이 브라우저에 기억되고(localStorage), 칩의 ×로 언제든 뺄 수 있습니다. 타입 기준(84타입/59타입)은 ‘전체 단지’ 탭과 공유되며 이 브라우저에 기억됩니다.</p>
     <div id="compareChips" class="chips"></div>
     <p id="compareMsg" class="sub"></p>
     <div id="compareArea"></div>
     <p class="note">
-      ※ <strong>전세가율</strong>은 최근 전세 실거래 ÷ 최근 매매 실거래로 계산한 참고치입니다(거래 면적이 다를 수 있음).<br />
-      ※ <strong>매매·전세 호가</strong>는 아실(Asil) 단지 매물 목록의 최저 호가(2026-12-24 조회, 23곳 확인)이고, 확인하지 못한 단지는 값을 지어내지 않고 <strong>“링크 확인”</strong>으로 두었습니다.<br />
+      ※ <strong>전세가율</strong>은 선택한 타입 구간(84타입 80~90㎡ / 59타입 55~65㎡)의 최근 전세 실거래 ÷ 최근 매매 실거래로 계산합니다. 같은 타입 거래끼리 비교하며, 둘 중 하나라도 없으면 <strong>-</strong>입니다.<br />
+      ※ <strong>최근 매매·전세 실거래</strong>는 국토교통부 자료(trades_history.json, 최근 12개월)에서 선택한 타입 구간 안의 가장 최근 거래만 표시합니다. 선택 타입 거래가 없는 단지는 <strong>-</strong>로 둡니다.<br />
+      ※ <strong>매매·전세 호가</strong>는 아실(Asil) 단지 매물 목록의 최저 호가(2026-12-24 조회, 23곳 확인)이고, 단지 전체 기준(타입 구분 없음)입니다. 확인하지 못한 단지는 값을 지어내지 않고 <strong>“링크 확인”</strong>으로 두었습니다.<br />
       ※ 세대수(분양/임대)·구분은 K-apt 공동주택 단지 기본정보(2026-12-18), 실거래는 국토교통부 자료(trades_history.json, 최근 12개월) 기준입니다.
     </p>
   </section>
@@ -384,6 +423,15 @@
     const FAV_KEY = "gdhn-tracker-favorites";
     const TAB_KEY = "gdhn-tracker-tab";
     const CMP_KEY = "gdhn-tracker-compare";
+    const TYPE_KEY = "gdhn-tracker-type";
+    // 전용면적 구간 기반 타입 기준 (전체 단지·비교하기 탭 공용). 구간 경계 포함.
+    const TYPES = {
+      "84": { key: "84", label: "84타입", min: 80, max: 90, rangeLabel: "80~90㎡" },
+      "59": { key: "59", label: "59타입", min: 55, max: 65, rangeLabel: "55~65㎡" },
+    };
+    const TYPE_ORDER = ["84", "59"];
+    const DEFAULT_TYPE = "84";
+    let activeType = DEFAULT_TYPE;
     const DEFAULT_COMPARE_NAMES = ["올림픽파크포레온", "고덕 그라시움", "강동리엔파크 14단지"];
     const DEFAULT_COMPARE_TAB = "all";
     const TABS = ["all", "compare", "living", "owned"];
@@ -449,9 +497,85 @@
       const idx = buildRecordIndex(tradeRecords);
       for (const x of listings) {
         const recs = matchRecordsFor(x, idx);
-        x._trade = latestOfType(recs, "trade");
-        x._jeonse = latestOfType(recs, "jeonse");
+        x._byType = {};
+        for (const k of TYPE_ORDER) {
+          const T = TYPES[k];
+          // 반드시 선택 타입 구간 안의 거래만: 구간 밖 면적은 절대 섞지 않는다.
+          const inRange = recs.filter((r) => {
+            const a = Number(r.area_m2);
+            return Number.isFinite(a) && a >= T.min && a <= T.max;
+          });
+          x._byType[k] = {
+            trade: latestOfType(inRange, "trade"),
+            jeonse: latestOfType(inRange, "jeonse"),
+          };
+        }
       }
+    }
+
+    // ───────────────────────── 타입 기준 (84타입 / 59타입) ─────────────────────────
+    function curType() { return TYPES[activeType] || TYPES[DEFAULT_TYPE]; }
+    function typeMatches(x) {
+      return (x._byType && x._byType[activeType]) || { trade: null, jeonse: null };
+    }
+    function ratioOf(x) {
+      const c = typeMatches(x);
+      if (!c.trade || !c.jeonse) return null;
+      const t = Number(c.trade.price_manwon), j = Number(c.jeonse.price_manwon);
+      if (!Number.isFinite(t) || t <= 0 || !Number.isFinite(j)) return null;
+      return j / t * 100;
+    }
+    function ratioCell(x) {
+      const r = ratioOf(x);
+      return r == null ? '<span class="muted">-</span>' : `${r.toFixed(1)}%`;
+    }
+    // 선택 타입 구간에서 매칭된 실제 전용면적 (매매·전세 최근 거래 기준, 중복 제거)
+    function matchedAreas(x) {
+      const c = typeMatches(x);
+      const out = [];
+      for (const r of [c.trade, c.jeonse]) {
+        if (!r || r.area_m2 == null) continue;
+        const a = Number(r.area_m2);
+        if (!Number.isFinite(a)) continue;
+        if (!out.some((v) => Math.abs(v - a) < 0.005)) out.push(a);
+      }
+      return out;
+    }
+    function primaryTypeArea(x) {
+      const c = typeMatches(x);
+      const r = c.trade || c.jeonse;
+      return r && r.area_m2 != null ? Number(r.area_m2) : null;
+    }
+    function typeCell(x) {
+      const T = curType();
+      const areas = matchedAreas(x);
+      if (!areas.length) return '<span class="muted">-</span>';
+      return `<strong>${T.label}</strong><br /><span class="sub">${areas.map(fmtArea).join(" · ")}</span>`;
+    }
+    function loadType() {
+      let saved = null;
+      try { saved = localStorage.getItem(TYPE_KEY); } catch (e) { saved = null; }
+      activeType = TYPES[saved] ? saved : DEFAULT_TYPE;
+    }
+    function saveType() {
+      try { localStorage.setItem(TYPE_KEY, activeType); } catch (e) { /* 무시 */ }
+    }
+    function updateTypeUi() {
+      document.querySelectorAll(".type-seg").forEach((b) => {
+        const on = b.dataset.type === activeType;
+        b.classList.toggle("active", on);
+        b.setAttribute("aria-checked", on ? "true" : "false");
+        b.tabIndex = on ? 0 : -1;
+      });
+    }
+    function setType(key, opts) {
+      if (!TYPES[key]) return;
+      activeType = key;
+      if (!opts || !opts.noSave) saveType();
+      updateTypeUi();
+      renderSummary();
+      render();
+      renderCompare();
     }
 
     function renderSummary() {
@@ -464,8 +588,13 @@
       const pureSale = ofType(listings, "분양"), mixed = ofType(listings, "혼합"), pureRent = ofType(listings, "임대");
       const gd = listings.filter((x) => x.region === "서울 강동구");
       const hn = listings.filter((x) => x.region === "경기 하남시");
-      const tradeMatched = listings.filter((x) => x._trade).length;
-      const jeonseMatched = listings.filter((x) => x._jeonse).length;
+      const T = curType();
+      const tradeMatched = listings.filter((x) => typeMatches(x).trade).length;
+      const jeonseMatched = listings.filter((x) => typeMatches(x).jeonse).length;
+      const tradeGd = listings.filter((x) => typeMatches(x).trade && x.region === "서울 강동구").length;
+      const tradeHn = listings.filter((x) => typeMatches(x).trade && x.region === "경기 하남시").length;
+      const jeonseGd = listings.filter((x) => typeMatches(x).jeonse && x.region === "서울 강동구").length;
+      const jeonseHn = listings.filter((x) => typeMatches(x).jeonse && x.region === "경기 하남시").length;
       const unk = unknown(listings);
       const regionSub = (arr) => `총 ${fmtNum(sumHh(arr))}세대<br />(${fmtNum(sumSale(arr))}/${fmtNum(sumRent(arr))}) · 분양 ${ofType(arr, "분양").length} / 혼합 ${ofType(arr, "혼합").length} / 임대 ${ofType(arr, "임대").length}${unknown(arr) ? ` · 미확인 ${unknown(arr)}` : ""}`;
 
@@ -483,8 +612,8 @@
         card("", "총 세대수(분양/임대)", fmtNum(sumHh(listings)), "세대", `(${fmtNum(sumSale(listings))}/${fmtNum(sumRent(listings))})${unk ? ` · 미확인 ${unk}곳` : ""}`),
         card("", "서울 강동구", `${gd.length}곳`, "", regionSub(gd)),
         card("", "경기 하남시", `${hn.length}곳`, "", regionSub(hn)),
-        card("", "최근 매매 실거래 매칭", fmtNum(tradeMatched), "곳", `${n}곳 중 ${tradeMatched}곳 (${(tradeMatched / n * 100).toFixed(0)}%)`),
-        card("", "최근 전세 실거래 매칭", fmtNum(jeonseMatched), "곳", `${n}곳 중 ${jeonseMatched}곳 (${(jeonseMatched / n * 100).toFixed(0)}%)`),
+        card("", `${T.label} 매매 매칭`, fmtNum(tradeMatched), "곳", `서울 강동구 ${tradeGd}곳 · 경기 하남시 ${tradeHn}곳<br />${n}곳 중 ${tradeMatched}곳 (${(tradeMatched / n * 100).toFixed(0)}%) · ${T.rangeLabel} 최근 거래`),
+        card("", `${T.label} 전세 매칭`, fmtNum(jeonseMatched), "곳", `서울 강동구 ${jeonseGd}곳 · 경기 하남시 ${jeonseHn}곳<br />${n}곳 중 ${jeonseMatched}곳 (${(jeonseMatched / n * 100).toFixed(0)}%) · ${T.rangeLabel} 최근 거래`),
       ].join("");
     }
 
@@ -518,20 +647,19 @@
       });
 
       const TYPE_RANK = { "분양": 0, "혼합": 1, "임대": 2 };
+      const T = curType();
       const sortVal = (x, key) => {
+        const c = typeMatches(x);
         switch (key) {
           case "name": return x.complex || "";
           case "region": return `${x.region || ""} ${x.dong || ""}`;
           case "type": return TYPE_RANK[householdType(x)];
-          case "area": {
-            if (x.areaM2 != null) return Number(x.areaM2);
-            const r = x._trade || x._jeonse;
-            return r ? Number(r.area_m2) : null;
-          }
+          case "typeArea": return primaryTypeArea(x);
           case "askSale": return x.askingSaleManwon;
           case "askJeonse": return x.askingJeonseManwon;
-          case "trade": return x._trade ? Number(x._trade.price_manwon) : null;
-          case "jeonse": return x._jeonse ? Number(x._jeonse.price_manwon) : null;
+          case "trade": return c.trade ? Number(c.trade.price_manwon) : null;
+          case "jeonse": return c.jeonse ? Number(c.jeonse.price_manwon) : null;
+          case "ratio": return ratioOf(x);
           case "year": return x.approvalYear || null;
           default: return x.households || null;
         }
@@ -559,17 +687,17 @@
       const fMixed = filtered.filter((x) => householdType(x) === "혼합").length;
       const fPureRent = filtered.filter((x) => householdType(x) === "임대").length;
       document.getElementById("filterSummary").textContent =
-        `현재 화면: ${filtered.length}곳 · ${fmtNum(fHh)}세대(${fmtNum(fSaleHh)}/${fmtNum(fRentHh)})${fUnknown ? ` · 미확인 ${fUnknown}곳` : ""} · 분양 ${fPureSale}곳 / 혼합 ${fMixed}곳 / 임대 ${fPureRent}곳`;
+        `현재 화면: ${filtered.length}곳 · ${fmtNum(fHh)}세대(${fmtNum(fSaleHh)}/${fmtNum(fRentHh)})${fUnknown ? ` · 미확인 ${fUnknown}곳` : ""} · 분양 ${fPureSale}곳 / 혼합 ${fMixed}곳 / 임대 ${fPureRent}곳 · ${T.label}(${T.rangeLabel}) 기준`;
 
       const tbody = document.getElementById("rows");
       if (!filtered.length) {
         const msg = (favOnly && favorites.size === 0) ? "하트를 눌러 관심단지를 추가해 보세요" : "조건에 맞는 단지가 없습니다.";
-        tbody.innerHTML = `<tr><td colspan="11" class="empty">${msg}</td></tr>`;
+        tbody.innerHTML = `<tr><td colspan="12" class="empty">${msg}</td></tr>`;
         return;
       }
 
       tbody.innerHTML = filtered.map((x) => {
-        const areaCell = x.areaM2 != null ? fmtArea(x.areaM2) : (x._trade || x._jeonse) ? `<span class="sub">최근 ${fmtArea((x._trade || x._jeonse).area_m2)}</span>` : "-";
+        const c = typeMatches(x);
         const isFav = favorites.has(x.id);
         return `
           <tr>
@@ -578,11 +706,12 @@
             <td data-label="구분">${typeBadge(x)}</td>
             <td class="num" data-label="세대수(분양/임대)" title="${esc(x.householdsSource || "")}"><strong>${fmtNum(x.households)}세대</strong> (${x.saleHouseholds != null && x.rentalHouseholds != null ? `${fmtNum(x.saleHouseholds)}/${fmtNum(x.rentalHouseholds)}` : "-/-"})</td>
             <td class="num" data-label="준공">${x.approvalYear ? `${x.approvalYear}년` : "-"}</td>
-            <td class="num" data-label="대표면적">${areaCell}</td>
+            <td class="num" data-label="타입">${typeCell(x)}</td>
             <td class="num" data-label="매매 호가">${askCell(x.askingSaleManwon, x.naverUrl)}</td>
             <td class="num" data-label="전세 호가">${askCell(x.askingJeonseManwon, x.naverUrl)}</td>
-            <td class="num" data-label="최근 매매 실거래">${fxCell(x._trade)}</td>
-            <td class="num" data-label="최근 전세 실거래">${fxCell(x._jeonse)}</td>
+            <td class="num" data-label="최근 매매 실거래">${fxCell(c.trade)}</td>
+            <td class="num" data-label="최근 전세 실거래">${fxCell(c.jeonse)}</td>
+            <td class="num" data-label="전세가율">${ratioCell(x)}</td>
             <td data-label="바로가기"><a href="${esc(x.naverUrl)}" target="_blank" rel="noreferrer">네이버</a>${x.aptvsUrl ? ` · <a class="aptvs-link" href="${esc(x.aptvsUrl)}" target="_blank" rel="noreferrer">APT:VS</a>` : ""} · <a href="${esc(x.asilUrl)}" target="_blank" rel="noreferrer">아실</a></td>
           </tr>`;
       }).join("");
@@ -642,16 +771,24 @@
     }
 
     function compareRatio(x) {
-      if (!x._trade || !x._jeonse) return '<span class="muted">-</span>';
-      const t = Number(x._trade.price_manwon), j = Number(x._jeonse.price_manwon);
-      if (!t) return '<span class="muted">-</span>';
-      return `${(j / t * 100).toFixed(1)}%`;
+      // 같은 타입 구간의 최근 전세 ÷ 최근 매매 (둘 중 하나라도 없으면 -)
+      return ratioCell(x);
     }
 
     function compareAreaCell(x) {
-      if (x.areaM2 != null) return fmtArea(x.areaM2);
-      const r = x._trade || x._jeonse;
-      return r ? `<span class="sub">최근 ${fmtArea(r.area_m2)}</span>` : "-";
+      const T = curType();
+      const c = typeMatches(x);
+      if (!c.trade && !c.jeonse) {
+        return `<span class="muted">-</span><br /><span class="sub">${T.label}(${T.rangeLabel}) 거래 없음</span>`;
+      }
+      const areas = matchedAreas(x);
+      let sub;
+      if (areas.length === 1) {
+        sub = `전용 ${fmtArea(areas[0])}`;
+      } else {
+        sub = [c.trade ? `매매 ${fmtArea(c.trade.area_m2)}` : "", c.jeonse ? `전세 ${fmtArea(c.jeonse.area_m2)}` : ""].filter(Boolean).join(" · ");
+      }
+      return `<strong>${T.label}</strong><br /><span class="sub">${sub}</span>`;
     }
 
     function compareLinksHtml(x) {
@@ -664,11 +801,11 @@
         { label: "구분", get: (x) => typeBadge(x) },
         { label: "세대수(분양/임대)", get: (x) => `<strong>${fmtNum(x.households)}세대</strong><br /><span class="sub">(${x.saleHouseholds != null && x.rentalHouseholds != null ? `${fmtNum(x.saleHouseholds)}/${fmtNum(x.rentalHouseholds)}` : "-/-"})</span>` },
         { label: "준공연도", get: (x) => x.approvalYear ? `${x.approvalYear}년` : "-" },
-        { label: "대표면적", get: (x) => compareAreaCell(x) },
+        { label: "선택 타입", get: (x) => compareAreaCell(x) },
         { label: "매매 호가(아실)", get: (x) => askCell(x.askingSaleManwon, x.asilUrl || x.naverUrl) },
         { label: "전세 호가(아실)", get: (x) => askCell(x.askingJeonseManwon, x.asilUrl || x.naverUrl) },
-        { label: "최근 매매 실거래", get: (x) => fxCell(x._trade) },
-        { label: "최근 전세 실거래", get: (x) => fxCell(x._jeonse) },
+        { label: "최근 매매 실거래", get: (x) => fxCell(typeMatches(x).trade) },
+        { label: "최근 전세 실거래", get: (x) => fxCell(typeMatches(x).jeonse) },
         { label: "전세가율", get: (x) => compareRatio(x) },
         { label: "바로가기", get: (x) => compareLinksHtml(x) },
       ];
@@ -879,7 +1016,7 @@
       if (apt.buildings) chips.push(`<span class="meta-chip">${apt.buildings}개동 · 최고 ${apt.maxFloor}층</span>`);
       if (apt.parkingTotal) chips.push(`<span class="meta-chip">주차 ${fmtNum(apt.parkingTotal)}대 (세대당 ${apt.parkingPerHousehold}대)</span>`);
       if (apt.builder) chips.push(`<span class="meta-chip">시공 ${esc(apt.builder)}</span>`);
-      if (apt.unitHouseholds84) chips.push(`<span class="meta-chip">전용 84㎡ ${fmtNum(apt.unitHouseholds84)}세대${(apt.unitTypes84 || []).length ? ` (${apt.unitTypes84.map((t) => `${esc(t.type)} ${fmtNum(t.households)}`).join(" · ")})` : ""}</span>`);
+      if (apt.unitHouseholds84) chips.push(`<span class="meta-chip">84타입(전용 84㎡) ${fmtNum(apt.unitHouseholds84)}세대${(apt.unitTypes84 || []).length ? ` (${apt.unitTypes84.map((t) => `${esc(t.type)} ${fmtNum(t.households)}`).join(" · ")})` : ""}</span>`);
 
       const hero = `
         <div class="unit-hero ${role}">
@@ -913,7 +1050,7 @@
         body = `
           <section class="summary">${cards}</section>
           <section class="summary">${rangeCards}${quotes}</section>
-          <h3 class="section-title">전용 ${esc(String(apt.unit).replace("전용 ", ""))} 실거래 내역 <span class="sub">(${esc(apt.areaRangeLabel)} 구간 · 최근 12개월 ${recs.length}건)</span></h3>
+          <h3 class="section-title">${esc(apt.unit)} 실거래 내역 <span class="sub">(전용 ${esc(apt.areaRangeLabel)} 구간 · 최근 12개월 ${recs.length}건)</span></h3>
           <div class="pill-row">
             <button type="button" class="pill active" data-unit-role="${role}" data-type="all">전체 ${recs.length}</button>
             <button type="button" class="pill" data-unit-role="${role}" data-type="trade">매매 ${trades.length}</button>
@@ -957,6 +1094,8 @@
       }
       computeMatches();
       loadFavorites();
+      loadType();
+      updateTypeUi();
 
       const n = listings.length;
       const gdN = listings.filter((x) => x.region === "서울 강동구").length;
@@ -1030,6 +1169,20 @@
           if (!pill) return;
           unitTypeFilter[pill.dataset.unitRole] = pill.dataset.type;
           renderUnitRows(pill.dataset.unitRole);
+        });
+      });
+
+      // 타입 기준 전환 (전체 단지 · 비교하기 탭 공용, localStorage 유지)
+      document.querySelectorAll(".type-seg").forEach((b) => {
+        b.addEventListener("click", () => setType(b.dataset.type));
+        b.addEventListener("keydown", (e) => {
+          if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+          e.preventDefault();
+          const idx = TYPE_ORDER.indexOf(activeType);
+          const next = TYPE_ORDER[(idx + (e.key === "ArrowRight" ? 1 : TYPE_ORDER.length - 1)) % TYPE_ORDER.length];
+          setType(next);
+          const el = document.querySelector(`.type-seg[data-type="${next}"]`);
+          if (el) el.focus();
         });
       });
 
