@@ -246,7 +246,7 @@
         <button type="button" class="seg-btn type-seg" data-type="84" role="radio" aria-checked="false">84타입 <span class="seg-sub">80~90㎡</span></button>
         <button type="button" class="seg-btn type-seg" data-type="59" role="radio" aria-checked="false">59타입 <span class="seg-sub">55~65㎡</span></button>
       </div>
-      <span class="type-bar-hint">최근 매매·전세 실거래, 전세가율, 정렬을 선택한 타입 구간의 거래만으로 계산합니다. (탭 간 공유 · 브라우저에 기억)</span>
+      <span class="type-bar-hint">최근 매매·전세 실거래, 전세가율, 매매·전세 호가, 정렬을 선택한 타입 구간 기준으로 표시합니다. (탭 간 공유 · 브라우저에 기억)</span>
     </div>
 
     <section class="summary" id="summary"></section>
@@ -308,7 +308,7 @@
       ※ <strong>세대수(분양/임대)</strong>의 괄호 숫자는 국토교통부 <strong>K-apt 공동주택 단지 기본정보(2026-12-18 추출)</strong>의 분양세대수·임대세대수 원천값입니다(공공임대·민간임대 합산). 혼합단지(공공분양+임대, 10년 임대 후 분양전환 등)도 원천에서 확인된 숫자를 그대로 표시했고, 원천 미확인 단지는 <strong>(-/-)</strong>로 둡니다(현재 0곳).<br />
       ※ K-apt 값이 실제와 어긋난 5개 단지(휴먼시아꽃뫼마을1단지·하남감일제일풍경채·감일스윗시티10단지·천호태영·천호삼성)와 고덕 온빛채 세대수는 모집공고·지자체 공동주택현황·KB부동산·SH공사 자료로 바로잡았습니다. 단지별 출처는 data/households_source.json에 기록했습니다.<br />
       ※ 바로가기 링크: 네이버 126곳은 네이버 부동산 단지 직링크, 20곳(공공임대 등)은 네이버 부동산에 단지 페이지가 없어 네이버 부동산 검색 화면으로 연결됩니다. 아실은 145곳 단지 직링크이며, 힐스테이트리슈빌강일 1곳은 아실에 단지가 등록되어 있지 않아 아실 메인으로 연결됩니다.<br />
-      ※ 매매·전세 호가는 <strong>아실(Asil) 단지 매물 목록의 최저 호가</strong> 기준입니다. 2026-12-24 조회에서 23곳을 확인해 반영했고(매매 19곳·전세 18곳, 나머지는 해당 유형 매물 없음), 아실 조회가 불가한 나머지 단지는 지어내지 않고 <strong>“링크 확인”</strong>으로 두었습니다. 호가는 단지 전체 최저 호가로 타입 구분 없이 표시합니다.<br />
+      ※ 매매·전세 호가는 <strong>아실 타입별 매물 목록 최저가(59타입: 55~65㎡, 84타입: 80~90㎡, 2026-12-24 기준)</strong>입니다. 위에서 고른 타입 구간의 전용면적에 맞는 매물만 골라 가장 낮은 매매·전세 호가를 표시하며, 보조줄에 해당 타입과 매물 건수를 적었습니다. 2026-12-24 조회에서 주요 33곳을 확인해 반영했고, 해당 타입 매물이 없거나 아실 조회가 불가한 단지는 지어내지 않고 <strong>“링크 확인”</strong>으로 두었습니다.<br />
       ※ 실거래(매매·전세)는 국토교통부 자료(trades_history.json, 최근 12개월)에서 지역·동·단지명을 정규화해 매칭했고, 위에서 고른 <strong>타입 구간(84타입 80~90㎡ / 59타입 55~65㎡)</strong> 안의 가장 최근 거래만 표시합니다. 구간 밖 면적의 거래는 섞이지 않으며, 해당 타입 거래가 없는 단지는 지어내지 않고 <strong>-</strong>로 둡니다.<br />
       ※ <strong>전세가율</strong>은 같은 타입 구간의 최근 전세 실거래 ÷ 최근 매매 실거래로 계산합니다(둘 중 하나라도 없으면 -).
       <br />※ 이 페이지 맨 위 탭에서 <strong>아파트별 비교하기</strong>, <strong>내 아파트(강동리엔파크 14단지 · 49타입)</strong>, <strong>보유 아파트(드림인시티에일린의뜰 1차 · 84타입)</strong>를 따로 볼 수 있습니다.
@@ -323,7 +323,7 @@
         <button type="button" class="seg-btn type-seg" data-type="84" role="radio" aria-checked="false">84타입 <span class="seg-sub">80~90㎡</span></button>
         <button type="button" class="seg-btn type-seg" data-type="59" role="radio" aria-checked="false">59타입 <span class="seg-sub">55~65㎡</span></button>
       </div>
-      <span class="type-bar-hint">‘전체 단지’ 탭과 같은 타입 기준을 씁니다. 선택 타입 구간의 거래만으로 비교합니다.</span>
+      <span class="type-bar-hint">‘전체 단지’ 탭과 같은 타입 기준을 씁니다. 선택 타입 구간의 거래와 호가만으로 비교합니다.</span>
     </div>
     <div class="compare-picker">
       <input id="compareSearch" type="search" placeholder="단지명 · 동 검색해서 추가 (예: 올림픽파크포레온)" />
@@ -338,7 +338,7 @@
     <p class="note">
       ※ <strong>전세가율</strong>은 선택한 타입 구간(84타입 80~90㎡ / 59타입 55~65㎡)의 최근 전세 실거래 ÷ 최근 매매 실거래로 계산합니다. 같은 타입 거래끼리 비교하며, 둘 중 하나라도 없으면 <strong>-</strong>입니다.<br />
       ※ <strong>최근 매매·전세 실거래</strong>는 국토교통부 자료(trades_history.json, 최근 12개월)에서 선택한 타입 구간 안의 가장 최근 거래만 표시합니다. 선택 타입 거래가 없는 단지는 <strong>-</strong>로 둡니다.<br />
-      ※ <strong>매매·전세 호가</strong>는 아실(Asil) 단지 매물 목록의 최저 호가(2026-12-24 조회, 23곳 확인)이고, 단지 전체 기준(타입 구분 없음)입니다. 확인하지 못한 단지는 값을 지어내지 않고 <strong>“링크 확인”</strong>으로 두었습니다.<br />
+      ※ <strong>매매·전세 호가</strong>는 아실 타입별 매물 목록 최저가(59타입: 55~65㎡, 84타입: 80~90㎡, 2026-12-24 기준)이며, 위에서 고른 타입 구간의 매물만 표시합니다. 해당 타입 매물이 없거나 확인하지 못한 단지는 값을 지어내지 않고 <strong>“링크 확인”</strong>으로 두었습니다.<br />
       ※ 세대수(분양/임대)·구분은 K-apt 공동주택 단지 기본정보(2026-12-18), 실거래는 국토교통부 자료(trades_history.json, 최근 12개월) 기준입니다.
     </p>
   </section>
@@ -624,9 +624,38 @@
       return `${fmtUk(r.price_manwon)}<br /><span class="sub">${fmtArea(r.area_m2)} · ${String(r.deal_date || "").slice(5)}</span>`;
     }
 
+    // 선택 타입(59타입/84타입) 전용 호가: 아실 타입별 매물 목록 최저가만 사용한다(단지 전체 최저가 혼용 금지).
+    function askingOf(x, typeKey) {
+      const key = typeKey || activeType;
+      const a = x && x.askingByType ? x.askingByType[key] : null;
+      return a || null;
+    }
+    function askValue(x, deal, typeKey) {
+      const a = askingOf(x, typeKey);
+      if (!a) return null;
+      return deal === "sale" ? a.saleManwon : a.jeonseManwon;
+    }
     function askCell(v, url) {
       if (v != null) return fmtUk(v);
       return `<a class="muted" href="${esc(url)}" target="_blank" rel="noreferrer">링크 확인</a>`;
+    }
+    // 타입별 최저 호가 셀: 값 + 보조줄 "59타입 · 매물 N건"
+    function askTypeCell(x, deal, typeKey, url) {
+      const key = typeKey || activeType;
+      const T = TYPES[key] || { label: `${key}타입` };
+      const a = askingOf(x, key);
+      const v = a ? (deal === "sale" ? a.saleManwon : a.jeonseManwon) : null;
+      const cnt = a ? (deal === "sale" ? a.saleCount : a.jeonseCount) : null;
+      const area = a ? (deal === "sale" ? a.saleAreaM2 : a.jeonseAreaM2) : null;
+      const link = url || x.asilUrl || x.naverUrl || "#";
+      if (v != null) {
+        const title = area != null ? `${T.label} 최저 호가 매물 전용 ${Number(area).toFixed(2)}㎡ · 아실 ${a.asOf || ""} 조회` : "";
+        return `<strong title="${esc(title)}">${fmtUk(v)}</strong><br /><span class="sub">${T.label} · 매물 ${fmtNum(cnt || 0)}건</span>`;
+      }
+      if (a) {
+        return `<a class="muted" href="${esc(link)}" target="_blank" rel="noreferrer">링크 확인</a><br /><span class="sub">${T.label} · 매물 0건</span>`;
+      }
+      return `<a class="muted" href="${esc(link)}" target="_blank" rel="noreferrer">링크 확인</a><br /><span class="sub">${T.label} · 아실에서 확인</span>`;
     }
 
     function render() {
@@ -657,8 +686,8 @@
           case "region": return `${x.region || ""} ${x.dong || ""}`;
           case "type": return TYPE_RANK[householdType(x)];
           case "typeArea": return primaryTypeArea(x);
-          case "askSale": return x.askingSaleManwon;
-          case "askJeonse": return x.askingJeonseManwon;
+          case "askSale": return askValue(x, "sale");
+          case "askJeonse": return askValue(x, "jeonse");
           case "trade": return c.trade ? Number(c.trade.price_manwon) : null;
           case "jeonse": return c.jeonse ? Number(c.jeonse.price_manwon) : null;
           case "ratio": return ratioOf(x);
@@ -709,8 +738,8 @@
             <td class="num" data-label="세대수(분양/임대)" title="${esc(x.householdsSource || "")}"><strong>${fmtNum(x.households)}세대</strong> (${x.saleHouseholds != null && x.rentalHouseholds != null ? `${fmtNum(x.saleHouseholds)}/${fmtNum(x.rentalHouseholds)}` : "-/-"})</td>
             <td class="num" data-label="준공">${x.approvalYear ? `${x.approvalYear}년` : "-"}</td>
             <td class="num" data-label="타입">${typeCell(x)}</td>
-            <td class="num" data-label="매매 호가">${askCell(x.askingSaleManwon, x.naverUrl)}</td>
-            <td class="num" data-label="전세 호가">${askCell(x.askingJeonseManwon, x.naverUrl)}</td>
+            <td class="num" data-label="매매 호가">${askTypeCell(x, "sale", activeType, x.asilUrl || x.naverUrl)}</td>
+            <td class="num" data-label="전세 호가">${askTypeCell(x, "jeonse", activeType, x.asilUrl || x.naverUrl)}</td>
             <td class="num" data-label="최근 매매 실거래">${fxCell(c.trade)}</td>
             <td class="num" data-label="최근 전세 실거래">${fxCell(c.jeonse)}</td>
             <td class="num" data-label="전세가율">${ratioCell(x)}</td>
@@ -804,8 +833,8 @@
         { label: "세대수(분양/임대)", get: (x) => `<strong>${fmtNum(x.households)}세대</strong><br /><span class="sub">(${x.saleHouseholds != null && x.rentalHouseholds != null ? `${fmtNum(x.saleHouseholds)}/${fmtNum(x.rentalHouseholds)}` : "-/-"})</span>` },
         { label: "준공연도", get: (x) => x.approvalYear ? `${x.approvalYear}년` : "-" },
         { label: "선택 타입", get: (x) => compareAreaCell(x) },
-        { label: "매매 호가(아실)", get: (x) => askCell(x.askingSaleManwon, x.asilUrl || x.naverUrl) },
-        { label: "전세 호가(아실)", get: (x) => askCell(x.askingJeonseManwon, x.asilUrl || x.naverUrl) },
+        { label: "매매 호가(아실)", get: (x) => askTypeCell(x, "sale", activeType, x.asilUrl || x.naverUrl) },
+        { label: "전세 호가(아실)", get: (x) => askTypeCell(x, "jeonse", activeType, x.asilUrl || x.naverUrl) },
         { label: "최근 매매 실거래", get: (x) => fxCell(typeMatches(x).trade) },
         { label: "최근 전세 실거래", get: (x) => fxCell(typeMatches(x).jeonse) },
         { label: "전세가율", get: (x) => compareRatio(x) },
@@ -952,13 +981,17 @@
     function quoteCardsHtml(apt, role) {
       if (role === "living") {
         const l = listings.find((x) => x.id === apt.listingsId) || listings.find((x) => x.complex === apt.name && x.dong === apt.dong);
-        const sale = l ? l.askingSaleManwon : null;
-        const jeonse = l ? l.askingJeonseManwon : null;
+        const unitKey = String(apt.unit || "").replace(/[^0-9]/g, "");
+        const a = (apt.askingByType && apt.askingByType[unitKey]) || (l && l.askingByType && l.askingByType[unitKey]) || null;
         const link = (l && (l.asilUrl || l.naverUrl)) || (apt.links && apt.links.asil) || "#";
         const ask = (v) => v != null ? fmtUk(v) : `<a class="quote-link" href="${esc(link)}" target="_blank" rel="noreferrer">링크에서 확인</a>`;
+        const asOf = (a && a.asOf) || apt.askingAsOf || "2026-12-24";
+        const sub = (cnt) => a
+          ? `아실 ${apt.unit}(${apt.areaRangeLabel}) 매물 ${fmtNum(cnt || 0)}건 최저 호가 · ${asOf} 조회`
+          : `아실 ${apt.unit}(${apt.areaRangeLabel}) 최저 호가 · 미확인 시 링크로 확인`;
         return [
-          statCard("", "매매 호가 (아실 최저)", ask(sale), "", `아실 단지 매물 목록 최저 호가 기준 · ${l && l.askingAsOf ? l.askingAsOf + " 조회" : "미확인 시 링크로 확인"}`),
-          statCard("", "전세 호가 (아실 최저)", ask(jeonse), "", "아실 단지 매물 목록 최저 호가 기준 · 미확인 시 링크로 확인"),
+          statCard("", `매매 호가 (아실 · ${apt.unit})`, ask(a ? a.saleManwon : null), "", sub(a ? a.saleCount : 0)),
+          statCard("", `전세 호가 (아실 · ${apt.unit})`, ask(a ? a.jeonseManwon : null), "", sub(a ? a.jeonseCount : 0)),
         ].join("");
       }
       const rq = apt.referenceQuotes;

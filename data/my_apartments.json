@@ -10,7 +10,10 @@
       "tabSub": "강동리엔파크 14단지 · 49타입",
       "name": "강동리엔파크 14단지",
       "molitName": "강동리엔파크14단지",
-      "molitNames": ["강동리엔파크14단지", "강동리엔파크 14단지"],
+      "molitNames": [
+        "강동리엔파크14단지",
+        "강동리엔파크 14단지"
+      ],
       "unit": "49타입",
       "unitType": "49A",
       "areaM2": 49.69,
@@ -33,7 +36,21 @@
         "asil": "https://asil.kr/app/apt_info.jsp?os=pc&apt=20417115",
         "aptvs": "https://aptvs.co.kr/apt/A10024412"
       },
-      "notes": "상일동 고덕강일 공공주택지구 내 SH·LH 혼합단지(분양 411세대 / 임대 532세대). 49타입(전용 49.69㎡, 49A)의 국토교통부 실거래(매매·전세)만 47~52㎡ 구간으로 모아 추적합니다."
+      "notes": "상일동 고덕강일 공공주택지구 내 SH·LH 혼합단지(분양 411세대 / 임대 532세대). 49타입(전용 49.69㎡, 49A)의 국토교통부 실거래(매매·전세)만 47~52㎡ 구간으로 모아 추적합니다.",
+      "askingByType": {
+        "49": {
+          "saleManwon": 95000,
+          "jeonseManwon": null,
+          "saleAreaM2": 49.69,
+          "jeonseAreaM2": null,
+          "saleCount": 23,
+          "jeonseCount": 0,
+          "source": "asil",
+          "asOf": "2026-12-24"
+        }
+      },
+      "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-24",
+      "askingAsOf": "2026-12-24"
     },
     {
       "id": "owned-dreamin1-84",
@@ -43,7 +60,10 @@
       "tabSub": "드림인시티에일린의뜰 1차 · 84타입",
       "name": "드림인시티에일린의뜰 1차",
       "molitName": "드림인시티에일린의뜰1차",
-      "molitNames": ["드림인시티에일린의뜰1차", "드림in시티 에일린의 뜰 1차"],
+      "molitNames": [
+        "드림인시티에일린의뜰1차",
+        "드림in시티 에일린의 뜰 1차"
+      ],
       "unit": "84타입",
       "unitType": "112A~D / 112B / 113C",
       "areaM2": 84.9,
@@ -68,9 +88,21 @@
       "builder": "(주)아이에스건설",
       "unitHouseholds84": 854,
       "unitTypes84": [
-        { "type": "112A~112D", "areaM2": 84.904, "households": 695 },
-        { "type": "112B", "areaM2": 84.928, "households": 33 },
-        { "type": "113C", "areaM2": 84.841, "households": 126 }
+        {
+          "type": "112A~112D",
+          "areaM2": 84.904,
+          "households": 695
+        },
+        {
+          "type": "112B",
+          "areaM2": 84.928,
+          "households": 33
+        },
+        {
+          "type": "113C",
+          "areaM2": 84.841,
+          "households": 126
+        }
       ],
       "links": {
         "naver": "https://new.land.naver.com/complexes/109229",
