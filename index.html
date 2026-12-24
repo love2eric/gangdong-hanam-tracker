@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>이사 전용 부동산 트래커 (강동·하남)</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; margin: 24px; color: #111827; background: #f9fafb; }
+    .controls { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; align-items: center; }
+    select, input { padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 8px; background: #fff; }
+    table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+    th, td { padding: 12px 10px; border-bottom: 1px solid #e5e7eb; text-align: left; font-size: 14px; }
+    th { background: #f3f4f6; font-weight: 600; }
+    .badge-new { background: #dcfce7; color: #166534; padding: 2px 6px; border-radius: 6px; font-size: 12px; font-weight: 600; }
+    .num { text-align: right; font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body>
+  <h1>이사 전용 부동산 트래커</h1>
+  <p id="meta">기준: 500세대 이상 · 전용 59~113㎡ · 방 3+ · 욕실 2+ · 매매 최저가 상단</p>
+
+  <div class="controls">
+    <select id="regionFilter"><option value="ALL">전체 지역</option></select>
+    <input id="minYear" type="number" placeholder="최소 승인연도 (예: 2010)" style="width: 210px;" />
+    <select id="sortBy">
+      <option value="sale_asc">매매 최저가순</option>
+      <option value="gap_asc">갭 적은순</option>
+      <option value="newest">신규 등록순</option>
+    </select>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>단지 / 상태</th>
+        <th>지역</th>
+        <th>스펙</th>
+        <th class="num">매매 호가</th>
+        <th class="num">전세 호가</th>
+        <th class="num">갭(Gap)</th>
+        <th class="num">최근 매매 실거래</th>
+        <th>바로가기</th>
+      </tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+
+  <script>
+    const fmtUk = (manwon) => manwon == null ? "-" : `${(manwon / 10000).toFixed(2)}억`;
+    const isNew = (dateStr) => {
+      if (!dateStr) return false;
+      const diffDays = (Date.now() - new Date(dateStr).getTime()) / 86400000;
+      return diffDays >= 0 && diffDays <= 3;
+    };
+
+    let listings = [];
+    let tradeRecords = [];
+
+    function latestTrade(complex, areaM2, type) {
+      const matches = tradeRecords
+        .filter(r => r.type === type && r.apt.includes(complex.slice(0, 4)) && Math.abs(r.area_m2 - areaM2) <= 2.5)
+        .sort((a, b) => b.deal_date.localeCompare(a.deal_date));
+      return matches[0] || null;
+    }
+
+    function render() {
+      const region = document.getElementById("regionFilter").value;
+      const minYear = Number(document.getElementById("minYear").value || 0);
+      const sortBy = document.getElementById("sortBy").value;
+
+      const filtered = listings
+        .filter(x => x.households >= 500 && x.areaM2 >= 59 && x.areaM2 <= 113 && x.rooms >= 3 && x.bathrooms >= 2)
+        .filter(x => region === "ALL" || x.region === region)
+        .filter(x => !minYear || x.approvalYear >= minYear)
+        .map(x => ({ ...x, gap: x.askingSaleManwon - x.askingJeonseManwon }));
+
+      filtered.sort((a, b) => {
+        if (sortBy === "gap_asc") return a.gap - b.gap;
+        if (sortBy === "newest") return (b.firstSeenDate || "").localeCompare(a.firstSeenDate || "");
+        return a.askingSaleManwon - b.askingSaleManwon;
+      });
+
+      const tbody = document.getElementById("rows");
+      tbody.innerHTML = filtered.map(x => {
+        const trade = latestTrade(x.complex, x.areaM2, "trade");
+        return `
+          <tr>
+            <td><strong>${x.complex}</strong> ${isNew(x.firstSeenDate) ? '<span class="badge-new">NEW</span>' : ""}</td>
+            <td>${x.region}</td>
+            <td>${x.households}세대 · ${x.approvalYear}년 · ${x.areaM2}㎡ · ${x.rooms}R/${x.bathrooms}B</td>
+            <td class="num">${fmtUk(x.askingSaleManwon)}</td>
+            <td class="num">${fmtUk(x.askingJeonseManwon)}</td>
+            <td class="num">${fmtUk(x.gap)}</td>
+            <td class="num">${trade ? `${fmtUk(trade.price_manwon)} (${trade.deal_date.slice(5)})` : "-"}</td>
+            <td><a href="${x.naverUrl}" target="_blank" rel="noreferrer">네이버</a> · <a href="${x.asilUrl}" target="_blank" rel="noreferrer">아실</a></td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    async function init() {
+      const [lRes, tRes] = await Promise.all([
+        fetch("./data/listings.json"),
+        fetch("./data/trades_history.json").catch(() => null),
+      ]);
+      listings = await lRes.json();
+      if (tRes && tRes.ok) {
+        const tJson = await tRes.json();
+        tradeRecords = tJson.records || [];
+        if (tJson.updated_at) {
+          document.getElementById("meta").textContent += ` · 실거래 동기화: ${tJson.updated_at}`;
+        }
+      }
+
+      const select = document.getElementById("regionFilter");
+      const regions = [...new Set(listings.map(x => x.region))];
+      for (const r of regions) {
+        const opt = document.createElement("option");
+        opt.value = r;
+        opt.textContent = r;
+        select.appendChild(opt);
+      }
+
+      ["regionFilter", "minYear", "sortBy"].forEach(id =>
+        document.getElementById(id).addEventListener("input", render)
+      );
+      render();
+    }
+
+    init();
+  </script>
+</body>
+</html>
