@@ -40,10 +40,17 @@ def parse_float(text):
         return None
 
 
-def target_months():
+def target_months(months_back=12):
+    """이번 달을 포함해 최근 months_back개월(기본 12개월)의 YYYYMM 목록."""
     now = datetime.now(KST)
-    prev = now.replace(day=1) - timedelta(days=1)
-    return sorted({prev.strftime("%Y%m"), now.strftime("%Y%m")})
+    out = []
+    y, m = now.year, now.month
+    for _ in range(months_back):
+        out.append(f"{y:04d}{m:02d}")
+        m -= 1
+        if m == 0:
+            y, m = y - 1, 12
+    return sorted(out)
 
 
 def mask_key(text, key):
