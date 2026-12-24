@@ -23,6 +23,15 @@
     .controls { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 8px; align-items: center; }
     select, input { padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 8px; background: #fff; font-size: 14px; }
     #search { flex: 1 1 200px; min-width: 160px; }
+    .fav-filter { padding: 8px 12px; border: 1px solid #d1d5db; border-radius: 8px; background: #fff; font-size: 14px; font-weight: 600; color: #374151; cursor: pointer; }
+    .fav-filter.active { background: #fee2e2; border-color: #fca5a5; color: #b91c1c; }
+    .fav-btn {
+      width: 36px; height: 36px; min-width: 36px; min-height: 36px;
+      border: 1px solid #e5e7eb; border-radius: 999px; background: #fff;
+      color: #9ca3af; font-size: 17px; line-height: 1; padding: 0;
+      cursor: pointer; vertical-align: middle; touch-action: manipulation;
+    }
+    .fav-btn.on { color: #e11d48; border-color: #fecdd3; background: #fff1f2; }
     #filterSummary { margin: 0 0 12px; font-size: 13px; color: #374151; font-weight: 600; }
 
     .table-wrap { overflow-x: auto; border-radius: 12px; box-shadow: 0 1px 3px rgba(0,0,0,.06); background: #fff; }
@@ -89,6 +98,8 @@
       td.cell-title::before { display: none; }
       td.cell-title strong { font-size: 16px; }
       td.cell-title .badge { margin-left: 6px; }
+      .fav-btn { width: 42px; height: 42px; min-width: 42px; min-height: 42px; font-size: 20px; margin-left: 4px; }
+      .fav-filter { width: 100%; }
     }
   </style>
 </head>
@@ -110,6 +121,7 @@
       <option value="RENTAL">임대만</option>
     </select>
     <input id="search" type="search" placeholder="단지명 · 동 검색" />
+    <button id="favFilter" type="button" class="fav-filter" aria-pressed="false">♥ 관심단지 (0)</button>
     <select id="sortBy">
       <option value="households_desc">세대수순</option>
       <option value="trade_desc">최근 매매가순</option>
@@ -169,6 +181,34 @@
     let listings = [];
     let tradeRecords = [];
     let tradeUpdatedAt = "";
+    let favorites = new Set();
+    let favOnly = false;
+    const FAV_KEY = "gdhn-tracker-favorites";
+
+    function loadFavorites() {
+      try {
+        const arr = JSON.parse(localStorage.getItem(FAV_KEY) || "[]");
+        favorites = new Set(Array.isArray(arr) ? arr.filter((id) => listings.some((x) => x.id === id)) : []);
+      } catch (e) { favorites = new Set(); }
+    }
+
+    function saveFavorites() {
+      try { localStorage.setItem(FAV_KEY, JSON.stringify([...favorites])); } catch (e) { /* 저장 불가 환경 무시 */ }
+    }
+
+    function updateFavUi() {
+      const btn = document.getElementById("favFilter");
+      btn.textContent = `♥ 관심단지 (${favorites.size})`;
+      btn.classList.toggle("active", favOnly);
+      btn.setAttribute("aria-pressed", favOnly ? "true" : "false");
+    }
+
+    function toggleFavorite(id) {
+      if (favorites.has(id)) favorites.delete(id); else favorites.add(id);
+      saveFavorites();
+      updateFavUi();
+      render();
+    }
 
     function buildRecordIndex(records) {
       const idx = new Map(); // "region|dong|normApt" -> records[]
@@ -256,6 +296,7 @@
       const sortBy = document.getElementById("sortBy").value;
 
       const filtered = listings.filter((x) => {
+        if (favOnly && !favorites.has(x.id)) return false;
         if (region !== "ALL" && x.region !== region) return false;
         if (rentalMode === "SALE" && x.isRental) return false;
         if (rentalMode === "RENTAL" && !x.isRental) return false;
@@ -290,15 +331,17 @@
 
       const tbody = document.getElementById("rows");
       if (!filtered.length) {
-        tbody.innerHTML = '<tr><td colspan="11" class="empty">조건에 맞는 단지가 없습니다.</td></tr>';
+        const msg = (favOnly && favorites.size === 0) ? "하트를 눌러 관심단지를 추가해 보세요" : "조건에 맞는 단지가 없습니다.";
+        tbody.innerHTML = `<tr><td colspan="11" class="empty">${msg}</td></tr>`;
         return;
       }
 
       tbody.innerHTML = filtered.map((x) => {
         const areaCell = x.areaM2 != null ? fmtArea(x.areaM2) : (x._trade || x._jeonse) ? `<span class="sub">최근 ${fmtArea((x._trade || x._jeonse).area_m2)}</span>` : "-";
+        const isFav = favorites.has(x.id);
         return `
           <tr>
-            <td class="cell-title"><strong>${esc(x.complex)}</strong> <span class="badge ${x.isRental ? "badge-rental" : "badge-sale"}">${x.isRental ? "임대" : "분양"}</span></td>
+            <td class="cell-title"><strong>${esc(x.complex)}</strong> <span class="badge ${x.isRental ? "badge-rental" : "badge-sale"}">${x.isRental ? "임대" : "분양"}</span> <button type="button" class="fav-btn ${isFav ? "on" : ""}" data-fav="${esc(x.id)}" aria-pressed="${isFav ? "true" : "false"}" aria-label="관심단지 토글" title="관심단지">${isFav ? "♥" : "♡"}</button></td>
             <td data-label="지역">${esc(x.region)} · ${esc(x.dong)}</td>
             <td data-label="구분"><span class="badge ${x.isRental ? "badge-rental" : "badge-sale"}">${x.isRental ? "임대" : "분양"}</span></td>
             <td class="num" data-label="세대수"><strong>${fmtNum(x.households)}세대</strong></td>
@@ -328,6 +371,7 @@
         tradeUpdatedAt = tJson.updated_at || "";
       }
       computeMatches();
+      loadFavorites();
 
       const n = listings.length;
       const gdN = listings.filter((x) => x.region === "서울 강동구").length;
@@ -335,8 +379,15 @@
       meta.textContent = `기준일 2026-12-24 · 서울 강동구 · 경기 하남시 500세대 이상 아파트 ${n}곳 전수 (강동 ${gdN} · 하남 ${hnN}) · 실거래 동기화: ${tradeUpdatedAt || "미확인"} · 실거래 ${fmtNum(tradeRecords.length)}건`;
 
       renderSummary();
+      updateFavUi();
       ["regionFilter", "rentalFilter", "sortBy"].forEach((id) => document.getElementById(id).addEventListener("change", render));
       document.getElementById("search").addEventListener("input", render);
+      document.getElementById("favFilter").addEventListener("click", () => { favOnly = !favOnly; updateFavUi(); render(); });
+      document.getElementById("rows").addEventListener("click", (e) => {
+        const btn = e.target.closest(".fav-btn");
+        if (!btn) return;
+        toggleFavorite(btn.dataset.fav);
+      });
       render();
     }
 
