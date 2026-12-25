@@ -217,7 +217,7 @@
 </head>
 <body>
   <h1>이사 전용 부동산 트래커 · 강동·송파·하남·덕소 500세대 이상 전수</h1>
-  <p id="meta">기준일 2026-12-25 · 서울 강동구·송파구 + 경기 하남시·남양주시(덕소) 500세대 이상 아파트 전수 · 실거래 동기화 확인 중…</p>
+  <p id="meta">기준일 2026-12-26 · 서울 강동구·송파구 + 경기 하남시·남양주시(덕소) 500세대 이상 아파트 전수 · 실거래 동기화 확인 중…</p>
 
   <nav class="tabs" role="tablist" aria-label="트래커 탭">
     <button type="button" class="tab-btn active" role="tab" id="tab-all" data-tab="all" aria-selected="true" aria-controls="panel-all">
@@ -322,7 +322,7 @@
       ※ <strong>세대수(분양/임대)</strong>의 괄호 숫자는 국토교통부 <strong>K-apt 공동주택 단지 기본정보(2026-12-18 추출)</strong>의 분양세대수·임대세대수 원천값입니다(공공임대·민간임대 합산). 혼합단지(공공분양+임대, 10년 임대 후 분양전환 등)도 원천에서 확인된 숫자를 그대로 표시했고, 원천 미확인 단지는 <strong>(-/-)</strong>로 둡니다(현재 0곳).<br />
       ※ K-apt 값이 실제와 어긋난 단지(기존 6곳 + 신규 송파파크데일2단지·잠실푸르지오월드마크·잠실우성4차·잠실주공5단지·덕소주공3차, 가락우성1차·쌍용스윗닷홈리버 미세 차이)는 모집공고·지자체 공동주택현황·KB부동산·SH공사 자료로 바로잡았습니다. 단지별 출처는 data/households_source.json에 기록했습니다.<br />
       ※ 바로가기 링크: 네이버 203곳은 네이버 부동산 단지 직링크, 28곳(공공임대 등)은 네이버 부동산에 단지 페이지가 없어 네이버 부동산 검색 화면으로 연결됩니다. 아실은 230곳 단지 직링크이며, 힐스테이트리슈빌강일 1곳은 아실에 단지가 등록되어 있지 않아 아실 메인으로 연결됩니다.<br />
-      ※ 매매·전세 호가는 <strong>아실 타입별 매물 목록 최저가(59타입: 55~65㎡, 84타입: 80~90㎡, 2026-12-24~25 기준)</strong>입니다. 위에서 고른 타입 구간의 전용면적에 맞는 매물만 골라 가장 낮은 매매·전세 호가를 표시하며, 보조줄에 해당 타입과 매물 건수를 적었습니다. 기존 주요 31곳 + 신규 40곳(송파 주요 24곳·남양주 덕소 16곳 전부)을 조회해 반영했고, 해당 타입 매물이 없거나 아실 조회가 불가한 단지는 지어내지 않고 <strong>“링크 확인”</strong>으로 두었습니다.<br />
+      ※ 매매·전세 호가는 <strong>아실 타입별 매물 목록 최저가(59타입: 55~65㎡, 84타입: 80~90㎡, 2026-12-26 기준)</strong>입니다. 위에서 고른 타입 구간의 전용면적에 맞는 매물만 골라 가장 낮은 매매·전세 호가를 표시하며, 보조줄에 해당 타입과 매물 건수를 적었습니다. 기존 주요 31곳 + 신규 40곳(송파 주요 24곳·남양주 덕소 16곳 전부)을 조회해 반영했고, 해당 타입 매물이 없거나 아실 조회가 불가한 단지는 지어내지 않고 <strong>“링크 확인”</strong>으로 두었습니다.<br />
       ※ 실거래(매매·전세)는 국토교통부 자료(trades_history.json, 최근 12개월)에서 지역·동·단지명을 정규화해 매칭했고, 위에서 고른 <strong>타입 구간(84타입 80~90㎡ / 59타입 55~65㎡)</strong> 안의 가장 최근 거래만 표시합니다. 구간 밖 면적의 거래는 섞이지 않으며, 해당 타입 거래가 없는 단지는 지어내지 않고 <strong>-</strong>로 둡니다.<br />
       ※ <strong>전세가율</strong>은 같은 타입 구간의 최근 전세 실거래 ÷ 최근 매매 실거래로 계산합니다(둘 중 하나라도 없으면 -).<br />
       ※ <strong>1년 매매</strong>는 최근 1년(<span class="trade-window-label">2025-12-25 ~ 2026-12-24</span>, 오늘 기준 직전 365일·양끝 포함) 동안 위에서 고른 타입 구간의 순수 매매 거래 건수입니다(전세 제외, 같은 거래 중복 제거). 타입 구간의 거래 기록이 전혀 없는 단지는 <strong>-</strong>, 기록은 있으나 최근 1년 매매가 없으면 <strong>0건</strong>으로 표시하고, 정렬에서 <strong>-</strong>는 오름·내림차순 모두 맨 아래로 둡니다.
@@ -354,7 +354,7 @@
       ※ <strong>전세가율</strong>은 선택한 타입 구간(84타입 80~90㎡ / 59타입 55~65㎡)의 최근 전세 실거래 ÷ 최근 매매 실거래로 계산합니다. 같은 타입 거래끼리 비교하며, 둘 중 하나라도 없으면 <strong>-</strong>입니다.<br />
       ※ <strong>1년 매매</strong>는 최근 1년(<span class="trade-window-label">2025-12-25 ~ 2026-12-24</span>, 오늘 기준 직전 365일·양끝 포함) 동안 선택한 타입 구간의 순수 매매 거래 건수입니다(전세 제외, 같은 거래 중복 제거). 타입 구간 거래 기록이 없으면 <strong>-</strong>, 기록은 있으나 최근 1년 매매가 없으면 <strong>0건</strong>입니다.<br />
       ※ <strong>최근 매매·전세 실거래</strong>는 국토교통부 자료(trades_history.json, 최근 12개월)에서 선택한 타입 구간 안의 가장 최근 거래만 표시합니다. 선택 타입 거래가 없는 단지는 <strong>-</strong>로 둡니다.<br />
-      ※ <strong>매매·전세 호가</strong>는 아실 타입별 매물 목록 최저가(59타입: 55~65㎡, 84타입: 80~90㎡, 2026-12-24 기준)이며, 위에서 고른 타입 구간의 매물만 표시합니다. 해당 타입 매물이 없거나 확인하지 못한 단지는 값을 지어내지 않고 <strong>“링크 확인”</strong>으로 두었습니다.<br />
+      ※ <strong>매매·전세 호가</strong>는 아실 타입별 매물 목록 최저가(59타입: 55~65㎡, 84타입: 80~90㎡, 2026-12-26 기준)이며, 위에서 고른 타입 구간의 매물만 표시합니다. 해당 타입 매물이 없거나 확인하지 못한 단지는 값을 지어내지 않고 <strong>“링크 확인”</strong>으로 두었습니다.<br />
       ※ 세대수(분양/임대)·구분은 K-apt 공동주택 단지 기본정보(2026-12-18), 실거래는 국토교통부 자료(trades_history.json, 최근 12개월) 기준입니다.
     </p>
   </section>
@@ -1067,7 +1067,7 @@
         const a = (apt.askingByType && apt.askingByType[unitKey]) || (l && l.askingByType && l.askingByType[unitKey]) || null;
         const link = (l && (l.asilUrl || l.naverUrl)) || (apt.links && apt.links.asil) || "#";
         const ask = (v) => v != null ? fmtUk(v) : `<a class="quote-link" href="${esc(link)}" target="_blank" rel="noreferrer">링크에서 확인</a>`;
-        const asOf = (a && a.asOf) || apt.askingAsOf || "2026-12-24";
+        const asOf = (a && a.asOf) || apt.askingAsOf || "2026-12-26";
         const sub = (cnt) => a
           ? `아실 ${apt.unit}(${apt.areaRangeLabel}) 매물 ${fmtNum(cnt || 0)}건 최저 호가 · ${asOf} 조회`
           : `아실 ${apt.unit}(${apt.areaRangeLabel}) 최저 호가 · 미확인 시 링크로 확인`;
@@ -1219,7 +1219,7 @@
       const n = listings.length;
       const rCnt = (r) => listings.filter((x) => x.region === r).length;
       const gdN = rCnt("서울 강동구"), hnN = rCnt("경기 하남시"), spN = rCnt("서울 송파구"), njN = rCnt("경기 남양주시(덕소)");
-      meta.textContent = `기준일 2026-12-25 · 서울 강동구·송파구 · 경기 하남시·남양주시(덕소) 500세대 이상 아파트 ${n}곳 전수 (강동 ${gdN} · 하남 ${hnN} · 송파 ${spN} · 덕소 ${njN}) · 세대수(분양/임대) 원천: K-apt 2026-12-18 · 실거래 동기화: ${tradeUpdatedAt || "미확인"} · 실거래 ${fmtNum(tradeRecords.length)}건 (내·보유 아파트 포함)`;
+      meta.textContent = `기준일 2026-12-26 · 서울 강동구·송파구 · 경기 하남시·남양주시(덕소) 500세대 이상 아파트 ${n}곳 전수 (강동 ${gdN} · 하남 ${hnN} · 송파 ${spN} · 덕소 ${njN}) · 세대수(분양/임대) 원천: K-apt 2026-12-18 · 실거래 동기화: ${tradeUpdatedAt || "미확인"} · 실거래 ${fmtNum(tradeRecords.length)}건 (내·보유 아파트 포함)`;
       const cnt = document.getElementById("tabAllCount");
       if (cnt) cnt.textContent = `(${n})`;
       updateUnitTabLabels();

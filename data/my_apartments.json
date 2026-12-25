@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-26",
   "source_note": "내 아파트(거주) · 보유 아파트 메타정보. 실거래는 data/trades_history.json에서 region·동·단지명·전용면적 구간으로 조회한다.",
   "apartments": [
     {
@@ -43,14 +43,14 @@
           "jeonseManwon": null,
           "saleAreaM2": 49.69,
           "jeonseAreaM2": null,
-          "saleCount": 23,
+          "saleCount": 21,
           "jeonseCount": 0,
           "source": "asil",
-          "asOf": "2026-12-24"
+          "asOf": "2026-12-26"
         }
       },
-      "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-24",
-      "askingAsOf": "2026-12-24"
+      "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-26",
+      "askingAsOf": "2026-12-26"
     },
     {
       "id": "owned-dreamin1-84",
