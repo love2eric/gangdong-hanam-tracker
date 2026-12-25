@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>이사 전용 부동산 트래커 (강동·하남 500세대 이상 + 내·보유 아파트)</title>
+  <title>이사 전용 부동산 트래커 (강동·송파·하남·덕소 500세대 이상 + 내·보유 아파트)</title>
   <style>
     * { box-sizing: border-box; }
     body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif; margin: 20px; color: #111827; background: #f9fafb; }
@@ -216,8 +216,8 @@
   </style>
 </head>
 <body>
-  <h1>이사 전용 부동산 트래커 · 강동·하남 500세대 이상 전수</h1>
-  <p id="meta">기준일 2026-12-24 · 서울 강동구 + 경기 하남시 500세대 이상 아파트 전수 · 실거래 동기화 확인 중…</p>
+  <h1>이사 전용 부동산 트래커 · 강동·송파·하남·덕소 500세대 이상 전수</h1>
+  <p id="meta">기준일 2026-12-25 · 서울 강동구·송파구 + 경기 하남시·남양주시(덕소) 500세대 이상 아파트 전수 · 실거래 동기화 확인 중…</p>
 
   <nav class="tabs" role="tablist" aria-label="트래커 탭">
     <button type="button" class="tab-btn active" role="tab" id="tab-all" data-tab="all" aria-selected="true" aria-controls="panel-all">
@@ -256,6 +256,8 @@
         <option value="ALL">전체 지역</option>
         <option value="서울 강동구">서울 강동구</option>
         <option value="경기 하남시">경기 하남시</option>
+        <option value="서울 송파구">서울 송파구</option>
+        <option value="경기 남양주시(덕소)">경기 남양주시(덕소)</option>
       </select>
       <select id="rentalFilter">
         <option value="ALL">전체 (임대 포함)</option>
@@ -318,9 +320,9 @@
 
     <p class="note">
       ※ <strong>세대수(분양/임대)</strong>의 괄호 숫자는 국토교통부 <strong>K-apt 공동주택 단지 기본정보(2026-12-18 추출)</strong>의 분양세대수·임대세대수 원천값입니다(공공임대·민간임대 합산). 혼합단지(공공분양+임대, 10년 임대 후 분양전환 등)도 원천에서 확인된 숫자를 그대로 표시했고, 원천 미확인 단지는 <strong>(-/-)</strong>로 둡니다(현재 0곳).<br />
-      ※ K-apt 값이 실제와 어긋난 5개 단지(휴먼시아꽃뫼마을1단지·하남감일제일풍경채·감일스윗시티10단지·천호태영·천호삼성)와 고덕 온빛채 세대수는 모집공고·지자체 공동주택현황·KB부동산·SH공사 자료로 바로잡았습니다. 단지별 출처는 data/households_source.json에 기록했습니다.<br />
-      ※ 바로가기 링크: 네이버 126곳은 네이버 부동산 단지 직링크, 20곳(공공임대 등)은 네이버 부동산에 단지 페이지가 없어 네이버 부동산 검색 화면으로 연결됩니다. 아실은 145곳 단지 직링크이며, 힐스테이트리슈빌강일 1곳은 아실에 단지가 등록되어 있지 않아 아실 메인으로 연결됩니다.<br />
-      ※ 매매·전세 호가는 <strong>아실 타입별 매물 목록 최저가(59타입: 55~65㎡, 84타입: 80~90㎡, 2026-12-24 기준)</strong>입니다. 위에서 고른 타입 구간의 전용면적에 맞는 매물만 골라 가장 낮은 매매·전세 호가를 표시하며, 보조줄에 해당 타입과 매물 건수를 적었습니다. 2026-12-24 조회에서 주요 33곳을 확인해 반영했고, 해당 타입 매물이 없거나 아실 조회가 불가한 단지는 지어내지 않고 <strong>“링크 확인”</strong>으로 두었습니다.<br />
+      ※ K-apt 값이 실제와 어긋난 단지(기존 6곳 + 신규 송파파크데일2단지·잠실푸르지오월드마크·잠실우성4차·잠실주공5단지·덕소주공3차, 가락우성1차·쌍용스윗닷홈리버 미세 차이)는 모집공고·지자체 공동주택현황·KB부동산·SH공사 자료로 바로잡았습니다. 단지별 출처는 data/households_source.json에 기록했습니다.<br />
+      ※ 바로가기 링크: 네이버 203곳은 네이버 부동산 단지 직링크, 28곳(공공임대 등)은 네이버 부동산에 단지 페이지가 없어 네이버 부동산 검색 화면으로 연결됩니다. 아실은 230곳 단지 직링크이며, 힐스테이트리슈빌강일 1곳은 아실에 단지가 등록되어 있지 않아 아실 메인으로 연결됩니다.<br />
+      ※ 매매·전세 호가는 <strong>아실 타입별 매물 목록 최저가(59타입: 55~65㎡, 84타입: 80~90㎡, 2026-12-24~25 기준)</strong>입니다. 위에서 고른 타입 구간의 전용면적에 맞는 매물만 골라 가장 낮은 매매·전세 호가를 표시하며, 보조줄에 해당 타입과 매물 건수를 적었습니다. 기존 주요 31곳 + 신규 40곳(송파 주요 24곳·남양주 덕소 16곳 전부)을 조회해 반영했고, 해당 타입 매물이 없거나 아실 조회가 불가한 단지는 지어내지 않고 <strong>“링크 확인”</strong>으로 두었습니다.<br />
       ※ 실거래(매매·전세)는 국토교통부 자료(trades_history.json, 최근 12개월)에서 지역·동·단지명을 정규화해 매칭했고, 위에서 고른 <strong>타입 구간(84타입 80~90㎡ / 59타입 55~65㎡)</strong> 안의 가장 최근 거래만 표시합니다. 구간 밖 면적의 거래는 섞이지 않으며, 해당 타입 거래가 없는 단지는 지어내지 않고 <strong>-</strong>로 둡니다.<br />
       ※ <strong>전세가율</strong>은 같은 타입 구간의 최근 전세 실거래 ÷ 최근 매매 실거래로 계산합니다(둘 중 하나라도 없으면 -).<br />
       ※ <strong>1년 매매</strong>는 최근 1년(<span class="trade-window-label">2025-12-25 ~ 2026-12-24</span>, 오늘 기준 직전 365일·양끝 포함) 동안 위에서 고른 타입 구간의 순수 매매 거래 건수입니다(전세 제외, 같은 거래 중복 제거). 타입 구간의 거래 기록이 전혀 없는 단지는 <strong>-</strong>, 기록은 있으나 최근 1년 매매가 없으면 <strong>0건</strong>으로 표시하고, 정렬에서 <strong>-</strong>는 오름·내림차순 모두 맨 아래로 둡니다.
@@ -656,17 +658,17 @@
       const unknown = (arr) => arr.filter((x) => x.saleHouseholds == null || x.rentalHouseholds == null).length;
       const ofType = (arr, t) => arr.filter((x) => householdType(x) === t);
       const pureSale = ofType(listings, "분양"), mixed = ofType(listings, "혼합"), pureRent = ofType(listings, "임대");
-      const gd = listings.filter((x) => x.region === "서울 강동구");
-      const hn = listings.filter((x) => x.region === "경기 하남시");
+      const REGION_LIST = ["서울 강동구", "경기 하남시", "서울 송파구", "경기 남양주시(덕소)"];
+      const shortRegion = (r) => r === "경기 남양주시(덕소)" ? "남양주 덕소" : r.replace("서울 ", "").replace("경기 ", "");
+      const byRegion = (r) => listings.filter((x) => x.region === r);
       const T = curType();
       const tradeMatched = listings.filter((x) => typeMatches(x).trade).length;
       const jeonseMatched = listings.filter((x) => typeMatches(x).jeonse).length;
-      const tradeGd = listings.filter((x) => typeMatches(x).trade && x.region === "서울 강동구").length;
-      const tradeHn = listings.filter((x) => typeMatches(x).trade && x.region === "경기 하남시").length;
-      const jeonseGd = listings.filter((x) => typeMatches(x).jeonse && x.region === "서울 강동구").length;
-      const jeonseHn = listings.filter((x) => typeMatches(x).jeonse && x.region === "경기 하남시").length;
       const unk = unknown(listings);
       const regionSub = (arr) => `총 ${fmtNum(sumHh(arr))}세대<br />(${fmtNum(sumSale(arr))}/${fmtNum(sumRent(arr))}) · 분양 ${ofType(arr, "분양").length} / 혼합 ${ofType(arr, "혼합").length} / 임대 ${ofType(arr, "임대").length}${unknown(arr) ? ` · 미확인 ${unknown(arr)}` : ""}`;
+      const regionCounts = REGION_LIST.map((r) => `${shortRegion(r)} ${byRegion(r).length}곳`).join(" · ");
+      const tradeByRegion = REGION_LIST.map((r) => `${shortRegion(r)} ${listings.filter((x) => typeMatches(x).trade && x.region === r).length}곳`).join(" · ");
+      const jeonseByRegion = REGION_LIST.map((r) => `${shortRegion(r)} ${listings.filter((x) => typeMatches(x).jeonse && x.region === r).length}곳`).join(" · ");
 
       const card = (cls, label, value, unit, sub) => `
         <div class="card ${cls}">
@@ -676,14 +678,13 @@
         </div>`;
 
       document.getElementById("summary").innerHTML = [
-        card("accent", "총 단지 수 (500세대↑)", fmtNum(n), "곳", `서울 강동구 ${gd.length}곳 · 경기 하남시 ${hn.length}곳<br />분양 ${pureSale.length}곳 · 혼합 ${mixed.length}곳 · 임대 ${pureRent.length}곳`),
+        card("accent", "총 단지 수 (500세대↑)", fmtNum(n), "곳", `${regionCounts}<br />분양 ${pureSale.length}곳 · 혼합 ${mixed.length}곳 · 임대 ${pureRent.length}곳`),
         card("sale", "분양 세대", fmtNum(sumSale(listings)), "세대", `분양 전용 ${pureSale.length}곳 · 혼합 ${mixed.length}곳`),
         card("rental", "임대 세대", fmtNum(sumRent(listings)), "세대", `임대 전용 ${pureRent.length}곳 · 혼합 ${mixed.length}곳`),
         card("", "총 세대수(분양/임대)", fmtNum(sumHh(listings)), "세대", `(${fmtNum(sumSale(listings))}/${fmtNum(sumRent(listings))})${unk ? ` · 미확인 ${unk}곳` : ""}`),
-        card("", "서울 강동구", `${gd.length}곳`, "", regionSub(gd)),
-        card("", "경기 하남시", `${hn.length}곳`, "", regionSub(hn)),
-        card("", `${T.label} 매매 매칭`, fmtNum(tradeMatched), "곳", `서울 강동구 ${tradeGd}곳 · 경기 하남시 ${tradeHn}곳<br />${n}곳 중 ${tradeMatched}곳 (${(tradeMatched / n * 100).toFixed(0)}%) · ${T.rangeLabel} 최근 거래`),
-        card("", `${T.label} 전세 매칭`, fmtNum(jeonseMatched), "곳", `서울 강동구 ${jeonseGd}곳 · 경기 하남시 ${jeonseHn}곳<br />${n}곳 중 ${jeonseMatched}곳 (${(jeonseMatched / n * 100).toFixed(0)}%) · ${T.rangeLabel} 최근 거래`),
+        ...REGION_LIST.map((r) => card("", r, `${byRegion(r).length}곳`, "", regionSub(byRegion(r)))),
+        card("", `${T.label} 매매 매칭`, fmtNum(tradeMatched), "곳", `${tradeByRegion}<br />${n}곳 중 ${tradeMatched}곳 (${(tradeMatched / n * 100).toFixed(0)}%) · ${T.rangeLabel} 최근 거래`),
+        card("", `${T.label} 전세 매칭`, fmtNum(jeonseMatched), "곳", `${jeonseByRegion}<br />${n}곳 중 ${jeonseMatched}곳 (${(jeonseMatched / n * 100).toFixed(0)}%) · ${T.rangeLabel} 최근 거래`),
       ].join("");
     }
 
@@ -1216,9 +1217,9 @@
       document.querySelectorAll(".trade-window-label").forEach((el) => { el.textContent = `${tcWin.start} ~ ${tcWin.end}`; });
 
       const n = listings.length;
-      const gdN = listings.filter((x) => x.region === "서울 강동구").length;
-      const hnN = listings.filter((x) => x.region === "경기 하남시").length;
-      meta.textContent = `기준일 2026-12-24 · 서울 강동구 · 경기 하남시 500세대 이상 아파트 ${n}곳 전수 (강동 ${gdN} · 하남 ${hnN}) · 세대수(분양/임대) 원천: K-apt 2026-12-18 · 실거래 동기화: ${tradeUpdatedAt || "미확인"} · 실거래 ${fmtNum(tradeRecords.length)}건 (내·보유 아파트 포함)`;
+      const rCnt = (r) => listings.filter((x) => x.region === r).length;
+      const gdN = rCnt("서울 강동구"), hnN = rCnt("경기 하남시"), spN = rCnt("서울 송파구"), njN = rCnt("경기 남양주시(덕소)");
+      meta.textContent = `기준일 2026-12-25 · 서울 강동구·송파구 · 경기 하남시·남양주시(덕소) 500세대 이상 아파트 ${n}곳 전수 (강동 ${gdN} · 하남 ${hnN} · 송파 ${spN} · 덕소 ${njN}) · 세대수(분양/임대) 원천: K-apt 2026-12-18 · 실거래 동기화: ${tradeUpdatedAt || "미확인"} · 실거래 ${fmtNum(tradeRecords.length)}건 (내·보유 아파트 포함)`;
       const cnt = document.getElementById("tabAllCount");
       if (cnt) cnt.textContent = `(${n})`;
       updateUnitTabLabels();
