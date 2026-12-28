@@ -18,28 +18,28 @@
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)",
     "asilAptSeq": "1500073914",
     "naverComplexId": "155817",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29",
     "askingByType": {
       "59": {
         "saleManwon": 225000,
         "jeonseManwon": 110000,
         "saleAreaM2": 59.99,
         "jeonseAreaM2": 59.96,
-        "saleCount": 103,
-        "jeonseCount": 36,
+        "saleCount": 83,
+        "jeonseCount": 34,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 240000,
         "jeonseManwon": 134000,
         "saleAreaM2": 84.99,
         "jeonseAreaM2": 84.98,
-        "saleCount": 214,
-        "jeonseCount": 205,
+        "saleCount": 210,
+        "jeonseCount": 202,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     }
   },
@@ -62,28 +62,28 @@
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)",
     "asilAptSeq": "1500058938",
     "naverComplexId": "113907",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29",
     "askingByType": {
       "59": {
         "saleManwon": 185000,
         "jeonseManwon": 85000,
         "saleAreaM2": 59.78,
         "jeonseAreaM2": 59.78,
-        "saleCount": 260,
+        "saleCount": 258,
         "jeonseCount": 10,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 230000,
         "jeonseManwon": 110000,
         "saleAreaM2": 84.24,
         "jeonseAreaM2": 84.24,
-        "saleCount": 177,
-        "jeonseCount": 79,
+        "saleCount": 175,
+        "jeonseCount": 76,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     }
   },
@@ -106,28 +106,28 @@
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)",
     "asilAptSeq": "1500060287",
     "naverComplexId": "119341",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29",
     "askingByType": {
       "59": {
         "saleManwon": 175000,
         "jeonseManwon": 85000,
         "saleAreaM2": 59.98,
         "jeonseAreaM2": 59.98,
-        "saleCount": 108,
+        "saleCount": 109,
         "jeonseCount": 18,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 210000,
         "jeonseManwon": 95000,
-        "saleAreaM2": 84.94,
+        "saleAreaM2": 84.97,
         "jeonseAreaM2": 84.97,
-        "saleCount": 278,
-        "jeonseCount": 58,
+        "saleCount": 274,
+        "jeonseCount": 59,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     }
   },
@@ -150,18 +150,18 @@
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)",
     "asilAptSeq": "20348253",
     "naverComplexId": "108187",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29",
     "askingByType": {
       "59": {
         "saleManwon": 180000,
         "jeonseManwon": 85000,
         "saleAreaM2": 59.23,
         "jeonseAreaM2": 59.35,
-        "saleCount": 2,
+        "saleCount": 3,
         "jeonseCount": 1,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 210000,
@@ -171,7 +171,7 @@
         "saleCount": 29,
         "jeonseCount": 6,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     }
   },
@@ -197,28 +197,28 @@
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)",
     "asilAptSeq": "20100761",
     "naverComplexId": "22570",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29",
     "askingByType": {
       "59": {
         "saleManwon": 165000,
         "jeonseManwon": 85000,
         "saleAreaM2": 59.99,
         "jeonseAreaM2": 59.99,
-        "saleCount": 52,
+        "saleCount": 51,
         "jeonseCount": 1,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 190000,
         "jeonseManwon": null,
         "saleAreaM2": 84.98,
         "jeonseAreaM2": null,
-        "saleCount": 57,
+        "saleCount": 55,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     }
   },
@@ -244,28 +244,28 @@
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)",
     "asilAptSeq": "1623",
     "naverComplexId": "3118",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29",
     "askingByType": {
       "59": {
         "saleManwon": 143000,
         "jeonseManwon": 50000,
         "saleAreaM2": 58.68,
         "jeonseAreaM2": 59.64,
-        "saleCount": 263,
-        "jeonseCount": 90,
+        "saleCount": 261,
+        "jeonseCount": 94,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 165000,
         "jeonseManwon": 78000,
         "saleAreaM2": 82.94,
         "jeonseAreaM2": 82.94,
-        "saleCount": 102,
-        "jeonseCount": 23,
+        "saleCount": 103,
+        "jeonseCount": 22,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     }
   },
@@ -288,8 +288,8 @@
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 임대)",
     "asilAptSeq": "20329054",
     "naverLinkType": "search",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29",
     "askingByType": {
       "59": {
         "saleManwon": null,
@@ -299,7 +299,7 @@
         "saleCount": 0,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": null,
@@ -309,7 +309,7 @@
         "saleCount": 0,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     }
   },
@@ -335,8 +335,8 @@
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)",
     "asilAptSeq": "1538",
     "naverComplexId": "1308",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29",
     "askingByType": {
       "59": {
         "saleManwon": null,
@@ -346,7 +346,7 @@
         "saleCount": 0,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 190000,
@@ -356,7 +356,7 @@
         "saleCount": 23,
         "jeonseCount": 2,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     }
   },
@@ -379,8 +379,8 @@
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)",
     "asilAptSeq": "20135126",
     "naverComplexId": "102235",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29",
     "askingByType": {
       "59": {
         "saleManwon": null,
@@ -390,7 +390,7 @@
         "saleCount": 0,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 142000,
@@ -400,7 +400,7 @@
         "saleCount": 7,
         "jeonseCount": 1,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     }
   },
@@ -423,8 +423,8 @@
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 임대)",
     "asilAptSeq": "20339974",
     "naverLinkType": "search",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29",
     "askingByType": {
       "59": {
         "saleManwon": null,
@@ -434,7 +434,7 @@
         "saleCount": 0,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": null,
@@ -444,7 +444,7 @@
         "saleCount": 0,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     }
   },
@@ -470,8 +470,8 @@
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)",
     "asilAptSeq": "9419",
     "naverComplexId": "2154",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29",
     "askingByType": {
       "59": {
         "saleManwon": 85000,
@@ -481,7 +481,7 @@
         "saleCount": 4,
         "jeonseCount": 1,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": null,
@@ -491,7 +491,7 @@
         "saleCount": 0,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     }
   },
@@ -514,18 +514,18 @@
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)",
     "asilAptSeq": "1500058574",
     "naverComplexId": "113432",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29",
     "askingByType": {
       "59": {
         "saleManwon": 178000,
         "jeonseManwon": 85000,
         "saleAreaM2": 59.11,
         "jeonseAreaM2": 59.11,
-        "saleCount": 57,
-        "jeonseCount": 14,
+        "saleCount": 56,
+        "jeonseCount": 13,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 230000,
@@ -535,7 +535,7 @@
         "saleCount": 15,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     }
   },
@@ -558,8 +558,8 @@
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)",
     "asilAptSeq": "1500059822",
     "naverComplexId": "117309",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29",
     "askingByType": {
       "59": {
         "saleManwon": 168000,
@@ -569,17 +569,17 @@
         "saleCount": 25,
         "jeonseCount": 1,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 184000,
         "jeonseManwon": 94000,
         "saleAreaM2": 84.14,
         "jeonseAreaM2": 84.92,
-        "saleCount": 164,
-        "jeonseCount": 64,
+        "saleCount": 160,
+        "jeonseCount": 65,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     }
   },
@@ -602,28 +602,28 @@
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)",
     "asilAptSeq": "1500060907",
     "naverComplexId": "121977",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29",
     "askingByType": {
       "59": {
         "saleManwon": 172000,
         "jeonseManwon": 77000,
         "saleAreaM2": 59.93,
         "jeonseAreaM2": 59.93,
-        "saleCount": 77,
-        "jeonseCount": 17,
+        "saleCount": 78,
+        "jeonseCount": 18,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 195000,
         "jeonseManwon": 98000,
         "saleAreaM2": 84.97,
         "jeonseAreaM2": 84.97,
-        "saleCount": 136,
+        "saleCount": 135,
         "jeonseCount": 14,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     }
   },
@@ -646,8 +646,8 @@
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)",
     "asilAptSeq": "1500059984",
     "naverComplexId": "118210",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29",
     "askingByType": {
       "59": {
         "saleManwon": 175000,
@@ -655,9 +655,9 @@
         "saleAreaM2": 59.97,
         "jeonseAreaM2": 59.97,
         "saleCount": 42,
-        "jeonseCount": 17,
+        "jeonseCount": 15,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 200000,
@@ -667,7 +667,7 @@
         "saleCount": 74,
         "jeonseCount": 60,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
     "molitNames": [
@@ -693,8 +693,8 @@
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)",
     "asilAptSeq": "9418",
     "naverComplexId": "2155",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29",
     "askingByType": {
       "59": {
         "saleManwon": null,
@@ -704,7 +704,7 @@
         "saleCount": 0,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 90000,
@@ -714,7 +714,7 @@
         "saleCount": 5,
         "jeonseCount": 5,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     }
   },
@@ -737,8 +737,8 @@
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)",
     "asilAptSeq": "20331647",
     "naverComplexId": "107023",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29",
     "askingByType": {
       "59": {
         "saleManwon": null,
@@ -748,17 +748,17 @@
         "saleCount": 0,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 165000,
         "jeonseManwon": 82000,
         "saleAreaM2": 84.98,
         "jeonseAreaM2": 84.98,
-        "saleCount": 183,
+        "saleCount": 181,
         "jeonseCount": 25,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     }
   },
@@ -781,8 +781,8 @@
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 임대)",
     "asilAptSeq": "20374198",
     "naverLinkType": "search",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29",
     "askingByType": {
       "59": {
         "saleManwon": null,
@@ -792,7 +792,7 @@
         "saleCount": 0,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": null,
@@ -802,7 +802,7 @@
         "saleCount": 0,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     }
   },
@@ -825,28 +825,28 @@
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)",
     "asilAptSeq": "20071454",
     "naverComplexId": "19578",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29",
     "askingByType": {
       "59": {
         "saleManwon": 155000,
         "jeonseManwon": 76000,
         "saleAreaM2": 59.98,
         "jeonseAreaM2": 59.98,
-        "saleCount": 60,
+        "saleCount": 62,
         "jeonseCount": 1,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 169000,
         "jeonseManwon": null,
         "saleAreaM2": 84.94,
         "jeonseAreaM2": null,
-        "saleCount": 38,
+        "saleCount": 36,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     }
   },
@@ -869,8 +869,8 @@
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)",
     "asilAptSeq": "20305302",
     "naverComplexId": "105286",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29",
     "askingByType": {
       "59": {
         "saleManwon": 120000,
@@ -880,7 +880,7 @@
         "saleCount": 15,
         "jeonseCount": 4,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 135000,
@@ -890,7 +890,7 @@
         "saleCount": 33,
         "jeonseCount": 1,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     }
   },
@@ -913,8 +913,8 @@
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 임대)",
     "asilAptSeq": "20381226",
     "naverLinkType": "search",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29",
     "askingByType": {
       "59": {
         "saleManwon": null,
@@ -924,7 +924,7 @@
         "saleCount": 0,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": null,
@@ -934,7 +934,7 @@
         "saleCount": 0,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     }
   },
@@ -957,8 +957,8 @@
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 분양)",
     "asilAptSeq": "20340610",
     "naverComplexId": "107024",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29",
     "askingByType": {
       "59": {
         "saleManwon": null,
@@ -968,17 +968,17 @@
         "saleCount": 0,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 127000,
         "jeonseManwon": 72000,
         "saleAreaM2": 84.67,
         "jeonseAreaM2": 84.98,
-        "saleCount": 64,
-        "jeonseCount": 21,
+        "saleCount": 63,
+        "jeonseCount": 19,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     }
   },
@@ -1001,8 +1001,8 @@
     "householdsSource": "K-apt 단지 기본정보 2026-12-18 추출 (분양형태: 혼합)",
     "asilAptSeq": "20357063",
     "naverComplexId": "165797",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29",
     "askingByType": {
       "59": {
         "saleManwon": null,
@@ -1012,7 +1012,7 @@
         "saleCount": 0,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 127000,
@@ -1022,7 +1022,7 @@
         "saleCount": 2,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     }
   },
@@ -1049,26 +1049,26 @@
       "59": {
         "saleManwon": 124000,
         "jeonseManwon": 65000,
-        "saleAreaM2": 59.79,
+        "saleAreaM2": 59.67,
         "jeonseAreaM2": 59.79,
-        "saleCount": 14,
+        "saleCount": 10,
         "jeonseCount": 3,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 138000,
         "jeonseManwon": 70000,
         "saleAreaM2": 84.94,
         "jeonseAreaM2": 84.89,
-        "saleCount": 24,
-        "jeonseCount": 15,
+        "saleCount": 17,
+        "jeonseCount": 9,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28"
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29"
   },
   {
     "id": "hn-A46572201",
@@ -1101,7 +1101,7 @@
         "saleCount": 0,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 95000,
@@ -1111,11 +1111,11 @@
         "saleCount": 16,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28"
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29"
   },
   {
     "id": "hn-A46512002",
@@ -1148,7 +1148,7 @@
         "saleCount": 0,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": null,
@@ -1158,11 +1158,11 @@
         "saleCount": 0,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28"
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29"
   },
   {
     "id": "gd-A13482706",
@@ -1192,21 +1192,21 @@
         "saleCount": 0,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 159000,
         "jeonseManwon": null,
         "saleAreaM2": 83.52,
         "jeonseAreaM2": null,
-        "saleCount": 33,
+        "saleCount": 32,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28"
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29"
   },
   {
     "id": "gd-A10022525",
@@ -1233,24 +1233,24 @@
         "jeonseManwon": null,
         "saleAreaM2": 59.98,
         "jeonseAreaM2": null,
-        "saleCount": 31,
+        "saleCount": 34,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 225000,
         "jeonseManwon": 95000,
         "saleAreaM2": 84.97,
         "jeonseAreaM2": 84.97,
-        "saleCount": 14,
+        "saleCount": 15,
         "jeonseCount": 4,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28"
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29"
   },
   {
     "id": "gd-A10024422",
@@ -1280,7 +1280,7 @@
         "saleCount": 0,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": null,
@@ -1290,11 +1290,11 @@
         "saleCount": 0,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28"
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29"
   },
   {
     "id": "gd-A10024468",
@@ -1324,7 +1324,7 @@
         "saleCount": 19,
         "jeonseCount": 1,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": null,
@@ -1334,11 +1334,11 @@
         "saleCount": 0,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28"
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29"
   },
   {
     "id": "hn-A10027116",
@@ -1811,7 +1811,7 @@
         "saleCount": 16,
         "jeonseCount": 1,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": null,
@@ -1821,11 +1821,11 @@
         "saleCount": 0,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28"
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29"
   },
   {
     "id": "hn-A10025339",
@@ -3211,7 +3211,7 @@
         "saleCount": 0,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 148000,
@@ -3221,11 +3221,11 @@
         "saleCount": 2,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28"
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29"
   },
   {
     "id": "gd-A10024420",
@@ -3564,7 +3564,7 @@
         "saleCount": 0,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": null,
@@ -3574,11 +3574,11 @@
         "saleCount": 0,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28",
-    "askingAsOf": "2026-12-28"
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29",
+    "askingAsOf": "2026-12-29"
   },
   {
     "id": "gd-A13410004",
@@ -3812,26 +3812,26 @@
       "59": {
         "saleManwon": 230000,
         "saleAreaM2": 59.96,
-        "saleCount": 215,
-        "jeonseManwon": 104000,
+        "saleCount": 213,
+        "jeonseManwon": 102000,
         "jeonseAreaM2": 59.96,
-        "jeonseCount": 71,
+        "jeonseCount": 72,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 248000,
         "saleAreaM2": 84.99,
-        "saleCount": 670,
+        "saleCount": 661,
         "jeonseManwon": 78000,
         "jeonseAreaM2": 84.98,
-        "jeonseCount": 302,
+        "jeonseCount": 305,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A13824006",
@@ -3858,26 +3858,26 @@
       "59": {
         "saleManwon": 234000,
         "saleAreaM2": 59.95,
-        "saleCount": 118,
+        "saleCount": 116,
         "jeonseManwon": 105000,
         "jeonseAreaM2": 59.86,
         "jeonseCount": 34,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 250000,
         "saleAreaM2": 84.9,
-        "saleCount": 239,
-        "jeonseManwon": 110000,
+        "saleCount": 232,
+        "jeonseManwon": 115000,
         "jeonseAreaM2": 84.79,
-        "jeonseCount": 74,
+        "jeonseCount": 73,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A13822004",
@@ -3900,28 +3900,28 @@
     "molitNames": [],
     "askingByType": {
       "59": {
-        "saleManwon": 265000,
+        "saleManwon": 260000,
         "saleAreaM2": 59.96,
-        "saleCount": 16,
+        "saleCount": 15,
         "jeonseManwon": 125000,
         "jeonseAreaM2": 59.96,
         "jeonseCount": 7,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 285000,
         "saleAreaM2": 84.88,
-        "saleCount": 8,
+        "saleCount": 6,
         "jeonseManwon": 135000,
         "jeonseAreaM2": 84.8,
         "jeonseCount": 1,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A13822003",
@@ -3953,7 +3953,7 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 320000,
@@ -3963,11 +3963,11 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A13805002",
@@ -4001,7 +4001,7 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 260000,
@@ -4011,11 +4011,11 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A13820201",
@@ -4045,21 +4045,21 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 223000,
         "saleAreaM2": 84.75,
-        "saleCount": 228,
+        "saleCount": 229,
         "jeonseManwon": null,
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A13879102",
@@ -4092,21 +4092,21 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
-        "saleManwon": 345000,
+        "saleManwon": 340000,
         "saleAreaM2": 81.75,
         "saleCount": 11,
         "jeonseManwon": null,
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A13822002",
@@ -4138,21 +4138,21 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 280000,
         "saleAreaM2": 84.83,
-        "saleCount": 11,
+        "saleCount": 12,
         "jeonseManwon": null,
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A13824005",
@@ -4185,7 +4185,7 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 280000,
@@ -4195,11 +4195,11 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A10020294",
@@ -4229,21 +4229,21 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 410000,
         "saleAreaM2": 84.88,
-        "saleCount": 36,
+        "saleCount": 34,
         "jeonseManwon": 150000,
         "jeonseAreaM2": 84.96,
         "jeonseCount": 8,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A13822001",
@@ -4275,7 +4275,7 @@
         "jeonseAreaM2": 59.97,
         "jeonseCount": 8,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 260000,
@@ -4285,11 +4285,11 @@
         "jeonseAreaM2": 84.82,
         "jeonseCount": 27,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A10026682",
@@ -4319,7 +4319,7 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": null,
@@ -4329,11 +4329,11 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A13880806",
@@ -4365,7 +4365,7 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 203000,
@@ -4375,11 +4375,11 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A10023887",
@@ -4404,26 +4404,26 @@
       "59": {
         "saleManwon": 183500,
         "saleAreaM2": 59.98,
-        "saleCount": 40,
+        "saleCount": 39,
         "jeonseManwon": null,
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 198000,
         "saleAreaM2": 84.98,
-        "saleCount": 122,
+        "saleCount": 120,
         "jeonseManwon": 98000,
         "jeonseAreaM2": 84.98,
         "jeonseCount": 11,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A10020230",
@@ -4453,21 +4453,21 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 450000,
         "saleAreaM2": 84.83,
-        "saleCount": 35,
-        "jeonseManwon": null,
-        "jeonseAreaM2": null,
-        "jeonseCount": 0,
+        "saleCount": 34,
+        "jeonseManwon": 185000,
+        "jeonseAreaM2": 84.83,
+        "jeonseCount": 1,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A13822702",
@@ -4499,7 +4499,7 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 272000,
@@ -4509,11 +4509,11 @@
         "jeonseAreaM2": 80.35,
         "jeonseCount": 5,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A13876114",
@@ -4545,21 +4545,21 @@
         "jeonseAreaM2": 59.63,
         "jeonseCount": 12,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 215000,
         "saleAreaM2": 84.93,
-        "saleCount": 65,
-        "jeonseManwon": 90000,
+        "saleCount": 66,
+        "jeonseManwon": 88000,
         "jeonseAreaM2": 84.93,
         "jeonseCount": 24,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A13820006",
@@ -4589,21 +4589,21 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
-        "saleManwon": 210000,
+        "saleManwon": 213000,
         "saleAreaM2": 84.96,
-        "saleCount": 4,
+        "saleCount": 2,
         "jeonseManwon": null,
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "nj-A47273522",
@@ -4635,7 +4635,7 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 60000,
@@ -4645,11 +4645,11 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A13822701",
@@ -4681,7 +4681,7 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": null,
@@ -4691,11 +4691,11 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A13820007",
@@ -4767,21 +4767,21 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 193000,
         "saleAreaM2": 84.8,
-        "saleCount": 184,
+        "saleCount": 183,
         "jeonseManwon": 85000,
         "jeonseAreaM2": 80.72,
         "jeonseCount": 58,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A10022403",
@@ -4806,26 +4806,26 @@
       "59": {
         "saleManwon": 179000,
         "saleAreaM2": 59.94,
-        "saleCount": 28,
+        "saleCount": 29,
         "jeonseManwon": 90000,
         "jeonseAreaM2": 59.87,
         "jeonseCount": 2,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 250000,
         "saleAreaM2": 84.98,
-        "saleCount": 5,
+        "saleCount": 6,
         "jeonseManwon": 120000,
         "jeonseAreaM2": 84.97,
         "jeonseCount": 1,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "nj-A47272421",
@@ -4858,7 +4858,7 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": null,
@@ -4868,11 +4868,11 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "nj-A47296220",
@@ -4902,21 +4902,21 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
-        "saleManwon": 55000,
+        "saleManwon": 69000,
         "saleAreaM2": 84.98,
-        "saleCount": 2,
+        "saleCount": 1,
         "jeonseManwon": 55000,
         "jeonseAreaM2": 84.98,
-        "jeonseCount": 1,
+        "jeonseCount": 2,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "nj-A47290119",
@@ -4946,7 +4946,7 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 82000,
@@ -4956,11 +4956,11 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "nj-A47290118",
@@ -4992,7 +4992,7 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": null,
@@ -5002,11 +5002,11 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A10024787",
@@ -5036,21 +5036,21 @@
         "jeonseAreaM2": 59.96,
         "jeonseCount": 11,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 193000,
         "saleAreaM2": 84.96,
-        "saleCount": 67,
+        "saleCount": 65,
         "jeonseManwon": 95000,
         "jeonseAreaM2": 84.96,
         "jeonseCount": 18,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A13876113",
@@ -5075,12 +5075,12 @@
       "59": {
         "saleManwon": 173000,
         "saleAreaM2": 59.96,
-        "saleCount": 64,
+        "saleCount": 63,
         "jeonseManwon": null,
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": null,
@@ -5090,11 +5090,11 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A13811206",
@@ -5146,7 +5146,7 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 185000,
@@ -5156,11 +5156,11 @@
         "jeonseAreaM2": 84.97,
         "jeonseCount": 4,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "nj-A47273117",
@@ -5192,7 +5192,7 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": null,
@@ -5202,11 +5202,11 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A13885306",
@@ -5300,7 +5300,7 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": null,
@@ -5310,11 +5310,11 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "nj-A10019998",
@@ -5344,7 +5344,7 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": null,
@@ -5354,11 +5354,11 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A13804206",
@@ -5433,7 +5433,7 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 70000,
@@ -5443,11 +5443,11 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A13877501",
@@ -5603,7 +5603,7 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": null,
@@ -5613,11 +5613,11 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A13887302",
@@ -5859,7 +5859,7 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 55000,
@@ -5869,11 +5869,11 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A10023927",
@@ -5965,7 +5965,7 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": 58000,
@@ -5975,11 +5975,11 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A13881103",
@@ -6092,7 +6092,7 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": null,
@@ -6102,11 +6102,11 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "nj-A47273310",
@@ -6138,7 +6138,7 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": null,
@@ -6148,11 +6148,11 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A13885102",
@@ -6222,7 +6222,7 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": null,
@@ -6232,11 +6232,11 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A13876108",
@@ -6475,7 +6475,7 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       },
       "84": {
         "saleManwon": null,
@@ -6485,11 +6485,11 @@
         "jeonseAreaM2": null,
         "jeonseCount": 0,
         "source": "asil",
-        "asOf": "2026-12-28"
+        "asOf": "2026-12-29"
       }
     },
-    "askingAsOf": "2026-12-28",
-    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-28"
+    "askingAsOf": "2026-12-29",
+    "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-29"
   },
   {
     "id": "sp-A13872503",
