@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "source_note": "내 아파트(거주) · 보유 아파트 메타정보. 실거래는 data/trades_history.json에서 region·동·단지명·전용면적 구간으로 조회한다.",
   "apartments": [
     {
@@ -39,18 +39,18 @@
       "notes": "상일동 고덕강일 공공주택지구 내 SH·LH 혼합단지(분양 411세대 / 임대 532세대). 49타입(전용 49.69㎡, 49A)의 국토교통부 실거래(매매·전세)만 47~52㎡ 구간으로 모아 추적합니다.",
       "askingByType": {
         "49": {
-          "saleManwon": 95000,
+          "saleManwon": 96000,
           "jeonseManwon": null,
           "saleAreaM2": 49.69,
           "jeonseAreaM2": null,
-          "saleCount": 23,
+          "saleCount": 21,
           "jeonseCount": 0,
           "source": "asil",
-          "asOf": "2026-12-31"
+          "asOf": "2027-01-01"
         }
       },
-      "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2026-12-31",
-      "askingAsOf": "2026-12-31"
+      "askingSource": "아실(Asil) 타입별 매물 목록 최저 호가 · 조회 2027-01-01",
+      "askingAsOf": "2027-01-01"
     },
     {
       "id": "owned-dreamin1-84",
